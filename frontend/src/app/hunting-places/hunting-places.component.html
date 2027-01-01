@@ -33,21 +33,23 @@
       <input
         class="app-toolbar__number"
         type="number"
+        inputmode="numeric"
         min="1"
-        [attr.aria-label]="labels().levelFrom"
-        [placeholder]="labels().levelFrom"
-        [ngModel]="minLevel()"
-        (ngModelChange)="setMinLevel($event)"
+        [attr.aria-label]="labels().yourLevel"
+        [placeholder]="labels().yourLevel"
+        [ngModel]="level()"
+        (ngModelChange)="setLevel($event)"
       />
-      <input
-        class="app-toolbar__number"
-        type="number"
-        min="1"
-        [attr.aria-label]="labels().levelTo"
-        [placeholder]="labels().levelTo"
-        [ngModel]="maxLevel()"
-        (ngModelChange)="setMaxLevel($event)"
-      />
+      <select
+        [attr.aria-label]="labels().city"
+        [ngModel]="city()"
+        (ngModelChange)="setCity($event)"
+      >
+        <option value="">{{ labels().allCities }}</option>
+        @for (name of cities; track name) {
+          <option [value]="name">{{ name }}</option>
+        }
+      </select>
       <button class="btn btn-primary" type="button" (click)="clearFilters()">
         {{ labels().clearFilters }}
       </button>
@@ -77,7 +79,7 @@
       <tbody>
         @for (spot of paged.items(); track spot) {
           <tr>
-            <td class="app-table__number" [attr.data-label]="labels().level">{{ spot.level }}+</td>
+            <td class="app-table__stat" [attr.data-label]="labels().level">{{ spot.level }}+</td>
             <td class="app-table__main">
               @if (spot.placeId) {
                 <a class="app-table__link" [routerLink]="['/hunting-places', spot.placeId]">{{
@@ -86,15 +88,21 @@
               } @else {
                 {{ spot.name }}
               }
+              @if (spot.city) {
+                <span class="app-table__sub">{{ spot.city }}</span>
+              }
+              @if (spot.creatures; as creatures) {
+                <span class="app-table__sub app-table__sub--plain">{{ creatures.join(', ') }}</span>
+              }
             </td>
-            <td class="app-table__number" [attr.data-label]="labels().rawExp">
+            <td class="app-table__stat" [attr.data-label]="labels().rawExp">
               {{ spot.rawExp ?? '-' }}
             </td>
-            <td class="app-table__number" [attr.data-label]="labels().loot">
+            <td class="app-table__stat" [attr.data-label]="labels().loot">
               {{ spot.loot ?? '-' }}
             </td>
             @if (setupLabel(); as label) {
-              <td [attr.data-label]="label">{{ spot.setup ?? '-' }}</td>
+              <td class="app-table__wide" [attr.data-label]="label">{{ spot.setup ?? '-' }}</td>
             }
           </tr>
         } @empty {

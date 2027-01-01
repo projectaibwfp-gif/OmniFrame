@@ -22,6 +22,9 @@ export interface DetailLabels {
   trinkets: string;
   valuableDrop: string;
   map: string;
+  city: string;
+  skills: string;
+  more: string;
 }
 
 // eslint-disable-next-line complexity
@@ -34,9 +37,9 @@ export function buildHuntingDetailLabels(isPl: boolean): DetailLabels {
     access: isPl ? 'Dostęp' : 'Access',
     premium: isPl ? 'Premium' : 'Premium',
     free: isPl ? 'Darmowy' : 'Free',
-    rawExp: 'Raw EXP',
+    rawExp: 'Raw EXP/h',
     vocation: isPl ? 'Profesja' : 'Vocation',
-    loot: 'Loot',
+    loot: 'Loot/h',
     setup: isPl ? 'Czym bić' : 'What to use',
     gear: isPl ? 'Przygotowanie i drop' : 'Preparation and drop',
     monster: isPl ? 'Potwór' : 'Creature',
@@ -50,5 +53,8 @@ export function buildHuntingDetailLabels(isPl: boolean): DetailLabels {
     trinkets: isPl ? 'Trinkety' : 'Trinkets',
     valuableDrop: isPl ? 'Wartościowy drop' : 'Valuable drop',
     map: isPl ? 'Mapa' : 'Map',
+    city: isPl ? 'Miasto' : 'City',
+    skills: isPl ? 'Zalecane skille' : 'Recommended skills',
+    more: isPl ? 'Więcej (po angielsku)' : 'More',
   };
 }

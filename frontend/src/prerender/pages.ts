@@ -21,7 +21,7 @@ import {
 } from '../app/hunting-places/hunting-spots.data';
 import { LOOT_ITEMS } from '../app/loot/loot.data';
 import { buildPrivacyLabels } from '../app/privacy/privacy.labels';
-import { QUESTS } from '../app/quests/quests.data';
+import { QUESTS, type Quest } from '../app/quests/quests.data';
 import {
   allCreatures,
   creatureResistanceEntries,
@@ -49,6 +49,8 @@ function resistances(creature: MergedCreature): string {
     .join(', ');
 }
 
+const PLACE_COLUMNS = 5;
+
 function spotRow(spot: HuntingSpot): string[] {
   return [
     spot.placeId ? link(placePath(spot.placeId), spot.name) : escapeHtml(spot.name),
@@ -56,6 +58,8 @@ function spotRow(spot: HuntingSpot): string[] {
     escapeHtml(spot.rawExp),
     escapeHtml(spot.loot),
     escapeHtml(spot.setup),
+    escapeHtml(spot.city),
+    escapeHtml((spot.creatures ?? []).join(', ')),
   ];
 }
 
@@ -64,7 +68,7 @@ function huntingPlacesContent(): string {
     section(
       `Miejsca polowań: ${group}`,
       table(
-        ['Miejsce', 'Poziom', 'Raw EXP/h', 'Loot/h', 'Czym bić'],
+        ['Miejsce', 'Poziom', 'Raw EXP/h', 'Loot/h', 'Czym bić', 'Miasto', 'Potwory'],
         HUNTING_SPOTS.filter((spot) => spot.group === group)
           .sort((first, second) => first.level - second.level)
           .map(spotRow),
@@ -87,7 +91,10 @@ function huntingPlaceContent(place: HuntingPlace): string {
       'Poziom i profesja',
       table(
         ['Profesja', 'Poziom', 'Raw EXP/h', 'Loot/h', 'Czym bić'],
-        spotsForPlace(place.id).map((spot) => [escapeHtml(spot.group), ...spotRow(spot).slice(1)]),
+        spotsForPlace(place.id).map((spot) => [
+          escapeHtml(spot.group),
+          ...spotRow(spot).slice(1, PLACE_COLUMNS),
+        ]),
       ),
     ),
     section(
@@ -147,6 +154,36 @@ function privacyContent(): string {
     .join('');
 }
 
+function questLevelText(level: number | undefined): string {
+  return level ? String(level) : 'brak';
+}
+
+function list(tag: 'ol' | 'ul', items: readonly string[]): string {
+  return `<${tag}>${items.map((item) => `<li>${escapeHtml(item)}</li>`).join('')}</${tag}>`;
+}
+
+function questContent(quest: Quest): string {
+  const { guide } = quest;
+  const dangers = (quest.dangers ?? []).map(({ name, slug }) =>
+    slug ? link(creaturePath(slug), name) : escapeHtml(name),
+  );
+  return [
+    guide ? section('Opis', paragraph(guide.description)) : '',
+    section(
+      'Informacje',
+      facts([
+        ['Wymagany poziom', questLevelText(quest.minLevel)],
+        ['Zalecany poziom', questLevelText(quest.recommendedLevel)],
+        ['Gdzie', escapeHtml(quest.places.join(', '))],
+        ['Nagrody', escapeHtml(quest.rewards.join(', '))],
+        ['Potwory', dangers.join(', ')],
+      ]),
+    ),
+    guide?.requirements ? section('Co przygotować', list('ul', guide.requirements)) : '',
+    guide ? section('Przebieg krok po kroku', list('ol', guide.steps)) : '',
+  ].join('');
+}
+
 const LIST_CONTENT: Record<string, () => string> = {
   '/': aboutContent,
   '/about': aboutContent,
@@ -181,11 +218,13 @@ const LIST_CONTENT: Record<string, () => string> = {
     section(
       'Lista',
       table(
-        ['Quest', 'Poziom', 'Miasto'],
+        ['Quest', 'Wymagany poziom', 'Zalecany poziom', 'Miasto', 'Nagrody'],
         QUESTS.map((quest) => [
           link(`/quests/${quest.id}`, quest.name),
-          `${quest.minLevel}+`,
-          escapeHtml(quest.city),
+          questLevelText(quest.minLevel),
+          questLevelText(quest.recommendedLevel),
+          escapeHtml(quest.cities.join(', ')),
+          escapeHtml(quest.rewards.join(', ')),
         ]),
       ),
     ),
@@ -227,8 +266,6 @@ export function buildPages(): PrerenderedPage[] {
         section('Opis', paragraph(place.description)),
       ),
     ),
-    ...QUESTS.map((quest) =>
-      page(`/quests/${quest.id}`, questSeo(quest), section('Opis', paragraph(quest.description))),
-    ),
+    ...QUESTS.map((quest) => page(`/quests/${quest.id}`, questSeo(quest), questContent(quest))),
   ];
 }

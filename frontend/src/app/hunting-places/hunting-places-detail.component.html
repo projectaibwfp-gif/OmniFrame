@@ -19,16 +19,16 @@
           @for (spot of spots(); track spot) {
             <tr>
               <td class="app-table__main">{{ spot.group }}</td>
-              <td class="app-table__number" [attr.data-label]="labels().level"
-                >{{ spot.level }}+</td
-              >
-              <td class="app-table__number" [attr.data-label]="labels().rawExp">{{
+              <td class="app-table__stat" [attr.data-label]="labels().level">{{ spot.level }}+</td>
+              <td class="app-table__stat" [attr.data-label]="labels().rawExp">{{
                 spot.rawExp ?? '-'
               }}</td>
-              <td class="app-table__number" [attr.data-label]="labels().loot">{{
+              <td class="app-table__stat" [attr.data-label]="labels().loot">{{
                 spot.loot ?? '-'
               }}</td>
-              <td [attr.data-label]="labels().setup">{{ spot.setup ?? '-' }}</td>
+              <td class="app-table__wide" [attr.data-label]="labels().setup">{{
+                spot.setup ?? '-'
+              }}</td>
             </tr>
           }
         </tbody>
@@ -39,16 +39,16 @@
         <section class="app-window">
           <h2 class="app-window__title">{{ labels().gear }}</h2>
           <dl class="app-facts">
-            @if (place.rawExp) {
+            @if (info().city; as city) {
               <div>
-                <dt>{{ labels().rawExp }}</dt>
-                <dd>{{ place.rawExp }}/h</dd>
+                <dt>{{ labels().city }}</dt>
+                <dd>{{ city }}</dd>
               </div>
             }
-            @if (place.profit) {
+            @if (skills()) {
               <div>
-                <dt>{{ labels().loot }}</dt>
-                <dd>{{ place.profit }}/h</dd>
+                <dt>{{ labels().skills }}</dt>
+                <dd>{{ skills() }}</dd>
               </div>
             }
             <div>
@@ -91,6 +91,12 @@
               <div>
                 <dt>{{ labels().valuableDrop }}</dt>
                 <dd>{{ place.valuableDrop.join(', ') }}</dd>
+              </div>
+            }
+            @if (info().wiki; as title) {
+              <div>
+                <dt>{{ labels().more }}</dt>
+                <dd><a [href]="wikiUrl(title)" target="_blank" rel="noopener">TibiaWiki</a></dd>
               </div>
             }
           </dl>

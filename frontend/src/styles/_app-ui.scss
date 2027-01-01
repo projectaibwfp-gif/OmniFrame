@@ -42,6 +42,18 @@
     padding: 14px;
   }
 
+  &__lead {
+    margin: 0;
+    padding: 14px;
+    color: c.$text-800;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  &__lead a {
+    text-decoration: underline;
+  }
+
   summary {
     cursor: pointer;
   }
@@ -118,6 +130,8 @@
   @include w.table;
   @include w.sortable-headers;
 
+  scroll-margin-top: 70px; // tyle zajmuje przyklejony nagłówek
+
   tbody tr {
     position: relative;
   }
@@ -129,6 +143,32 @@
   &__number {
     font-variant-numeric: tabular-nums;
     white-space: nowrap;
+  }
+
+  // Liczby, po których gracz wybiera: poziom, EXP i loot.
+  .app-table__stat {
+    color: c.$text-800;
+    font-size: 19px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+
+  td.app-table__main {
+    font-size: 16px;
+  }
+
+  &__sub {
+    display: block;
+    margin-top: 2px;
+    color: c.$text-700;
+    font-size: 13px;
+    font-weight: 700;
+
+    &--plain {
+      color: c.$text-500;
+      font-weight: 400;
+    }
   }
 
   &__image {
@@ -161,9 +201,58 @@
   gap: 12px;
   align-items: start;
 
+  &--main-first {
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  }
+
   > * {
     display: grid;
     gap: 12px;
+  }
+}
+
+.app-steps {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 14px 14px 14px 36px;
+  color: c.$text-800;
+  font-size: 15px;
+  line-height: 1.55;
+
+  li::marker {
+    color: c.$text-500;
+    font-weight: 700;
+  }
+}
+
+// Najważniejsze liczby strony w jednym rzędzie.
+.app-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+  margin: 0;
+  border-top: 1px solid c.$row-line;
+
+  > div {
+    padding: 10px 14px;
+    background: c.$row-odd;
+  }
+
+  > div + div {
+    border-left: 1px solid c.$row-line;
+  }
+
+  dt {
+    color: c.$text-500;
+    font-size: 13px;
+    font-weight: 400;
+  }
+
+  dd {
+    margin: 0;
+    color: c.$text-800;
+    font-size: 22px;
+    font-weight: 700;
   }
 }
 
@@ -249,8 +338,18 @@
     gap: 8px;
   }
 
-  .app-columns {
+  .app-columns,
+  .app-columns--main-first {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .app-facts > div {
+    grid-template-columns: 116px minmax(0, 1fr);
+    padding: 8px 10px;
+  }
+
+  .app-stats > div {
+    padding: 8px 10px;
   }
 
   .app-toolbar {
@@ -300,8 +399,8 @@
     tbody tr {
       display: flex;
       flex-wrap: wrap;
-      gap: 2px 14px;
-      padding: 10px;
+      gap: 2px 8px;
+      padding: 12px 10px;
       border-bottom: 1px solid c.$row-line;
     }
 
@@ -318,7 +417,30 @@
     tbody .app-table__main {
       order: -1;
       flex-basis: 100%;
-      font-size: 15px;
+      font-size: 17px;
+    }
+
+    // Kafelki z podpisem nad dużą liczbą.
+    tbody .app-table__stat {
+      flex: 1 1 26%;
+      margin-top: 4px;
+      padding: 6px 8px;
+      border: 1px solid c.$row-line;
+      background: c.$surface-alt;
+      font-size: 20px;
+      line-height: 1.25;
+
+      &[data-label]::before {
+        display: block;
+        font-size: 12px;
+        font-weight: 400;
+        content: attr(data-label);
+      }
+    }
+
+    tbody .app-table__wide {
+      flex-basis: 100%;
+      margin-top: 2px;
     }
 
     tbody .app-message {

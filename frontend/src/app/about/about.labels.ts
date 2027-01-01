@@ -42,7 +42,7 @@ const POLISH_LABELS: AboutLabels = {
     },
   ],
   dataTitle: 'Skąd są dane',
-  data: 'Newsy, światy, domy, zaklęcia i postacie pochodzą z TibiaData. Rozpiska miejsc polowań opiera się na TibiaPal i Tibiaroute.',
+  data: 'Newsy, światy, domy, zaklęcia i postacie pochodzą z TibiaData. Rozpiska miejsc polowań opiera się na TibiaPal i Tibiaroute, a questy, miasta i część potworów na TibiaWiki (CC BY-SA).',
   legalTitle: 'Prawa',
   legal:
     'OmniFrame nie jest powiązany z firmą CipSoft GmbH. Tibia, jej nazwy i grafiki są własnością CipSoft GmbH.',
@@ -83,7 +83,7 @@ const ENGLISH_LABELS: AboutLabels = {
     },
   ],
   dataTitle: 'Where the data comes from',
-  data: 'News, worlds, houses, spells and characters come from TibiaData. The hunting places list is based on TibiaPal and Tibiaroute.',
+  data: 'News, worlds, houses, spells and characters come from TibiaData. The hunting places list is based on TibiaPal and Tibiaroute; quests, cities and some creatures on TibiaWiki (CC BY-SA).',
   legalTitle: 'Legal',
   legal:
     'OmniFrame is not affiliated with CipSoft GmbH. Tibia, its names and graphics are the property of CipSoft GmbH.',

@@ -57,8 +57,9 @@ const SEO_BY_ROUTE: Record<string, PageSeo> = {
     schemaType: 'CollectionPage',
   },
   '/quests': {
-    title: 'Questy w Tibii - lista według poziomu i miasta',
-    description: 'Lista questów w Tibii z wymaganym poziomem, miastem, kategorią i nagrodami.',
+    title: 'Questy w Tibii - poziom, nagrody i przebieg',
+    description:
+      'Lista questów w Tibii: wymagany i zalecany poziom, nagrody, potwory i opis krok po kroku, m.in. Annihilator, Pits of Inferno i Inquisition.',
     schemaType: 'CollectionPage',
   },
   '/loot': {
@@ -120,6 +121,8 @@ const SEO_BY_ROUTE: Record<string, PageSeo> = {
   },
 };
 
+const SEO_REWARDS = 4;
+
 export const SEO_ROUTE_PATHS: readonly string[] = Object.keys(SEO_BY_ROUTE);
 
 export function resolveRouteSeo(path: string): PageSeo {
@@ -159,12 +162,16 @@ export function charmPlaceSeo(place: {
 export function questSeo(quest: {
   id: string;
   name: string;
-  city: string;
   minLevel: number;
+  recommendedLevel?: number;
+  rewards: readonly string[];
 }): PageSeo {
+  const level = quest.recommendedLevel ?? quest.minLevel;
+  const levelText = level > 0 ? `zalecany poziom ${level}, ` : '';
+  const rewards = quest.rewards.slice(0, SEO_REWARDS).join(', ');
   return {
-    title: `${quest.name} - quest w Tibii od ${quest.minLevel} poziomu`,
-    description: `${quest.name} w Tibii: wymagany poziom ${quest.minLevel}, miasto ${quest.city}, nagrody i przebieg.`,
+    title: `${quest.name} - quest w Tibii: poziom, nagrody, przebieg`,
+    description: `${quest.name} w Tibii: ${levelText}co przygotować i jak zrobić questa.${rewards ? ` Nagrody: ${rewards}.` : ''}`,
     canonicalPath: `/quests/${quest.id}`,
   };
 }

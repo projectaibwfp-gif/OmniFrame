@@ -136,7 +136,7 @@ Strony z danymi o grze są publiczne. Zalogowania (`authGuard`, przekierowuje na
 - `/hunting-places`, `/hunting-places/:id` - rozpiska miejsc polowań per profesja (TibiaPal) oraz szczegóły z mapą,
 - `/creature/:slug` - potwór albo boss: odporności, loot, miejsca polowań,
 - `/charm-places`, `/charm-places/:id` - miejsca na charm'y z filtrami i mapą Tibii,
-- `/quests`, `/quests/:id` - questy z opisem i spoilerem wykonania,
+- `/quests`, `/quests/:id` - questy z TibiaWiki, najważniejsze z polskim opisem krok po kroku (`quest-guides.data.ts`),
 - `/loot` - baza itemów z kategoriami, wyszukiwaniem, filtrami i market value,
 - `/highscores-snapshots` - snapshoty highscores z paginacją i sortowaniem,
 - `/killstatistics` - statystyki zabójstw TibiaData per świat,
