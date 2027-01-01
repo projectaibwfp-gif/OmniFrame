@@ -39,14 +39,13 @@ Domyślnie frontend działa na `http://localhost:4200`.
 
 ## Integracja z API i CORS
 
-- w **dev** Vite proxy przekazuje `/api/*` do `https://apiomniframe.vercel.app`,
-- w **produkcji** frontend woła `https://apiomniframe.vercel.app/api`
-  (`DEFAULT_API_BASE_URL_PROD` w `shared/runtime-config.ts`).
+Przeglądarka zawsze woła API pod adresem strony (`/api`):
 
-Rewrite `/api/*` w `frontend/vercel.json` jest gotowy, ale frontend jeszcze z niego
-nie korzysta. Po sprawdzeniu go na produkcji zmień stałą na `/api`: cookie sesji
-będą wtedy własne (first-party). Przy osobnej domenie API Safari, tryb prywatny
-i blokady cookie innych firm psują logowanie. Zmienną
+- w **dev** Vite proxy przekazuje `/api/*` do `https://apiomniframe.vercel.app`,
+- w **produkcji** robi to rewrite w `frontend/vercel.json`.
+
+Dzięki temu cookie sesji są własne (first-party). Przy osobnej domenie API
+Safari, tryb prywatny i blokady cookie innych firm psuły logowanie. Zmienną
 `VITE_API_BASE_URL` ustawiaj tylko, gdy backend jest gdzie indziej.
 
 Odpowiedzi `/api/auth/*` mają `Cache-Control: private, no-store`, więc CDN ich

@@ -9,7 +9,8 @@ export const DEFAULT_GOOGLE_CLIENT_ID =
   "181921852616-kqff26dgukqpg5o46ulkik3ir2hcri4r.apps.googleusercontent.com";
 
 export const DEFAULT_API_BASE_URL_DEV = "/api";
-export const DEFAULT_API_BASE_URL_PROD = "https://apiomniframe.vercel.app/api";
+/** Adres strony, nie API: inaczej cookie sesji są cudze i przeglądarki je blokują. */
+export const DEFAULT_API_BASE_URL_PROD = "/api";
 
 export function resolveApiBaseUrl(
   configuredValue: string | undefined,
