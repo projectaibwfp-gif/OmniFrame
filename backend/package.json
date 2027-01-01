@@ -33,5 +33,8 @@
     "tsx": "^4.23.15",
     "typescript": "^5.8.0",
     "vitest": "^4.1.12"
+  },
+  "overrides": {
+    "js-yaml": "^4.3.3"
   }
 }
