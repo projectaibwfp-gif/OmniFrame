@@ -54,6 +54,10 @@ $boosted-slot-size: 76px;
   padding: 0;
   list-style: none;
 
+  .app-message {
+    grid-column: 1 / -1;
+  }
+
   li {
     border-bottom: 1px solid c.$row-line;
   }

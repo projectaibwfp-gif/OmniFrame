@@ -3,7 +3,7 @@
 
 $bp-desktop: 991.98px;
 $topbar-height: 64px;
-$topbar-height-mobile: 52px;
+$topbar-height-mobile: 56px;
 $side-menu-width: 248px;
 $gap: 12px;
 
@@ -118,6 +118,11 @@ $gap: 12px;
   margin-left: auto;
 }
 
+.boosted-strip,
+.menu-actions {
+  display: none;
+}
+
 .bar-button {
   @include w.raised;
 
@@ -206,114 +211,60 @@ $gap: 12px;
 }
 
 @media (max-width: $bp-desktop) {
-  .topbar {
-    flex-wrap: wrap;
-    min-height: $topbar-height-mobile;
-
-    // Łamie wiersz, żeby boosty zawsze stały obok siebie w drugim.
-    &::after {
-      order: 4;
-      flex-basis: 100%;
-      content: '';
-    }
-  }
-
-  .brand {
-    min-width: 0;
-  }
-
-  .boosted {
-    order: 5;
-    flex: 1 1 45%;
-    border-top: 1px solid c.$bar-dark;
-  }
-
-  .account {
-    flex: 1 1 45%;
-  }
-
-  // Motyw, język i wylogowanie są na telefonie w rozwiniętym menu.
-  .topbar .topbar-actions:not(.topbar-actions--open) {
-    display: none;
-  }
-
-  .topbar-actions {
-    order: 6;
-    flex-basis: 100%;
-    border-top: 1px solid c.$bar-dark;
-  }
-
-  .topbar .menu-button {
-    display: inline-flex;
-    margin-left: auto;
-  }
-
-  .workspace {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .side-menu {
-    display: none;
-
-    &--open {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      align-items: start;
-    }
-  }
-}
-
-@media (max-width: c.$bp-mobile) {
   .shell {
-    padding: 6px;
+    padding-top: 0;
   }
 
   .topbar {
-    position: static;
+    min-height: $topbar-height-mobile;
     margin-bottom: 8px;
 
     > * {
-      padding: 4px 8px;
+      padding: 4px 8px 4px 12px;
+    }
+
+    // Boosty są w pasku pod nagłówkiem, a motyw, język i konto w menu.
+    > .boosted,
+    > .topbar-actions:not(.topbar-actions--login) {
+      display: none;
+    }
+
+    .menu-button {
+      display: inline-flex;
+      min-width: 92px;
+      margin: 4px 4px 4px auto;
+      font-size: 15px;
+      font-weight: 700;
     }
   }
 
   .brand {
-    font-size: 17px;
+    flex-shrink: 0;
+    min-width: 0;
   }
 
-  .topbar-actions {
-    gap: 4px;
-  }
+  .boosted-strip {
+    @include w.bar;
 
-  .bar-button,
-  .nav-item {
-    min-height: w.$touch-height;
-  }
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-bottom: 8px;
+    border: 2px solid c.$frame;
 
-  .bar-button {
-    padding: 6px 10px;
-  }
-
-  .menu-button {
-    font-weight: 700;
-  }
-
-  .boosted {
-    gap: 8px;
-
-    &__slot {
-      width: 38px;
-      height: 38px;
-
-      img {
-        max-width: 34px;
-        max-height: 34px;
-      }
+    .boosted {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+      padding: 4px 8px;
     }
 
-    &__text {
+    .boosted + .boosted {
+      border-left: 1px solid c.$bar-dark;
+    }
+
+    .boosted__text {
       min-width: 0;
-      font-size: 12px;
 
       strong {
         overflow: hidden;
@@ -323,8 +274,68 @@ $gap: 12px;
     }
   }
 
-  .side-menu--open {
+  .workspace {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  // Otwarte menu przykrywa stronę, więc po zamknięciu wraca się w to samo miejsce.
+  .side-menu {
+    display: none;
+
+    &--open {
+      position: fixed;
+      inset: $topbar-height-mobile 0 0;
+      z-index: 19;
+      display: grid;
+      align-content: start;
+      gap: 8px;
+      padding: 8px 12px 24px;
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      background: c.$surface-page url('/textures/grain.webp');
+    }
+  }
+
+  .nav-group {
+    padding-bottom: 0;
+
+    &__title {
+      margin-bottom: 0;
+      padding-block: 6px;
+    }
+
+    &__items {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    }
+  }
+
+  .nav-item {
+    min-height: 48px;
+    margin: 0;
+    font-size: 15px;
+  }
+
+  .menu-actions {
+    display: flex;
+    flex-wrap: wrap;
     gap: 8px;
+    align-items: center;
+  }
+
+  .bar-button {
+    min-height: w.$touch-height;
+    font-size: 15px;
+  }
+}
+
+@media (max-width: c.$bp-mobile) {
+  .shell {
+    padding: 0 6px 6px;
+  }
+
+  .side-menu--open {
+    padding-inline: 6px;
   }
 
   .nav-item {

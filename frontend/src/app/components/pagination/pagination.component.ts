@@ -1,4 +1,12 @@
-import { ChangeDetectionStrategy, Component, computed, input, output } from '@angular/core';
+import {
+  ChangeDetectionStrategy,
+  Component,
+  computed,
+  ElementRef,
+  inject,
+  input,
+  output,
+} from '@angular/core';
 
 @Component({
   selector: 'app-pagination',
@@ -21,11 +29,20 @@ export class PaginationComponent {
   protected readonly isLastPage = computed(() => this.page() >= this.totalPages());
   protected readonly hasMultiplePages = computed(() => this.totalPages() > 1);
 
+  private readonly host = inject<ElementRef<HTMLElement>>(ElementRef);
+
   protected goToPreviousPage(): void {
-    this.pageChange.emit(this.page() - 1);
+    this.changePage(this.page() - 1);
   }
 
   protected goToNextPage(): void {
-    this.pageChange.emit(this.page() + 1);
+    this.changePage(this.page() + 1);
+  }
+
+  /** Przyciski są pod listą, więc nowa strona musi zacząć się od jej początku. */
+  private changePage(page: number): void {
+    this.pageChange.emit(page);
+    const container = this.host.nativeElement.closest('.app-page');
+    (container?.querySelector('.app-table') ?? container)?.scrollIntoView();
   }
 }

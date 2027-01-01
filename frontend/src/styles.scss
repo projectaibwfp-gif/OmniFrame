@@ -73,6 +73,13 @@ body {
   font-size: 14px;
 }
 
+// Otwarte menu na telefonie przewija się samo, strona pod nim stoi.
+@media (max-width: 991.98px) {
+  html:has(.side-menu--open) {
+    overflow: hidden;
+  }
+}
+
 a {
   color: c.$brand-on-surface;
   text-decoration: none;

@@ -1,4 +1,5 @@
 import { ChangeDetectionStrategy, Component, computed, inject, signal } from '@angular/core';
+import { NgTemplateOutlet } from '@angular/common';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { NavigationEnd, Router, RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
 import { filter, map } from 'rxjs';
@@ -18,6 +19,7 @@ const FALLBACK_INITIAL = 'U';
 @Component({
   selector: 'app-root',
   imports: [
+    NgTemplateOutlet,
     RouterLink,
     RouterLinkActive,
     RouterOutlet,
@@ -27,6 +29,7 @@ const FALLBACK_INITIAL = 'U';
   templateUrl: './app.component.html',
   styleUrl: './app.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
+  host: { '(document:keydown.escape)': 'closeMobileNav()' },
 })
 export class AppComponent {
   protected readonly appDisplayName = APP_DISPLAY_NAME;
@@ -88,8 +91,9 @@ export class AppComponent {
   }
 
   protected async logout(): Promise<void> {
-    if (await this.authService.logout()) {
-      this.closeMobileNav();
+    const signedOut = await this.authService.logout();
+    this.closeMobileNav();
+    if (signedOut) {
       await this.router.navigateByUrl(LOGIN_PATH);
     }
   }
