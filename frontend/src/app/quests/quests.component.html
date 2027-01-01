@@ -1,7 +1,24 @@
 <div class="app-page">
   <section class="app-window">
     <h1>{{ labels().title }}</h1>
-    <p class="app-window__intro">{{ labels().intro }}</p>
+    <p class="app-window__intro">
+      {{ labels().intro }} {{ labels().source }}
+      <a href="https://tibia.fandom.com/wiki/Quests" target="_blank" rel="noopener">TibiaWiki</a>.
+    </p>
+
+    <div class="app-tabs" role="group" [attr.aria-label]="labels().tabsLabel">
+      @for (tab of tabs; track tab) {
+        <button
+          class="app-tab"
+          type="button"
+          [class.app-tab--active]="activeTab() === tab"
+          [attr.aria-pressed]="activeTab() === tab"
+          (click)="setTab(tab)"
+        >
+          {{ labels().tabs[tab] }}
+        </button>
+      }
+    </div>
 
     <div class="app-toolbar">
       <input
@@ -9,27 +26,27 @@
         autocomplete="off"
         [attr.aria-label]="labels().searchPlaceholder"
         [placeholder]="labels().searchPlaceholder"
-        [ngModel]="searchName()"
-        (ngModelChange)="setSearchName($event)"
+        [ngModel]="search()"
+        (ngModelChange)="setSearch($event)"
+      />
+      <input
+        class="app-toolbar__number"
+        type="number"
+        inputmode="numeric"
+        min="1"
+        [attr.aria-label]="labels().yourLevel"
+        [placeholder]="labels().yourLevel"
+        [ngModel]="level()"
+        (ngModelChange)="setLevel($event)"
       />
       <select
         [attr.aria-label]="labels().cityLabel"
-        [ngModel]="selectedCity()"
+        [ngModel]="city()"
         (ngModelChange)="setCity($event)"
       >
-        <option value="">{{ labels().cityLabel }}: {{ labels().all }}</option>
-        @for (city of cities; track city) {
-          <option [value]="city">{{ city }}</option>
-        }
-      </select>
-      <select
-        [attr.aria-label]="labels().categoryLabel"
-        [ngModel]="selectedCategory()"
-        (ngModelChange)="setCategory($event)"
-      >
-        <option value="">{{ labels().categoryLabel }}: {{ labels().all }}</option>
-        @for (category of categories; track category) {
-          <option [value]="category">{{ getCategoryLabel(category) }}</option>
+        <option value="">{{ labels().allCities }}</option>
+        @for (name of cities; track name) {
+          <option [value]="name">{{ name }}</option>
         }
       </select>
       <button class="btn btn-primary" type="button" (click)="clearFilters()">
@@ -44,16 +61,13 @@
           <th appSortHeader field="name" [sort]="sort" (sorted)="paged.resetPage()">
             {{ labels().name }}
           </th>
-          <th appSortHeader field="city" [sort]="sort" (sorted)="paged.resetPage()">
-            {{ labels().cityLabel }}
-          </th>
           <th appSortHeader field="minLevel" [sort]="sort" (sorted)="paged.resetPage()">
             {{ labels().level }}
           </th>
-          <th appSortHeader field="category" [sort]="sort" (sorted)="paged.resetPage()">
-            {{ labels().categoryLabel }}
+          <th appSortHeader field="recommended" [sort]="sort" (sorted)="paged.resetPage()">
+            {{ labels().recommended }}
           </th>
-          <th>{{ labels().description }}</th>
+          <th>{{ labels().rewards }}</th>
         </tr>
       </thead>
       <tbody>
@@ -61,19 +75,23 @@
           <tr>
             <td class="app-table__main">
               <a class="app-table__link" [routerLink]="['/quests', quest.id]">{{ quest.name }}</a>
+              @if (quest.cities.length > 0) {
+                <span class="app-table__sub">{{ quest.cities.join(', ') }}</span>
+              }
             </td>
-            <td [attr.data-label]="labels().cityLabel">{{ quest.city }}</td>
-            <td class="app-table__number" [attr.data-label]="labels().level">
-              {{ quest.minLevel }}+
+            <td class="app-table__stat" [attr.data-label]="labels().level">
+              {{ quest.minLevel || labels().noLevel }}
             </td>
-            <td [attr.data-label]="labels().categoryLabel">
-              {{ getCategoryLabel(quest.category) }}
+            <td class="app-table__stat" [attr.data-label]="labels().recommended">
+              {{ quest.recommendedLevel ?? '-' }}
             </td>
-            <td>{{ quest.description }}</td>
+            <td class="app-table__wide" [attr.data-label]="labels().rewards">
+              {{ shortRewards(quest) || '-' }}
+            </td>
           </tr>
         } @empty {
           <tr>
-            <td class="app-message" colspan="5">{{ labels().emptyTitle }}</td>
+            <td class="app-message" colspan="4">{{ labels().emptyTitle }}</td>
           </tr>
         }
       </tbody>

@@ -6,8 +6,9 @@ export interface HuntingLabels {
   source: string;
   searchPlaceholder: string;
   groups: string;
-  levelFrom: string;
-  levelTo: string;
+  yourLevel: string;
+  city: string;
+  allCities: string;
   clearFilters: string;
   found: string;
   level: string;
@@ -24,18 +25,19 @@ export interface HuntingLabels {
 const POLISH_LABELS: HuntingLabels = {
   title: 'Miejsca polowań',
   intro:
-    'Gdzie expić w Tibii na danym poziomie i profesji. Raw EXP i loot to wartości na godzinę. Miejsca z linkiem mają mapę, trasę i odporności potworów.',
-  source: 'Źródło rozpiski:',
-  searchPlaceholder: 'Szukaj miejsca lub broni...',
+    'Wybierz profesję i wpisz swój poziom, a zobaczysz miejsca w sam raz dla ciebie. Raw EXP i loot są na godzinę. Kliknij miejsce, żeby zobaczyć mapę, trasę i odporności potworów.',
+  source: 'Rozpiska:',
+  searchPlaceholder: 'Szukaj miejsca, potwora lub broni...',
   groups: 'Profesja',
-  levelFrom: 'Poziom od',
-  levelTo: 'Poziom do',
+  yourLevel: 'Twój poziom',
+  city: 'Miasto',
+  allCities: 'Każde miasto',
   clearFilters: 'Wyczyść',
   found: 'Wyniki',
   level: 'Poziom',
   place: 'Miejsce',
-  rawExp: 'Raw EXP',
-  loot: 'Loot',
+  rawExp: 'Raw EXP/h',
+  loot: 'Loot/h',
   setup: {
     Knight: 'Broń',
     Paladin: 'Amunicja / barrage',
@@ -53,18 +55,19 @@ const POLISH_LABELS: HuntingLabels = {
 const ENGLISH_LABELS: HuntingLabels = {
   title: 'Hunting places',
   intro:
-    'Where to hunt in Tibia for your level and vocation. Raw EXP and loot are per hour. Linked places have a map, a route and monster resistances.',
-  source: 'Source of the list:',
-  searchPlaceholder: 'Search place or weapon...',
+    'Pick a vocation and enter your level to see the places that fit you. Raw EXP and loot are per hour. Open a place to see the map, the route and monster resistances.',
+  source: 'List:',
+  searchPlaceholder: 'Search place, creature or weapon...',
   groups: 'Vocation',
-  levelFrom: 'Level from',
-  levelTo: 'Level to',
+  yourLevel: 'Your level',
+  city: 'City',
+  allCities: 'Any city',
   clearFilters: 'Clear',
   found: 'Results',
   level: 'Level',
   place: 'Place',
-  rawExp: 'Raw EXP',
-  loot: 'Loot',
+  rawExp: 'Raw EXP/h',
+  loot: 'Loot/h',
   setup: {
     Knight: 'Weapon',
     Paladin: 'Ammo / barrage',

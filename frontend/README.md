@@ -39,14 +39,13 @@ Domyślnie frontend działa na `http://localhost:4200`.
 
 ## Integracja z API i CORS
 
-- w **dev** Vite proxy przekazuje `/api/*` do `https://apiomniframe.vercel.app`,
-- w **produkcji** frontend woła `https://apiomniframe.vercel.app/api`
-  (`DEFAULT_API_BASE_URL_PROD` w `shared/runtime-config.ts`).
+Przeglądarka zawsze woła API pod adresem strony (`/api`):
 
-Rewrite `/api/*` w `frontend/vercel.json` jest gotowy, ale frontend jeszcze z niego
-nie korzysta. Po sprawdzeniu go na produkcji zmień stałą na `/api`: cookie sesji
-będą wtedy własne (first-party). Przy osobnej domenie API Safari, tryb prywatny
-i blokady cookie innych firm psują logowanie. Zmienną
+- w **dev** Vite proxy przekazuje `/api/*` do `https://apiomniframe.vercel.app`,
+- w **produkcji** robi to rewrite w `frontend/vercel.json`.
+
+Dzięki temu cookie sesji są własne (first-party). Przy osobnej domenie API
+Safari, tryb prywatny i blokady cookie innych firm psuły logowanie. Zmienną
 `VITE_API_BASE_URL` ustawiaj tylko, gdy backend jest gdzie indziej.
 
 Odpowiedzi `/api/auth/*` mają `Cache-Control: private, no-store`, więc CDN ich
@@ -137,7 +136,7 @@ Strony z danymi o grze są publiczne. Zalogowania (`authGuard`, przekierowuje na
 - `/hunting-places`, `/hunting-places/:id` - rozpiska miejsc polowań per profesja (TibiaPal) oraz szczegóły z mapą,
 - `/creature/:slug` - potwór albo boss: odporności, loot, miejsca polowań,
 - `/charm-places`, `/charm-places/:id` - miejsca na charm'y z filtrami i mapą Tibii,
-- `/quests`, `/quests/:id` - questy z opisem i spoilerem wykonania,
+- `/quests`, `/quests/:id` - questy z TibiaWiki, najważniejsze z polskim opisem krok po kroku (`quest-guides.data.ts`),
 - `/loot` - baza itemów z kategoriami, wyszukiwaniem, filtrami i market value,
 - `/highscores-snapshots` - snapshoty highscores z paginacją i sortowaniem,
 - `/killstatistics` - statystyki zabójstw TibiaData per świat,

@@ -1,0 +1,1717 @@
+{
+  "Ab'Dendriel Elf Cave": {
+    "city": "Ab'Dendriel",
+    "creatures": ["Elf Arcanist", "Elf Scout", "Elf", "Snake"],
+    "skills": { "knight": 50, "paladin": 50 },
+    "wiki": "Ab'Dendriel Elf Cave"
+  },
+  "Abandoned Sewers": {
+    "city": "Rathleton",
+    "creatures": ["Demon", "Grim Reaper", "Metal Gargoyle"],
+    "wiki": "Abandoned Sewers"
+  },
+  "Amazon Tower": {
+    "city": "Carlin",
+    "creatures": ["Amazon", "Witch", "Valkyrie"],
+    "skills": { "knight": 45, "paladin": 45 },
+    "wiki": "Amazon Tower"
+  },
+  "Ancient Scarabs Mother of Scarabs Lair -5": {
+    "city": "Ankrahmun",
+    "creatures": ["Ancient Scarab", "Scarab", "Bonebeast", "Necromancer", "Mummy"],
+    "wiki": "Mother of Scarabs Lair"
+  },
+  "Ankrahmun Forbidden Temple": {
+    "city": "Ankrahmun",
+    "creatures": [
+      "Enlightened of the Cult",
+      "Adept of the Cult",
+      "Acolyte of the Cult",
+      "Lizard Templar",
+      "Lizard Snakecharmer"
+    ],
+    "skills": { "knight": 70, "paladin": 65 },
+    "wiki": "Forbidden Temple"
+  },
+  "Ankrahmun North Larvas": {
+    "city": "Ankrahmun",
+    "creatures": ["Larva", "Ancient Scarab", "Scarab"],
+    "skills": { "knight": 50, "paladin": 45 },
+    "wiki": "Larva Caves"
+  },
+  "Antrum of the Fallen - WZ7": {
+    "city": "Kazordoon",
+    "creatures": ["Afflicted Strider", "Eyeless Devourer", "Blemished Spawn"],
+    "wiki": "Antrum of the Fallen"
+  },
+  "Apes Banuta": {
+    "city": "Port Hope",
+    "creatures": ["Wyvern", "Carniphila", "Merlkin", "Tarantula", "Kongra"],
+    "skills": { "knight": 65, "paladin": 60 },
+    "wiki": "Banuta"
+  },
+  "Asura Citadel": {
+    "city": "Marapur",
+    "creatures": [
+      "True Midnight Asura",
+      "True Frost Flower Asura",
+      "Winged Jaracal",
+      "Silverfrost Sentinel",
+      "Iceplume Strider"
+    ],
+    "wiki": "Asura Citadel"
+  },
+  "Asura Palace": {
+    "city": "Port Hope",
+    "creatures": [
+      "Frost Flower Asura",
+      "Midnight Asura",
+      "Dawnfire Asura",
+      "True Dawnfire Asura",
+      "True Midnight Asura"
+    ],
+    "skills": { "knight": 100, "paladin": 100 },
+    "wiki": "Asura Palace"
+  },
+  "Azzilon Castle": {
+    "city": "Edron",
+    "creatures": ["Broodrider Inferniarch", "Gorger Inferniarch", "Sineater Inferniarch"],
+    "wiki": "Azzilon Castle"
+  },
+  "Azzilon Catacombs": {
+    "city": "Edron",
+    "creatures": ["Hellhunter Inferniarch", "Spellreaper Inferniarch", "Brinebrute Inferniarch"],
+    "wiki": "Azzilon Catacombs"
+  },
+  "Azzilon Walls": { "city": "Azzilon" },
+  "Banuta Apes": {
+    "city": "Port Hope",
+    "creatures": ["Wyvern", "Carniphila", "Merlkin", "Tarantula", "Kongra"],
+    "skills": { "knight": 65, "paladin": 60 },
+    "wiki": "Banuta"
+  },
+  "Banuta Apes -1": {
+    "city": "Port Hope",
+    "creatures": ["Wyvern", "Carniphila", "Merlkin", "Tarantula", "Kongra"],
+    "skills": { "knight": 65, "paladin": 60 },
+    "wiki": "Banuta"
+  },
+  "Barkless": {
+    "city": "Ab'Dendriel",
+    "creatures": ["Barkless Fanatic", "Barkless Devotee"],
+    "wiki": "Barkless Cult Trial Zone"
+  },
+  "Barkless Elves": {
+    "city": "Ab'Dendriel",
+    "creatures": ["Barkless Fanatic", "Barkless Devotee"],
+    "wiki": "Barkless Cult Trial Zone"
+  },
+  "Barkless Elves Ab'Dendriel": {
+    "city": "Ab'Dendriel",
+    "creatures": ["Barkless Fanatic", "Barkless Devotee"],
+    "wiki": "Barkless Cult Trial Zone"
+  },
+  "Barren Drift": {
+    "city": "Edron",
+    "creatures": ["Wandering Prospector", "Cursed Prospector", "Evil Prospector"],
+    "skills": { "knight": 300 },
+    "wiki": "Barren Drift"
+  },
+  "Behemoths Cyclopolis": {
+    "city": "Edron",
+    "creatures": ["Behemoth", "Dragon Lord", "Dragon", "Cyclops Smith", "Cyclops Drone"],
+    "skills": { "knight": 60, "paladin": 60 },
+    "wiki": "Cyclopolis"
+  },
+  "Behemoths Forbidden Lands": {
+    "city": "Port Hope",
+    "creatures": ["Behemoth", "Hydra", "Giant Spider", "Stone Golem", "Carniphila"],
+    "skills": { "knight": 70, "paladin": 80 },
+    "wiki": "Forbidden Lands"
+  },
+  "Black Market": {
+    "city": "Liberty Bay",
+    "creatures": [
+      "Corym Vanguard",
+      "Forest Fury",
+      "Corym Skirmisher",
+      "Orc Berserker",
+      "Minotaur Guard"
+    ],
+    "skills": { "knight": 75 },
+    "wiki": "Corym Black Market"
+  },
+  "Blood Crabs Laguna Islands": {
+    "city": "Liberty Bay",
+    "creatures": ["Blood Crab", "Crab", "Thornback Tortoise", "Tortoise", "Amazon"],
+    "skills": { "knight": 65, "paladin": 50 },
+    "wiki": "Laguna Islands"
+  },
+  "Bloodfire Gorge": {
+    "city": "Roshamuul",
+    "creatures": ["Raubritter Skirmisher", "Raubritter Marksman", "Raubritter Chastener"],
+    "wiki": "Bloodfire Gorge"
+  },
+  "Book World: Chapter II": {
+    "city": "Edron",
+    "creatures": ["Bramble Wyrmling", "Hawk Hopper", "Bluebeak", "Lion Hydra", "Crusader"],
+    "wiki": "Book World"
+  },
+  "Book World: Chapter III": {
+    "city": "Edron",
+    "creatures": ["Bramble Wyrmling", "Hawk Hopper", "Bluebeak", "Lion Hydra", "Crusader"],
+    "wiki": "Book World"
+  },
+  "Book World: Chapter IV": {
+    "city": "Edron",
+    "creatures": ["Bramble Wyrmling", "Hawk Hopper", "Bluebeak", "Lion Hydra", "Crusader"],
+    "wiki": "Book World"
+  },
+  "Bulltaur Lair": {
+    "city": "Venore",
+    "creatures": ["Bulltaur Brute", "Bulltaur Alchemist", "Bulltaur Forgepriest"],
+    "wiki": "Bulltaur Lair"
+  },
+  "Bulltaurs": {
+    "city": "Venore",
+    "creatures": ["Bulltaur Brute", "Bulltaur Alchemist", "Bulltaur Forgepriest"],
+    "wiki": "Bulltaur Lair"
+  },
+  "Bulltaurs -2": {
+    "city": "Venore",
+    "creatures": ["Bulltaur Brute", "Bulltaur Alchemist", "Bulltaur Forgepriest"],
+    "wiki": "Bulltaur Lair"
+  },
+  "Buried Cathedral": {
+    "city": "Roshamuul",
+    "creatures": ["Burster Spectre", "Arachnophobica", "Gazer Spectre", "Ripper Spectre"],
+    "wiki": "Buried Cathedral"
+  },
+  "Buried Cathedral (Sanguine)": {
+    "city": "Roshamuul",
+    "creatures": ["Burster Spectre", "Arachnophobica", "Gazer Spectre", "Ripper Spectre"],
+    "wiki": "Buried Cathedral"
+  },
+  "Buried Cathedral -1": {
+    "city": "Roshamuul",
+    "creatures": ["Burster Spectre", "Arachnophobica", "Gazer Spectre", "Ripper Spectre"],
+    "wiki": "Buried Cathedral"
+  },
+  "Buried Cathedral -8": {
+    "city": "Roshamuul",
+    "creatures": ["Burster Spectre", "Arachnophobica", "Gazer Spectre", "Ripper Spectre"],
+    "wiki": "Buried Cathedral"
+  },
+  "Calassa": {
+    "city": "Liberty Bay",
+    "creatures": [
+      "Quara Predator",
+      "Quara Pincher",
+      "Quara Hydromancer",
+      "Quara Mantassin",
+      "Quara Constrictor"
+    ],
+    "skills": { "knight": 90, "paladin": 90 },
+    "wiki": "Calassa"
+  },
+  "Candia Mines -2": { "city": "Candia" },
+  "Candia Nibblemaws": { "city": "Candia" },
+  "Candia Nibblemaws (Chocolate Mines)": { "city": "Candia" },
+  "Carlin Cults": { "city": "Carlin" },
+  "Carlin Forest Fury": { "city": "Carlin" },
+  "Carnivora's Rock": {
+    "city": "Port Hope",
+    "creatures": ["Menacing Carnivor", "Spiky Carnivor", "Lumbering Carnivor"],
+    "wiki": "Carnivora's Rocks"
+  },
+  "Carnivora's Rocks": {
+    "city": "Port Hope",
+    "creatures": ["Menacing Carnivor", "Spiky Carnivor", "Lumbering Carnivor"],
+    "wiki": "Carnivora's Rocks"
+  },
+  "Carnivoras": {
+    "city": "Port Hope",
+    "creatures": ["Menacing Carnivor", "Spiky Carnivor", "Lumbering Carnivor"],
+    "wiki": "Carnivora's Rocks"
+  },
+  "Cemetery Quarter": {
+    "city": "Yalahar",
+    "creatures": ["Grim Reaper", "Nightmare", "Nightmare Scion", "Lich", "Banshee"],
+    "skills": { "knight": 55, "paladin": 60 },
+    "wiki": "Cemetery Quarter"
+  },
+  "Chor": {
+    "city": "Port Hope",
+    "creatures": ["Wyvern", "Lizard Templar", "Lizard Snakecharmer", "Lizard Sentinel", "Scarab"],
+    "skills": { "knight": 65, "paladin": 65 },
+    "wiki": "Chor"
+  },
+  "Chor (Runes)": {
+    "city": "Port Hope",
+    "creatures": ["Wyvern", "Lizard Templar", "Lizard Snakecharmer", "Lizard Sentinel", "Scarab"],
+    "skills": { "knight": 65, "paladin": 65 },
+    "wiki": "Chor"
+  },
+  "Cobra Basement -1": {
+    "city": "Ankrahmun",
+    "creatures": ["Cobra Vizier", "Cobra Scout", "Cobra Assassin"],
+    "wiki": "Cobra Bastion"
+  },
+  "Cobra Bastion": {
+    "city": "Ankrahmun",
+    "creatures": ["Cobra Vizier", "Cobra Scout", "Cobra Assassin"],
+    "wiki": "Cobra Bastion"
+  },
+  "Cobra Bastion -1": {
+    "city": "Ankrahmun",
+    "creatures": ["Cobra Vizier", "Cobra Scout", "Cobra Assassin"],
+    "wiki": "Cobra Bastion"
+  },
+  "Cobra Bastion -1 (Basement)": {
+    "city": "Ankrahmun",
+    "creatures": ["Cobra Vizier", "Cobra Scout", "Cobra Assassin"],
+    "wiki": "Cobra Bastion"
+  },
+  "Cobras": {
+    "city": "Ankrahmun",
+    "creatures": ["Cobra Vizier", "Cobra Scout", "Cobra Assassin"],
+    "wiki": "Cobra Bastion"
+  },
+  "Cobras -1": {
+    "city": "Ankrahmun",
+    "creatures": ["Cobra Vizier", "Cobra Scout", "Cobra Assassin"],
+    "wiki": "Cobra Bastion"
+  },
+  "Cormaya Dwarf Mines": {
+    "city": "Edron",
+    "creatures": ["Dwarf", "Dwarf Soldier", "Dwarf Guard", "Dwarf Geomancer"],
+    "skills": { "knight": 65, "paladin": 60 },
+    "wiki": "Cormaya Dwarf Cave"
+  },
+  "Corym's Port Hope": { "city": "Port Hope" },
+  "Coryms Port Hope": { "city": "Port Hope" },
+  "Coryms Port Hope (AOE)": { "city": "Port Hope" },
+  "Coryms Port Hope (Runes)": { "city": "Port Hope" },
+  "Coryms Port Hope (Stealth Ring)": { "city": "Port Hope" },
+  "Crocodiles Port Hope": { "city": "Port Hope" },
+  "Crumbling Caverns": {
+    "city": "Edron",
+    "creatures": ["Cinder Wyrmling", "Shell Drake"],
+    "wiki": "Crumbling Caverns"
+  },
+  "Cults Carlin": { "city": "Carlin" },
+  "Cults Yalahar": { "city": "Yalahar" },
+  "Cyclops Mistrock": {
+    "city": "Yalahar",
+    "creatures": ["Cyclops Smith", "Cyclops Drone", "Cyclops", "Blood Crab"],
+    "skills": { "knight": 65, "paladin": 60 },
+    "wiki": "Mistrock"
+  },
+  "Darashia Dragon Lair": {
+    "city": "Darashia",
+    "creatures": ["Dragon Lord", "Dragon", "Dragon Hatchling"],
+    "skills": { "knight": 70, "paladin": 75 },
+    "wiki": "Darashia Dragon Lair"
+  },
+  "Darashia Dragon Lords": {
+    "city": "Darashia",
+    "creatures": ["Dragon Lord", "Dragon", "Dragon Hatchling"],
+    "skills": { "knight": 70, "paladin": 75 },
+    "wiki": "Darashia Dragon Lair"
+  },
+  "Darashia Rotworm Caves": {
+    "city": "Darashia",
+    "creatures": ["Rotworm", "Carrion Worm"],
+    "skills": { "knight": 40, "paladin": 30 },
+    "wiki": "Darashia Rotworm Caves"
+  },
+  "Dark Faun Cave Feyrist": { "city": "Feyrist" },
+  "Dark Pyramid": {
+    "city": "Darashia",
+    "creatures": ["Minotaur Guard", "Minotaur Mage", "Mummy", "Minotaur Archer", "Minotaur"],
+    "skills": { "knight": 20, "paladin": 20 },
+    "wiki": "Dark Pyramid"
+  },
+  "Deep Desert": {
+    "city": "Darashia",
+    "creatures": ["Sandcrawler", "Skeleton Elite Warrior", "Undead Elite Gladiator"],
+    "wiki": "Deep Desert"
+  },
+  "Deep Desert (Darashia Skeletons)": {
+    "city": "Darashia",
+    "creatures": ["Skeleton Elite Warrior", "Sandcrawler", "Undead Elite Gladiator"],
+    "wiki": "Deep Desert"
+  },
+  "Deeper Banuta": {
+    "city": "Port Hope",
+    "creatures": ["Medusa", "Serpent Spawn", "Hellspawn", "Behemoth", "Hydra"],
+    "skills": { "knight": 90, "paladin": 80 },
+    "wiki": "Deeper Banuta"
+  },
+  "Deeper Banuta -6": {
+    "city": "Port Hope",
+    "creatures": ["Medusa", "Serpent Spawn", "Hellspawn", "Behemoth", "Hydra"],
+    "skills": { "knight": 90, "paladin": 80 },
+    "wiki": "Deeper Banuta"
+  },
+  "Deeper Banuta -8": {
+    "city": "Port Hope",
+    "creatures": ["Medusa", "Serpent Spawn", "Hellspawn", "Behemoth", "Hydra"],
+    "skills": { "knight": 90, "paladin": 80 },
+    "wiki": "Deeper Banuta"
+  },
+  "Deeper Ingol": { "city": "Ingol" },
+  "Demonwar Crypt (Both Spawns)": {
+    "city": "Edron",
+    "creatures": [
+      "Shaburak Demon",
+      "Askarak Demon",
+      "Askarak Lord",
+      "Shaburak Lord",
+      "Askarak Prince"
+    ],
+    "skills": { "knight": 80, "paladin": 80 },
+    "wiki": "Demonwar Crypt"
+  },
+  "Demonwar Crypt - Lower Floors": {
+    "city": "Edron",
+    "creatures": [
+      "Shaburak Demon",
+      "Askarak Demon",
+      "Askarak Lord",
+      "Shaburak Lord",
+      "Askarak Prince"
+    ],
+    "skills": { "knight": 80, "paladin": 80 },
+    "wiki": "Demonwar Crypt"
+  },
+  "Desecrated Glade": {
+    "city": "Kazordoon",
+    "creatures": ["Cave Parrot", "Orclops Doomhauler", "Orclops Ravager"],
+    "skills": { "knight": 85, "paladin": 85 },
+    "wiki": "Desecrated Glade"
+  },
+  "Desert Dungeon": {
+    "city": "Kazordoon",
+    "creatures": ["Banshee", "Orc Berserker", "Minotaur Guard", "Minotaur Mage", "Minotaur Archer"],
+    "skills": { "knight": 60, "paladin": 60 },
+    "wiki": "Desert Dungeon"
+  },
+  "Dragon Lords Darashia": {
+    "city": "Darashia",
+    "creatures": ["Dragon Lord", "Dragon", "Dragon Hatchling"],
+    "skills": { "knight": 70, "paladin": 75 },
+    "wiki": "Darashia Dragon Lair"
+  },
+  "Dragon Lords Fenrock": {
+    "city": "Yalahar",
+    "creatures": ["Dragon Lord", "Dragon Lord Hatchling"],
+    "skills": { "knight": 70, "paladin": 75 },
+    "wiki": "Fenrock Dragon Lair"
+  },
+  "Drefia Grim Reapers": {
+    "city": "Darashia",
+    "creatures": ["Grim Reaper", "Spectre", "Lich", "Banshee", "Necromancer"],
+    "skills": { "knight": 95, "paladin": 95 },
+    "wiki": "Drefia Grim Reaper Dungeons"
+  },
+  "Drefia Wyrm's Lair": {
+    "city": "Darashia",
+    "creatures": ["Grim Reaper", "Elder Wyrm", "Wyrm", "Necromancer", "Vampire"],
+    "skills": { "knight": 80, "paladin": 85 },
+    "wiki": "Drefia Wyrm Lair"
+  },
+  "Drillworm Cave": {
+    "city": "Kazordoon",
+    "creatures": ["Drillworm", "Giant Spider", "Earth Elemental", "Wyvern", "Stone Golem"],
+    "skills": { "knight": 90, "paladin": 95 },
+    "wiki": "Drillworm Caves"
+  },
+  "Dryad Gardens": {
+    "city": "Edron",
+    "creatures": ["Earth Elemental", "Forest Fury", "Wilting Leaf Golem", "Rabbit", "Deer"],
+    "skills": { "knight": 45, "paladin": 60 },
+    "wiki": "Dryad Gardens"
+  },
+  "East Bounac": {
+    "city": "Thais",
+    "creatures": [
+      "Ancient Lion Knight",
+      "Usurper Warlock",
+      "Usurper Knight",
+      "Usurper Archer",
+      "Crypt Warrior"
+    ],
+    "skills": { "knight": 100, "paladin": 100 },
+    "wiki": "Bounac"
+  },
+  "Edron Bonebeasts": {
+    "city": "Edron",
+    "creatures": ["Bonebeast", "Vile Grandmaster", "Hero", "Renegade Knight", "Vicious Squire"],
+    "wiki": "Old Fortress"
+  },
+  "Edron Earth Elementals": {
+    "city": "Edron",
+    "creatures": ["Earth Elemental", "Bog Raider"],
+    "skills": { "knight": 75, "paladin": 75 },
+    "wiki": "Edron Earth Elemental Cave"
+  },
+  "Edron Forgotten Tomb": { "city": "Edron" },
+  "Edron Heroes -2 & -3": { "city": "Edron" },
+  "Edron Mini Otherworld": {
+    "city": "Edron",
+    "creatures": ["Stabilizing Reality Reaver", "Stabilizing Dread Intruder"],
+    "wiki": "Otherworld (Edron)"
+  },
+  "Edron Old Fortress -1 (Bonebeasts)": {
+    "city": "Edron",
+    "creatures": ["Bonebeast", "Vile Grandmaster", "Hero", "Renegade Knight", "Vicious Squire"],
+    "wiki": "Old Fortress"
+  },
+  "Edron Old Fortress -2 & -3 (Hero)": {
+    "city": "Edron",
+    "creatures": ["Hero", "Vile Grandmaster", "Renegade Knight", "Vicious Squire", "Lich"],
+    "wiki": "Old Fortress"
+  },
+  "Edron Old Fortress Heroes": {
+    "city": "Edron",
+    "creatures": ["Vile Grandmaster", "Hero", "Renegade Knight", "Vicious Squire", "Lich"],
+    "wiki": "Old Fortress"
+  },
+  "Edron Old Fortress Heroes -2/-3": {
+    "city": "Edron",
+    "creatures": ["Vile Grandmaster", "Hero", "Renegade Knight", "Vicious Squire", "Lich"],
+    "wiki": "Old Fortress"
+  },
+  "Edron Orc Cults": { "city": "Edron" },
+  "Edron South Were": { "city": "Edron" },
+  "Edron South Werecreatures": { "city": "Edron" },
+  "Edron Tomb": { "city": "Edron" },
+  "Edron Vampire Crypt": {
+    "city": "Edron",
+    "creatures": ["Vampire Bride", "Vampire Viscount", "Vampire", "Bonebeast", "Necromancer"],
+    "wiki": "Edron Vampire Crypt"
+  },
+  "Edron Vampire Crypt -3": {
+    "city": "Edron",
+    "creatures": ["Vampire Bride", "Vampire Viscount", "Vampire", "Bonebeast", "Necromancer"],
+    "wiki": "Edron Vampire Crypt"
+  },
+  "Edron Vampire Crypt -4": {
+    "city": "Edron",
+    "creatures": ["Vampire Bride", "Vampire Viscount", "Vampire", "Bonebeast", "Necromancer"],
+    "wiki": "Edron Vampire Crypt"
+  },
+  "Edron Vampire Crypts": {
+    "city": "Edron",
+    "creatures": ["Vampire Bride", "Vampire Viscount", "Vampire", "Bonebeast", "Necromancer"],
+    "wiki": "Edron Vampire Crypt"
+  },
+  "Edron Vampires": {
+    "city": "Edron",
+    "creatures": ["Vampire Bride", "Vampire Viscount", "Vampire", "Bonebeast", "Necromancer"],
+    "wiki": "Edron Vampire Crypt"
+  },
+  "Edron Were Mobs": { "city": "Edron" },
+  "Edron Were South": { "city": "Edron" },
+  "Elder Wyrms Drefia": {
+    "city": "Darashia",
+    "creatures": ["Elder Wyrm", "Wyrm", "Grim Reaper", "Necromancer", "Vampire"],
+    "skills": { "knight": 80, "paladin": 85 },
+    "wiki": "Drefia Wyrm Lair"
+  },
+  "Elves Yalahar": { "city": "Yalahar" },
+  "Exotic Cave": {
+    "city": "Issavi",
+    "creatures": ["Exotic Cave Spider", "Exotic Bat"],
+    "wiki": "Exotic Cave"
+  },
+  "Falcons": {
+    "city": "Farmine",
+    "creatures": ["Falcon Paladin", "Falcon Knight", "Sandcrawler"],
+    "skills": { "knight": 100, "paladin": 100 },
+    "wiki": "Falcon Bastion"
+  },
+  "Falcons (Sanguine)": {
+    "city": "Farmine",
+    "creatures": ["Falcon Paladin", "Falcon Knight", "Sandcrawler"],
+    "skills": { "knight": 100, "paladin": 100 },
+    "wiki": "Falcon Bastion"
+  },
+  "Fenrock Dragon Lords": {
+    "city": "Yalahar",
+    "creatures": ["Dragon Lord", "Dragon Lord Hatchling"],
+    "skills": { "knight": 70, "paladin": 75 },
+    "wiki": "Fenrock Dragon Lair"
+  },
+  "Feyrist Surface": { "city": "Feyrist" },
+  "Fire Dragon Dojo": {
+    "city": "Farmine",
+    "creatures": ["Lizard Chosen"],
+    "skills": { "knight": 95, "paladin": 90 },
+    "wiki": "Fire Dragon Dojo"
+  },
+  "Flimsy & Mean Lost Souls - Port Hope": { "city": "Port Hope" },
+  "Flimsy Lost Souls Port Hope": { "city": "Port Hope" },
+  "Flimsy Lost Souls Venore": { "city": "Venore" },
+  "Flimsy Port Hope": { "city": "Port Hope" },
+  "Flimsy Port Hope (-1 only)": { "city": "Port Hope" },
+  "Flimsy Port Hope (-1/-2)": { "city": "Port Hope" },
+  "Flimsy Venore (-1/-2)": { "city": "Venore" },
+  "Flimsy Venore -1": { "city": "Venore" },
+  "Forbidden Temple (Ankrahmun Cults)": {
+    "city": "Ankrahmun",
+    "creatures": [
+      "Enlightened of the Cult",
+      "Adept of the Cult",
+      "Acolyte of the Cult",
+      "Novice of the Cult",
+      "Lizard Templar"
+    ],
+    "skills": { "knight": 70, "paladin": 65 },
+    "wiki": "Forbidden Temple"
+  },
+  "Forsaken Crypt": {
+    "city": "Ab'Dendriel",
+    "creatures": ["Crypt Mage", "Roaming Dread", "Cyclursus"],
+    "wiki": "Forsaken Crypt"
+  },
+  "Gargoyle Cave Meriana": {
+    "city": "Liberty Bay",
+    "creatures": ["Gargoyle", "Stone Golem", "Blood Crab", "Thornback Tortoise", "Tarantula"],
+    "wiki": "Meriana Gargoyle Cave"
+  },
+  "Giant Spiders Port Hope": { "city": "Port Hope" },
+  "Giant Spiders Task - Port Hope": { "city": "Port Hope" },
+  "Glooth Bandits": {
+    "city": "Rathleton",
+    "creatures": ["Glooth Bandit", "Glooth Brigand"],
+    "wiki": "Glooth Bandit Hideouts"
+  },
+  "Glooth Bandits East": {
+    "city": "Rathleton",
+    "creatures": ["Glooth Bandit", "Glooth Brigand"],
+    "wiki": "Glooth Bandit Hideouts"
+  },
+  "Gnomprona": { "city": "Gnomprona" },
+  "Gnomprona - West": { "city": "Gnomprona" },
+  "Grimvale -4": {
+    "city": "Edron",
+    "creatures": ["Werebear", "Wereboar", "Werewolf", "Werebadger", "Bandit"],
+    "wiki": "Grimvale"
+  },
+  "Grounds of Undeath": {
+    "city": "Roshamuul",
+    "creatures": ["Hellflayer", "Undead Dragon", "Blightwalker", "Vexclaw", "Death Dragon"],
+    "wiki": "Grounds of Undeath"
+  },
+  "Haunted Temple": {
+    "city": "Port Hope",
+    "creatures": ["Thanatursus", "Gazer Spectre"],
+    "wiki": "Haunted Temple"
+  },
+  "Haunted Treelings Vengoth": {
+    "city": "Yalahar",
+    "creatures": ["Haunted Treeling", "Vampire", "Demon Skeleton", "Gargoyle", "Tarantula"],
+    "skills": { "knight": 45, "paladin": 60 },
+    "wiki": "Vengoth"
+  },
+  "Hive Stage 3": {
+    "city": "Gray Beach",
+    "creatures": ["Hive Pore", "Hive Overseer", "Crawler", "Waspoid", "Insectoid Worker"],
+    "skills": { "knight": 80, "paladin": 80 },
+    "wiki": "The Hive"
+  },
+  "Hive Surface": {
+    "city": "Gray Beach",
+    "creatures": ["Hive Pore", "Hive Overseer", "Crawler", "Waspoid", "Insectoid Worker"],
+    "skills": { "knight": 80, "paladin": 80 },
+    "wiki": "The Hive"
+  },
+  "Hydras Oramond": {
+    "city": "Rathleton",
+    "creatures": ["Hydra", "Bog Raider"],
+    "wiki": "Oramond Hydra/Bog Raider Cave"
+  },
+  "Ice Witch Temple (Zushuka)": {
+    "city": "Svargrond",
+    "creatures": [
+      "Ice Witch",
+      "Ice Golem",
+      "Crystal Spider",
+      "Frost Dragon Hatchling",
+      "Frost Dragon"
+    ],
+    "skills": { "knight": 80, "paladin": 75 },
+    "wiki": "Ice Witch Temple"
+  },
+  "Iksupan": {
+    "city": "Port Hope",
+    "creatures": ["Cursed Ape", "Iks Aucar", "Iks Pututu", "Iks Chuka", "Iks Churrascan"],
+    "wiki": "Iksupan"
+  },
+  "Iksupan Entrance": {
+    "city": "Port Hope",
+    "creatures": ["Cursed Ape", "Iks Aucar", "Iks Pututu", "Iks Chuka", "Iks Churrascan"],
+    "wiki": "Iksupan"
+  },
+  "Iksupan Last Stand": {
+    "city": "Port Hope",
+    "creatures": ["Mitmah Seer", "Mitmah Scout", "Iks Yapunac"],
+    "wiki": "Iksupan Last Stand"
+  },
+  "Iksupan Last Stand (Entrance)": {
+    "city": "Port Hope",
+    "creatures": ["Mitmah Seer", "Mitmah Scout", "Iks Yapunac"],
+    "wiki": "Iksupan Last Stand"
+  },
+  "Iksupan Occupied Sanctuary": {
+    "city": "Port Hope",
+    "creatures": ["Mitmah Seer", "Mitmah Scout", "Iks Yapunac"],
+    "wiki": "Iksupan Occupied Sanctuary"
+  },
+  "Ingol": { "city": "Ingol" },
+  "Ingol -1": { "city": "Ingol" },
+  "Ingol -2": { "city": "Ingol" },
+  "Ingol -3": { "city": "Ingol" },
+  "Ingol Surface": { "city": "Ingol" },
+  "Inner Hive": {
+    "city": "Gray Beach",
+    "creatures": ["Hive Pore", "Hive Overseer", "Crawler", "Waspoid", "Insectoid Worker"],
+    "skills": { "knight": 80, "paladin": 80 },
+    "wiki": "The Hive"
+  },
+  "Inner Hive Stage 2 (East)": {
+    "city": "Gray Beach",
+    "creatures": ["Hive Pore", "Hive Overseer", "Crawler", "Waspoid", "Insectoid Worker"],
+    "skills": { "knight": 80, "paladin": 80 },
+    "wiki": "The Hive"
+  },
+  "Issavi Crypt Wardens": { "city": "Issavi" },
+  "Issavi Goannas": { "city": "Issavi" },
+  "Issavi Goannas - Central Steppe": {
+    "city": "Issavi",
+    "creatures": ["Young Goanna", "Adult Goanna", "Sphinx", "Scorpion", "Crocodile"],
+    "wiki": "Kilmaresh Central Steppe"
+  },
+  "Issavi Ogre Mountain": { "city": "Issavi" },
+  "Issavi Ogres": { "city": "Issavi" },
+  "Issavi Puzzle": { "city": "Issavi" },
+  "Issavi Puzzle Chambers": { "city": "Issavi" },
+  "Issavi Sewers": {
+    "city": "Issavi",
+    "creatures": ["Burning Gladiator", "Black Sphinx Acolyte", "Priestess of the Wild Sun"],
+    "wiki": "Issavi Sewers"
+  },
+  "Issavi Sphinx & Crypt Wardens": { "city": "Issavi" },
+  "Issavi Sphinxes & Crypt Wardens": { "city": "Issavi" },
+  "Issavi Sphinxes Surface (SD)": { "city": "Issavi" },
+  "Issavi Surface (East)": { "city": "Issavi" },
+  "Issavi Surface (SD)": { "city": "Issavi" },
+  "Issavi Surface Goannas": { "city": "Issavi" },
+  "Jaded Roots": {
+    "city": "Northern Darama",
+    "creatures": [
+      "Sopping Corpus",
+      "Bloated Man-Maggot",
+      "Mycobiontic Beetle",
+      "Oozing Corpus",
+      "Decaying Totem"
+    ],
+    "wiki": "Jaded Roots"
+  },
+  "Kazordoon Mini Otherworld": { "city": "Kazordoon" },
+  "Kha'Zeel Ancient Scarabs": {
+    "city": "Ankrahmun",
+    "creatures": ["Ancient Scarab", "Scarab", "Larva"],
+    "skills": { "knight": 85, "paladin": 80 },
+    "wiki": "Kha'zeel Scarab Lair"
+  },
+  "Kha'zeel Scarab Lair": {
+    "city": "Ankrahmun",
+    "creatures": ["Ancient Scarab", "Scarab", "Larva"],
+    "skills": { "knight": 85, "paladin": 80 },
+    "wiki": "Kha'zeel Scarab Lair"
+  },
+  "Krailos Bug Cave": { "city": "Krailos" },
+  "Krailos Ogres Surface": {
+    "city": "Rathleton",
+    "creatures": ["Ogre Shaman", "Ogre Brute", "Ogre Savage", "Dragon Lord", "Pirat Cutthroat"],
+    "skills": { "knight": 85, "paladin": 85 },
+    "wiki": "Krailos Steppe"
+  },
+  "Krailos Ruins": {
+    "city": "Rathleton",
+    "creatures": ["Nightmare", "Undead Gladiator", "Nightmare scion"],
+    "skills": { "knight": 90, "paladin": 90 },
+    "wiki": "Krailos Ruins"
+  },
+  "Krailos Spiders Cave": {
+    "city": "Rathleton",
+    "creatures": ["Giant Spider", "Brimstone Bug", "Wailing Widow"],
+    "skills": { "knight": 85, "paladin": 85 },
+    "wiki": "Krailos Spider Lair"
+  },
+  "Krailos Surface": {
+    "city": "Rathleton",
+    "creatures": [
+      "Dragon Lord",
+      "Pirat Cutthroat",
+      "Dragon",
+      "Water Elemental",
+      "Pirate Buccaneer"
+    ],
+    "skills": { "knight": 85, "paladin": 85 },
+    "wiki": "Krailos Steppe"
+  },
+  "Laguna Blood Crabs": {
+    "city": "Liberty Bay",
+    "creatures": ["Blood Crab", "Crab", "Thornback Tortoise", "Tortoise", "Amazon"],
+    "skills": { "knight": 65, "paladin": 50 },
+    "wiki": "Laguna Islands"
+  },
+  "Laguna Islands": {
+    "city": "Liberty Bay",
+    "creatures": ["Blood Crab", "Thornback Tortoise", "Tortoise", "Amazon", "Toad"],
+    "skills": { "knight": 65, "paladin": 50 },
+    "wiki": "Laguna Islands"
+  },
+  "Laguna Islands (Profit)": {
+    "city": "Liberty Bay",
+    "creatures": ["Blood Crab", "Thornback Tortoise", "Tortoise", "Amazon", "Toad"],
+    "skills": { "knight": 65, "paladin": 50 },
+    "wiki": "Laguna Islands"
+  },
+  "Larvas": {
+    "city": "Ankrahmun",
+    "creatures": ["Larva", "Ancient Scarab", "Scarab"],
+    "skills": { "knight": 50, "paladin": 45 },
+    "wiki": "Larva Caves"
+  },
+  "Liberty Bay Bonelord Cave (Full Lap)": {
+    "city": "Liberty Bay",
+    "creatures": ["Bonelord", "Elder Bonelord", "Gazer", "Braindeath"],
+    "skills": { "knight": 55, "paladin": 60 },
+    "wiki": "Vandura Bonelord Cave"
+  },
+  "Liberty Bay Quaras": { "city": "Liberty Bay" },
+  "Liberty Bay Wyrms": {
+    "city": "Liberty Bay",
+    "creatures": ["Elder Wyrm", "Wyrm"],
+    "wiki": "Vandura Wyrm Cave"
+  },
+  "Lion's Rock": {
+    "city": "Darashia",
+    "creatures": [
+      "Roaring Lion",
+      "Ancient Scarab",
+      "Bonebeast",
+      "Demon Skeleton",
+      "Crypt Shambler"
+    ],
+    "wiki": "Lion's Rock"
+  },
+  "Lower Roshamuul": {
+    "city": "Roshamuul",
+    "creatures": ["Silencer", "Frazzlemaw", "Shock Head"],
+    "skills": { "knight": 95, "paladin": 100 },
+    "wiki": "Lower Roshamuul"
+  },
+  "Lower Spike": {
+    "city": "Kazordoon",
+    "creatures": ["Behemoth", "Dragon Lord", "Lost Husher", "Wyrm", "Lost Thrower"],
+    "skills": { "knight": 90, "paladin": 90 },
+    "wiki": "Lower Spike"
+  },
+  "Lower Spike -8": {
+    "city": "Kazordoon",
+    "creatures": ["Behemoth", "Dragon Lord", "Lost Husher", "Wyrm", "Lost Thrower"],
+    "skills": { "knight": 90, "paladin": 90 },
+    "wiki": "Lower Spike"
+  },
+  "Mammoths/Badgers Svargrond": { "city": "Svargrond" },
+  "Marapur Nagas": { "city": "Marapur" },
+  "Marapur Nagas (Soulkamas)": { "city": "Marapur" },
+  "Marapur Turtles": { "city": "Marapur" },
+  "Marapur Turtles and Foam Stalkers": { "city": "Marapur" },
+  "Medusa Tower": {
+    "city": "Port Hope",
+    "creatures": ["Medusa", "Serpent Spawn", "Behemoth", "Omnivora", "Clay Guardian"],
+    "wiki": "Medusa Tower"
+  },
+  "Meriana Gargoyle Cave": {
+    "city": "Liberty Bay",
+    "creatures": ["Gargoyle", "Stone Golem", "Blood Crab", "Thornback Tortoise", "Tarantula"],
+    "wiki": "Meriana Gargoyle Cave"
+  },
+  "Middle Spike": {
+    "city": "Kazordoon",
+    "creatures": ["Mutated Bat", "Ancient Scarab", "Bonebeast", "Earth Elemental", "Mutated Rat"],
+    "skills": { "knight": 80, "paladin": 80 },
+    "wiki": "Middle Spike"
+  },
+  "Middle Spike (Hard!)": {
+    "city": "Kazordoon",
+    "creatures": ["Mutated Bat", "Ancient Scarab", "Bonebeast", "Earth Elemental", "Mutated Rat"],
+    "skills": { "knight": 80, "paladin": 80 },
+    "wiki": "Middle Spike"
+  },
+  "Mini Roshamuul": { "city": "Roshamuul" },
+  "Mini Roshamuul Feyrist": { "city": "Roshamuul" },
+  "Minotaur Cults": {
+    "city": "Thais",
+    "creatures": ["Minotaur Cult Follower", "Minotaur Cult Zealot", "Minotaur Cult Prophet"],
+    "skills": { "knight": 70, "paladin": 80 },
+    "wiki": "Minotaurs Cult Cave"
+  },
+  "Minotaurs Darashia (Stealth Ring)": { "city": "Darashia" },
+  "Misguided": {
+    "city": "Thais",
+    "creatures": ["Misguided Thief", "Misguided Bully"],
+    "wiki": "Misguided Camp"
+  },
+  "Mistrock Cyclops": {
+    "city": "Yalahar",
+    "creatures": ["Cyclops Smith", "Cyclops Drone", "Cyclops", "Blood Crab"],
+    "skills": { "knight": 65, "paladin": 60 },
+    "wiki": "Mistrock"
+  },
+  "Mother of Scarabs Lair": {
+    "city": "Ankrahmun",
+    "creatures": ["Ancient Scarab", "Scarab", "Bonebeast", "Necromancer", "Mummy"],
+    "wiki": "Mother of Scarabs Lair"
+  },
+  "Mother of Scarabs Lair -3": {
+    "city": "Ankrahmun",
+    "creatures": ["Ancient Scarab", "Scarab", "Bonebeast", "Necromancer", "Mummy"],
+    "wiki": "Mother of Scarabs Lair"
+  },
+  "Mother of Scarabs Lair -3 (Mummy/Bonebeasts)": {
+    "city": "Ankrahmun",
+    "creatures": ["Ancient Scarab", "Bonebeast", "Mummy", "Scarab", "Necromancer"],
+    "wiki": "Mother of Scarabs Lair"
+  },
+  "Mother of Scarabs Lair -5 (Ancient Scarabs)": {
+    "city": "Ankrahmun",
+    "creatures": ["Ancient Scarab", "Scarab", "Bonebeast", "Necromancer", "Mummy"],
+    "wiki": "Mother of Scarabs Lair"
+  },
+  "Muggy Plains": {
+    "city": "Farmine",
+    "creatures": ["Mutated Bat", "Mutated Tiger", "Dragon", "Death Blob", "Killer Caiman"],
+    "skills": { "knight": 85, "paladin": 85 },
+    "wiki": "Muggy Plains"
+  },
+  "Mutated Human Yalahar": { "city": "Yalahar" },
+  "Mutated Humans Alchemist": {
+    "city": "Yalahar",
+    "creatures": ["Mutated Human", "Mutated Bat", "Mutated Tiger", "Mutated Rat", "Demon"],
+    "skills": { "knight": 60, "paladin": 55 },
+    "wiki": "Alchemist Quarter"
+  },
+  "Mutated Humans Yalahar": { "city": "Yalahar" },
+  "Netherworld": {
+    "city": "Venore",
+    "creatures": ["Freakish Lost Soul", "Mean Lost Soul", "Flimsy Lost Soul"],
+    "skills": { "knight": 300 },
+    "wiki": "Netherworld"
+  },
+  "Nightmare Isles": {
+    "city": "Darama",
+    "creatures": ["Terrorsleep", "Silencer", "Choking Fear", "Retching Horror"],
+    "wiki": "Nightmare Isles"
+  },
+  "Nightmare Scions Krailos": { "city": "Krailos" },
+  "Nimmersatt's Boss Floor (-6)": {
+    "city": "Zao",
+    "creatures": ["Mega Dragon", "Wardragon", "Dragolisk"],
+    "skills": { "knight": 115, "paladin": 115 },
+    "wiki": "Nimmersatt's Breeding Ground"
+  },
+  "Nimmersatt's Bottom Floor (-7)": {
+    "city": "Zao",
+    "creatures": ["Mega Dragon", "Wardragon", "Dragolisk"],
+    "skills": { "knight": 115, "paladin": 115 },
+    "wiki": "Nimmersatt's Breeding Ground"
+  },
+  "Nimmersatt's Breeding Ground": {
+    "city": "Zao",
+    "creatures": ["Mega Dragon", "Wardragon", "Dragolisk"],
+    "skills": { "knight": 115, "paladin": 115 },
+    "wiki": "Nimmersatt's Breeding Ground"
+  },
+  "Nimmersatt's Breeding Grounds": {
+    "city": "Zao",
+    "creatures": ["Mega Dragon", "Wardragon", "Dragolisk"],
+    "skills": { "knight": 115, "paladin": 115 },
+    "wiki": "Nimmersatt's Breeding Ground"
+  },
+  "Nimmersatt's Dragons -6 (Boss Floor)": {
+    "city": "Zao",
+    "creatures": ["Mega Dragon", "Wardragon", "Dragolisk"],
+    "skills": { "knight": 115, "paladin": 115 },
+    "wiki": "Nimmersatt's Breeding Ground"
+  },
+  "Nimmersatt's Dragons -7 (Bottom Floor)": {
+    "city": "Zao",
+    "creatures": ["Mega Dragon", "Wardragon", "Dragolisk"],
+    "skills": { "knight": 115, "paladin": 115 },
+    "wiki": "Nimmersatt's Breeding Ground"
+  },
+  "Nomad Cave": {
+    "city": "Ankrahmun",
+    "creatures": ["Nomad (Basic)", "Carrion Worm", "Scorpion", "Rotworm"],
+    "skills": { "knight": 30, "paladin": 30 },
+    "wiki": "Nomad Cave"
+  },
+  "Norcferatu Dungeons": {
+    "city": "Yalahar",
+    "creatures": [
+      "Norcferatu Nightweaver",
+      "Norcferatu Heartless",
+      "Orclops Bloodbreaker",
+      "Dworc Shadowstalker",
+      "Gloom Maw"
+    ],
+    "skills": { "knight": 120, "paladin": 115 },
+    "wiki": "Norcferatu Dungeons"
+  },
+  "Norcferatu Dungeons East": {
+    "city": "Yalahar",
+    "creatures": [
+      "Norcferatu Nightweaver",
+      "Norcferatu Heartless",
+      "Orclops Bloodbreaker",
+      "Dworc Shadowstalker",
+      "Gloom Maw"
+    ],
+    "skills": { "knight": 120, "paladin": 115 },
+    "wiki": "Norcferatu Dungeons"
+  },
+  "Norcferatu Dungeons West": {
+    "city": "Yalahar",
+    "creatures": [
+      "Norcferatu Nightweaver",
+      "Norcferatu Heartless",
+      "Orclops Bloodbreaker",
+      "Dworc Shadowstalker",
+      "Gloom Maw"
+    ],
+    "skills": { "knight": 120, "paladin": 115 },
+    "wiki": "Norcferatu Dungeons"
+  },
+  "Norcferatu Fortress": {
+    "city": "Yalahar",
+    "creatures": [
+      "Norcferatu Nightweaver",
+      "Norcferatu Heartless",
+      "Orclops Bloodbreaker",
+      "Dworc Shadowstalker",
+      "Gloom Maw"
+    ],
+    "wiki": "Norcferatu Fortress"
+  },
+  "Okolnir": {
+    "city": "Svargrond",
+    "creatures": ["Frost Dragon Hatchling", "Frost Dragon"],
+    "skills": { "knight": 85, "paladin": 85 },
+    "wiki": "Okolnir"
+  },
+  "Okolnir Frost Dragons": {
+    "city": "Svargrond",
+    "creatures": ["Frost Dragon Hatchling", "Frost Dragon"],
+    "skills": { "knight": 85, "paladin": 85 },
+    "wiki": "Okolnir"
+  },
+  "Old Fortress - Hero Cave": {
+    "city": "Edron",
+    "creatures": ["Hero", "Vile Grandmaster", "Renegade Knight", "Vicious Squire", "Lich"],
+    "wiki": "Old Fortress"
+  },
+  "Old Fortress Bonebeasts -1": {
+    "city": "Edron",
+    "creatures": ["Bonebeast", "Vile Grandmaster", "Hero", "Renegade Knight", "Vicious Squire"],
+    "wiki": "Old Fortress"
+  },
+  "Old Fortress Heroes": {
+    "city": "Edron",
+    "creatures": ["Vile Grandmaster", "Hero", "Renegade Knight", "Vicious Squire", "Lich"],
+    "wiki": "Old Fortress"
+  },
+  "Old Masonry (Death portal)": {
+    "city": "Ab'Dendriel",
+    "creatures": [
+      "Vile Grandmaster",
+      "Renegade Knight",
+      "Lich",
+      "Vicious Squire",
+      "Undead Gladiator"
+    ],
+    "skills": { "knight": 90, "paladin": 90 },
+    "wiki": "Old Masonry"
+  },
+  "Oramond Abandoned Sewers": {
+    "city": "Rathleton",
+    "creatures": ["Demon", "Grim Reaper", "Metal Gargoyle"],
+    "wiki": "Abandoned Sewers"
+  },
+  "Oramond Catacombs": { "city": "Oramond" },
+  "Oramond Catacombs (No Fatal Hold)": { "city": "Oramond" },
+  "Oramond Fury": {
+    "city": "Rathleton",
+    "creatures": ["Fury", "Undead Dragon", "Dark Torturer", "Lost Soul", "Betrayed Wraith"],
+    "wiki": "Oramond Fury Dungeon"
+  },
+  "Oramond Fury Dungeon": {
+    "city": "Rathleton",
+    "creatures": ["Fury", "Undead Dragon", "Dark Torturer", "Lost Soul", "Betrayed Wraith"],
+    "wiki": "Oramond Fury Dungeon"
+  },
+  "Oramond Golem Raid (Active)": {
+    "city": "Rathleton",
+    "creatures": ["War Golem", "Rustheap Golem", "Glooth Golem", "Worker Golem", "Behemoth"],
+    "wiki": "Oramond Factory Raids"
+  },
+  "Oramond Hideout -1": { "city": "Oramond" },
+  "Oramond Hydras": {
+    "city": "Rathleton",
+    "creatures": ["Hydra", "Bog Raider"],
+    "wiki": "Oramond Hydra/Bog Raider Cave"
+  },
+  "Oramond Minotaur South Plains": { "city": "Oramond" },
+  "Oramond Minotaurs": {
+    "city": "Rathleton",
+    "creatures": [
+      "Minotaur Hunter",
+      "Minotaur Amazon",
+      "Mooh'Tah Warrior",
+      "Worm Priestess",
+      "Execowtioner"
+    ],
+    "wiki": "Oramond Minotaur Camp"
+  },
+  "Oramond Minotaurs South": { "city": "Oramond" },
+  "Oramond Mountain Hideout": { "city": "Oramond" },
+  "Oramond Mountain Hideout -1/-2": { "city": "Oramond" },
+  "Oramond West": {
+    "city": "Rathleton",
+    "creatures": [
+      "Devourer",
+      "Rot Elemental",
+      "Glooth Blob",
+      "Blood Beast",
+      "Quara Constrictor Scout"
+    ],
+    "wiki": "Oramond/Western Plains"
+  },
+  "Oramond West (No Quara Raid)": {
+    "city": "Rathleton",
+    "creatures": [
+      "Quara Constrictor Scout",
+      "Quara Pincher Scout",
+      "Quara Predator Scout",
+      "Quara Hydromancer Scout",
+      "Devourer"
+    ],
+    "wiki": "Oramond/Western Plains"
+  },
+  "Oramond West (Quara Raid)": {
+    "city": "Rathleton",
+    "creatures": [
+      "Quara Constrictor Scout",
+      "Quara Pincher Scout",
+      "Quara Predator Scout",
+      "Quara Hydromancer Scout",
+      "Devourer"
+    ],
+    "wiki": "Oramond/Western Plains"
+  },
+  "Oramond Wildlife Raid": {
+    "city": "Rathleton",
+    "creatures": ["War Golem", "Behemoth", "Elder Wyrm", "Rustheap Golem", "Glooth Golem"],
+    "wiki": "Oramond Factory Raids"
+  },
+  "Oramond Wildlife Raid (Active)": {
+    "city": "Rathleton",
+    "creatures": ["War Golem", "Behemoth", "Elder Wyrm", "Rustheap Golem", "Glooth Golem"],
+    "wiki": "Oramond Factory Raids"
+  },
+  "Oramond Wildlife Raid (Inactive)": {
+    "city": "Rathleton",
+    "creatures": ["War Golem", "Behemoth", "Elder Wyrm", "Rustheap Golem", "Glooth Golem"],
+    "wiki": "Oramond Factory Raids"
+  },
+  "Oskayaat Werecrocodiles": { "city": "Oskayaat" },
+  "Oskayaat Weretigers": { "city": "Oskayaat" },
+  "Oskayaat Weretigers -2": { "city": "Oskayaat" },
+  "Otherworld": {
+    "city": "Svargrond",
+    "creatures": ["Sparkion", "Breach Brood", "Reality Reaver", "Dread Intruder", "Charger"],
+    "wiki": "Otherworld"
+  },
+  "Otherworld (Edron)": {
+    "city": "Edron",
+    "creatures": ["Stabilizing Reality Reaver", "Stabilizing Dread Intruder"],
+    "wiki": "Otherworld (Edron)"
+  },
+  "Otherworld (Kazordoon)": {
+    "city": "Svargrond",
+    "creatures": ["Sparkion", "Breach Brood", "Reality Reaver", "Dread Intruder", "Charger"],
+    "wiki": "Otherworld"
+  },
+  "Otherworld (Sanguine)": {
+    "city": "Svargrond",
+    "creatures": ["Sparkion", "Breach Brood", "Reality Reaver", "Dread Intruder", "Charger"],
+    "wiki": "Otherworld"
+  },
+  "Otherworld Edron": {
+    "city": "Edron",
+    "creatures": ["Stabilizing Reality Reaver", "Stabilizing Dread Intruder"],
+    "wiki": "Otherworld (Edron)"
+  },
+  "Otherworld Kazordoon (Dwarf Bridge)": { "city": "Kazordoon" },
+  "Peninsula Tomb": {
+    "city": "Ankrahmun",
+    "creatures": ["Vampire Bride", "Ancient Scarab", "Bonebeast", "Necromancer", "Vampire"],
+    "skills": { "knight": 45, "paladin": 45 },
+    "wiki": "Peninsula Tomb"
+  },
+  "Pirates Yalahar": { "city": "Yalahar" },
+  "Pirats Mine": {
+    "city": "Issavi",
+    "creatures": ["Pirat Cutthroat", "Pirat Bombardier", "Pirat Scoundrel"],
+    "wiki": "Pirat Mine"
+  },
+  "Pirats Ship (The Wreckoning)": {
+    "city": "Issavi",
+    "creatures": ["Pirat Mate", "Pirat Cutthroat", "Pirat Bombardier", "Pirat Scoundrel"],
+    "wiki": "The Wreckoning"
+  },
+  "Pirats The Wreckoning": {
+    "city": "Issavi",
+    "creatures": ["Pirat Mate", "Pirat Cutthroat", "Pirat Bombardier", "Pirat Scoundrel"],
+    "wiki": "The Wreckoning"
+  },
+  "Pirats Wreckoning": {
+    "city": "Issavi",
+    "creatures": ["Pirat Mate", "Pirat Cutthroat", "Pirat Bombardier", "Pirat Scoundrel"],
+    "wiki": "The Wreckoning"
+  },
+  "Podzilla Quara": {
+    "city": "Oramond",
+    "creatures": [
+      "Quara Plunderer",
+      "Quara Looter",
+      "Quara Raider",
+      "Grove Guardian",
+      "Herd Weevil"
+    ],
+    "skills": { "knight": 110, "paladin": 110 },
+    "wiki": "Podzilla"
+  },
+  "Podzilla Quaras": {
+    "city": "Oramond",
+    "creatures": [
+      "Quara Plunderer",
+      "Quara Looter",
+      "Quara Raider",
+      "Grove Guardian",
+      "Herd Weevil"
+    ],
+    "skills": { "knight": 110, "paladin": 110 },
+    "wiki": "Podzilla"
+  },
+  "Port Hope Flimsies -1 and -2": { "city": "Port Hope" },
+  "Port Hope Flimsies -1 only": { "city": "Port Hope" },
+  "Port Hope Swamp Trolls": {
+    "city": "Port Hope",
+    "creatures": ["Swamp Troll", "Skeleton", "Poison Spider", "Cave Rat", "Bug"],
+    "skills": { "knight": 15, "paladin": 15 },
+    "wiki": "Port Hope Swamp Trolls"
+  },
+  "Port Hope Tarantulas Far East": { "city": "Port Hope" },
+  "Prison -1": {
+    "city": "Roshamuul",
+    "creatures": [
+      "Bronze Prison Key",
+      "Copper Prison Key",
+      "Silver Prison Key",
+      "Golden Prison Key",
+      "Juggernaut"
+    ],
+    "skills": { "knight": 100, "paladin": 110 },
+    "wiki": "Roshamuul Prison"
+  },
+  "Prison -2": {
+    "city": "Roshamuul",
+    "creatures": [
+      "Bronze Prison Key",
+      "Copper Prison Key",
+      "Silver Prison Key",
+      "Golden Prison Key",
+      "Juggernaut"
+    ],
+    "skills": { "knight": 100, "paladin": 110 },
+    "wiki": "Roshamuul Prison"
+  },
+  "Prison -3": {
+    "city": "Roshamuul",
+    "creatures": [
+      "Bronze Prison Key",
+      "Copper Prison Key",
+      "Silver Prison Key",
+      "Golden Prison Key",
+      "Juggernaut"
+    ],
+    "skills": { "knight": 100, "paladin": 110 },
+    "wiki": "Roshamuul Prison"
+  },
+  "Quaras Liberty Bay": { "city": "Liberty Bay" },
+  "Radiant Ascendency": {
+    "city": "Marapur",
+    "creatures": [
+      "Radiant Templar",
+      "Radiant Inquisitor",
+      "Radiant Zealot",
+      "Devoted Radiant Templar",
+      "Devoted Radiant Inquisitor"
+    ],
+    "wiki": "Radiant Ascendancy"
+  },
+  "Radiant Skyhold": {
+    "city": "Marapur",
+    "creatures": [
+      "Radiant Warden",
+      "Radiant Paragon",
+      "Radiant Acolyte",
+      "Devoted Radiant Warden",
+      "Devoted Radiant Paragon"
+    ],
+    "wiki": "Radiant Skyhold"
+  },
+  "Ramoa Surface": {
+    "city": "Liberty Bay",
+    "creatures": ["Giant Spider", "Lich", "Water Elemental", "Bonebeast", "Necromancer"],
+    "skills": { "knight": 70, "paladin": 70 },
+    "wiki": "Ramoa"
+  },
+  "Raubritters Bloodfire Gorge": {
+    "city": "Roshamuul",
+    "creatures": ["Raubritter Skirmisher", "Raubritter Marksman", "Raubritter Chastener"],
+    "wiki": "Bloodfire Gorge"
+  },
+  "Replica Dungeon": {
+    "city": "Port Hope",
+    "creatures": ["Iron Servant Replica", "Golden Servant Replica", "Diamond Servant Replica"],
+    "skills": { "knight": 85, "paladin": 85 },
+    "wiki": "Replica Dungeon"
+  },
+  "Roshamuul Bones": { "city": "Roshamuul" },
+  "Roshamuul Mines": { "city": "Roshamuul", "wiki": "Roshamuul Mines" },
+  "Roshamuul Mines (Terrorsleeps)": { "city": "Roshamuul", "wiki": "Roshamuul Mines" },
+  "Roshamuul Shockheads": { "city": "Roshamuul" },
+  "Roshamuul Shockheads & Bones": { "city": "Roshamuul" },
+  "Roshamuul Terrorsleep Mines": { "city": "Roshamuul" },
+  "Roshamuul West": { "city": "Roshamuul" },
+  "Rotworms Liberty Bay": {
+    "city": "Liberty Bay",
+    "creatures": ["Rotworm", "Tarantula", "Carrion Worm", "Centipede", "Poison Spider"],
+    "skills": { "knight": 20, "paladin": 20 },
+    "wiki": "Vandura Rotworm Cave"
+  },
+  "Rotworms Liberty Bay/Darashia": { "city": "Darashia" },
+  "Sea Serpents North Cave": {
+    "city": "Svargrond",
+    "creatures": ["Sea Serpent", "Young Sea Serpent", "Deepsea Blood Crab"],
+    "skills": { "knight": 85, "paladin": 85 },
+    "wiki": "Sea Serpent Area"
+  },
+  "Seacrest Serpents": {
+    "city": "Rathleton",
+    "creatures": [
+      "Seacrest Serpent",
+      "Seacrest Serpent\n <!-- during world change -->",
+      "Sea Serpent",
+      "Young Sea Serpent",
+      "Quara Predator"
+    ],
+    "wiki": "Seacrest Grounds"
+  },
+  "Seacrest Serpents Birthing Grounds": {
+    "city": "Rathleton",
+    "creatures": [
+      "Seacrest Serpent",
+      "Seacrest Serpent\n <!-- during world change -->",
+      "Sea Serpent",
+      "Young Sea Serpent",
+      "Quara Predator"
+    ],
+    "wiki": "Seacrest Grounds"
+  },
+  "Secret Library": {
+    "city": "Carlin",
+    "creatures": ["Rage Squid", "Squid Warden", "Burning Book", "Icecold Book", "Flying Book"],
+    "wiki": "Secret Library"
+  },
+  "Souleater Mountain": {
+    "city": "Farmine",
+    "creatures": ["Souleater", "Mutated Bat", "Mutated Tiger", "Mutated Rat", "Death Blob"],
+    "skills": { "knight": 95, "paladin": 90 },
+    "wiki": "Souleater Mountains"
+  },
+  "Sphinx Issavi": { "city": "Issavi" },
+  "Sphinx/Crypt Warden Issavi": { "city": "Issavi" },
+  "Stampor Cave": {
+    "city": "Farmine",
+    "creatures": ["Stampor"],
+    "skills": { "knight": 80, "paladin": 75 },
+    "wiki": "Stampor Cave"
+  },
+  "Summer Court": {
+    "city": "Feyrist",
+    "creatures": [
+      "Crazed Summer Vanguard",
+      "Crazed Summer Rearguard",
+      "Thanatursus",
+      "Arachnophobica",
+      "Lacewing Moth"
+    ],
+    "skills": { "knight": 100, "paladin": 100 },
+    "wiki": "Court of Summer"
+  },
+  "Summer Court (Sanguine)": {
+    "city": "Feyrist",
+    "creatures": [
+      "Crazed Summer Vanguard",
+      "Crazed Summer Rearguard",
+      "Thanatursus",
+      "Arachnophobica",
+      "Lacewing Moth"
+    ],
+    "skills": { "knight": 100, "paladin": 100 },
+    "wiki": "Court of Summer"
+  },
+  "Sunken Quarter": {
+    "city": "Yalahar",
+    "creatures": [
+      "Quara Predator",
+      "Quara Pincher",
+      "Quara Hydromancer",
+      "Quara Mantassin",
+      "Quara Constrictor"
+    ],
+    "skills": { "knight": 75, "paladin": 75 },
+    "wiki": "Sunken Quarter"
+  },
+  "Swamp Trolls Port Hope/Venore": { "city": "Port Hope" },
+  "Tarantulas Port Hope": {
+    "city": "Port Hope",
+    "creatures": ["Tarantula", "Toad", "Centipede", "Poison Spider", "Spider"],
+    "skills": { "knight": 60, "paladin": 50 },
+    "wiki": "Tiquanda/Tarantula Caves"
+  },
+  "Targuna Infernoids": { "city": "Targuna" },
+  "Targuna Lizards": { "city": "Targuna" },
+  "Targuna Pirates": { "city": "Targuna" },
+  "Terramite Breeding Tunnels": {
+    "city": "Darashia",
+    "creatures": ["Terramite"],
+    "skills": { "knight": 60, "paladin": 60 },
+    "wiki": "Terramite Breeding Tunnels"
+  },
+  "Terramites Darashia": {
+    "city": "Ankrahmun",
+    "creatures": ["Terramite"],
+    "skills": { "knight": 60, "paladin": 60 },
+    "wiki": "Darama Terramite Cave"
+  },
+  "Tiquanda Laboratory": {
+    "city": "Port Hope",
+    "creatures": ["Humongous Fungus", "Mutated Human", "Carniphila", "Swampling", "Spit Nettle"],
+    "skills": { "knight": 60, "paladin": 60 },
+    "wiki": "Tiquanda Laboratory"
+  },
+  "Tiquanda Tarantula Caves": {
+    "city": "Port Hope",
+    "creatures": ["Tarantula", "Toad", "Centipede", "Poison Spider", "Spider"],
+    "skills": { "knight": 60, "paladin": 50 },
+    "wiki": "Tiquanda/Tarantula Caves"
+  },
+  "True Asuras": {
+    "city": "Port Hope",
+    "creatures": [
+      "True Dawnfire Asura",
+      "True Midnight Asura",
+      "True Frost Flower Asura",
+      "Hellhound",
+      "Hellspawn"
+    ],
+    "skills": { "knight": 110, "paladin": 115 },
+    "wiki": "Asura Vaults"
+  },
+  "Unhallowed Crypt": {
+    "city": "Ab'Dendriel",
+    "creatures": ["Crypt Fiend", "Crypt Construct", "Creepy Crawler"],
+    "wiki": "Unhallowed Crypt"
+  },
+  "Upper Roshamuul": {
+    "city": "Roshamuul",
+    "creatures": ["Terrorsleep", "Guzzlemaw", "Silencer", "Feversleep", "Choking Fear"],
+    "skills": { "knight": 100, "paladin": 110 },
+    "wiki": "Upper Roshamuul"
+  },
+  "Upper Roshamuul (North + South)": {
+    "city": "Roshamuul",
+    "creatures": ["Terrorsleep", "Guzzlemaw", "Silencer", "Feversleep", "Choking Fear"],
+    "skills": { "knight": 100, "paladin": 110 },
+    "wiki": "Upper Roshamuul"
+  },
+  "Upper Roshamuul (South only)": {
+    "city": "Roshamuul",
+    "creatures": ["Terrorsleep", "Guzzlemaw", "Silencer", "Feversleep", "Choking Fear"],
+    "skills": { "knight": 100, "paladin": 110 },
+    "wiki": "Upper Roshamuul"
+  },
+  "Upper Spike": {
+    "city": "Kazordoon",
+    "creatures": [
+      "Corym Vanguard",
+      "Corym Skirmisher",
+      "Demon Skeleton",
+      "Crypt Shambler",
+      "Gargoyle"
+    ],
+    "skills": { "knight": 60, "paladin": 60 },
+    "wiki": "Upper Spike"
+  },
+  "Upper Spike (Runes)": {
+    "city": "Kazordoon",
+    "creatures": [
+      "Corym Vanguard",
+      "Corym Skirmisher",
+      "Demon Skeleton",
+      "Crypt Shambler",
+      "Gargoyle"
+    ],
+    "skills": { "knight": 60, "paladin": 60 },
+    "wiki": "Upper Spike"
+  },
+  "Vengoth Haunted Treelings": {
+    "city": "Yalahar",
+    "creatures": ["Haunted Treeling", "Vampire", "Demon Skeleton", "Gargoyle", "Tarantula"],
+    "skills": { "knight": 45, "paladin": 60 },
+    "wiki": "Vengoth"
+  },
+  "Venore Dragon Lair": {
+    "city": "Venore",
+    "creatures": ["Dragon Lord", "Dragon", "Dragon Lord Hatchling", "Dragon Hatchling", "Scorpion"],
+    "skills": { "knight": 80, "paladin": 75 },
+    "wiki": "Venore Dragon Lair"
+  },
+  "Venore Flimsies": { "city": "Venore" },
+  "Venore Flimsies -1": { "city": "Venore" },
+  "Venore Flimsies -1 and -2": { "city": "Venore" },
+  "Venore Flimsies -1, -2 and -3": { "city": "Venore" },
+  "Venore Rotworm Cave": { "city": "Venore" },
+  "Warzone 1": {
+    "city": "Kazordoon",
+    "creatures": ["Humongous Fungus", "Armadile", "Stone Devourer", "Hideous Fungus"],
+    "wiki": "Warzone 1"
+  },
+  "Warzone 2": {
+    "city": "Kazordoon",
+    "creatures": ["Lava Golem", "Weeper", "Lost Berserker", "Magma Crawler", "Infected Weeper"],
+    "wiki": "Warzone 2"
+  },
+  "Warzone 3": {
+    "city": "Kazordoon",
+    "creatures": [
+      "Cliff Strider",
+      "Orewalker",
+      "Ironblight",
+      "Lost Berserker",
+      "Minion of Versperoth"
+    ],
+    "wiki": "Warzone 3"
+  },
+  "Warzone 4": {
+    "city": "Kazordoon",
+    "creatures": ["Lava Lurker", "Chasm Spawn", "Elder Wyrm", "Drillworm", "Mole"],
+    "wiki": "Warzone 4"
+  },
+  "Warzone 5": {
+    "city": "Kazordoon",
+    "creatures": [
+      "Tunnel Tyrant",
+      "Cave Devourer",
+      "High Voltage Elemental",
+      "Ember Beast",
+      "The Count Of The Core"
+    ],
+    "wiki": "Warzone 5"
+  },
+  "Warzone 6": {
+    "city": "Kazordoon",
+    "creatures": ["Humongous Fungus", "Diremaw", "Deepworm", "Mole", "Spit Nettle"],
+    "wiki": "Warzone 6"
+  },
+  "Water Elementals - Port Hope": { "city": "Port Hope" },
+  "Water Elementals Port Hope": { "city": "Port Hope" },
+  "Water Elementals South Port Hope": { "city": "Port Hope" },
+  "Water Elementals West Port Hope": { "city": "Port Hope" },
+  "Werebadgers Grimvale -1": {
+    "city": "Edron",
+    "creatures": ["Werebadger", "Werebear", "Wereboar", "Werewolf", "Bandit"],
+    "wiki": "Grimvale"
+  },
+  "West Roshamuul": { "city": "Roshamuul" },
+  "Wild Life Raid - Oramond": {
+    "city": "Rathleton",
+    "creatures": ["War Golem", "Behemoth", "Elder Wyrm", "Rustheap Golem", "Glooth Golem"],
+    "wiki": "Oramond Factory Raids"
+  },
+  "Wildlife Raid (Active)": {
+    "city": "Rathleton",
+    "creatures": ["War Golem", "Behemoth", "Elder Wyrm", "Rustheap Golem", "Glooth Golem"],
+    "wiki": "Oramond Factory Raids"
+  },
+  "Winter Court": {
+    "city": "Svargrond",
+    "creatures": [
+      "Crazed Winter Vanguard",
+      "Crazed Winter Rearguard",
+      "Thanatursus",
+      "Arachnophobica",
+      "Hibernal Moth"
+    ],
+    "skills": { "knight": 100, "paladin": 100 },
+    "wiki": "Court of Winter"
+  },
+  "Winter Court (Castle Only)": {
+    "city": "Svargrond",
+    "creatures": [
+      "Crazed Winter Vanguard",
+      "Crazed Winter Rearguard",
+      "Thanatursus",
+      "Arachnophobica",
+      "Hibernal Moth"
+    ],
+    "skills": { "knight": 100, "paladin": 100 },
+    "wiki": "Court of Winter"
+  },
+  "Winter Court (Full Lap)": {
+    "city": "Svargrond",
+    "creatures": [
+      "Crazed Winter Vanguard",
+      "Crazed Winter Rearguard",
+      "Thanatursus",
+      "Arachnophobica",
+      "Hibernal Moth"
+    ],
+    "skills": { "knight": 100, "paladin": 100 },
+    "wiki": "Court of Winter"
+  },
+  "Winter Court (Sanguine)": {
+    "city": "Svargrond",
+    "creatures": [
+      "Crazed Winter Vanguard",
+      "Crazed Winter Rearguard",
+      "Thanatursus",
+      "Arachnophobica",
+      "Hibernal Moth"
+    ],
+    "skills": { "knight": 100, "paladin": 100 },
+    "wiki": "Court of Winter"
+  },
+  "Winter Dream Court": {
+    "city": "Svargrond",
+    "creatures": [
+      "Crazed Winter Vanguard",
+      "Crazed Winter Rearguard",
+      "Thanatursus",
+      "Arachnophobica",
+      "Hibernal Moth"
+    ],
+    "skills": { "knight": 100, "paladin": 100 },
+    "wiki": "Court of Winter"
+  },
+  "Wyrms Liberty Bay": {
+    "city": "Liberty Bay",
+    "creatures": ["Elder Wyrm", "Wyrm"],
+    "wiki": "Vandura Wyrm Cave"
+  },
+  "Wyrms Liberty Bay -1": {
+    "city": "Liberty Bay",
+    "creatures": ["Elder Wyrm", "Wyrm"],
+    "wiki": "Vandura Wyrm Cave"
+  },
+  "Yalahar Alchemist Center": {
+    "city": "Yalahar",
+    "creatures": ["Demon", "Plaguesmith", "Nightmare", "Nightmare Scion", "Bog Raider"],
+    "skills": { "knight": 60, "paladin": 55 },
+    "wiki": "Alchemist Quarter"
+  },
+  "Yalahar Arena": { "city": "Yalahar" },
+  "Yalahar Bog Raiders Central": { "city": "Yalahar" },
+  "Yalahar Cults": { "city": "Yalahar" },
+  "Yalahar Djinns": { "city": "Yalahar" },
+  "Yalahar Dragons": { "city": "Yalahar" },
+  "Yalahar Grim Reapers": { "city": "Yalahar" },
+  "Yalahar Grim Reapers (Advanced)": { "city": "Yalahar" },
+  "Yalahar Mutated Tigers": { "city": "Yalahar" },
+  "Yalahar Sunken Quaras": {
+    "city": "Yalahar",
+    "creatures": [
+      "Quara Predator",
+      "Quara Pincher",
+      "Quara Hydromancer",
+      "Quara Mantassin",
+      "Quara Constrictor"
+    ],
+    "skills": { "knight": 75, "paladin": 75 },
+    "wiki": "Sunken Quarter"
+  },
+  "Yalahar Sunken Quarter": {
+    "city": "Yalahar",
+    "creatures": [
+      "Quara Predator",
+      "Quara Pincher",
+      "Quara Hydromancer",
+      "Quara Mantassin",
+      "Quara Constrictor"
+    ],
+    "skills": { "knight": 75, "paladin": 75 },
+    "wiki": "Sunken Quarter"
+  },
+  "Yielothax": {
+    "city": "Farmine",
+    "creatures": ["Yielothax", "Death Blob", "Sandcrawler", "Gnarlhound"],
+    "skills": { "knight": 80, "paladin": 80 },
+    "wiki": "Yielothax Dimension"
+  },
+  "Yielothax Dimension": {
+    "city": "Farmine",
+    "creatures": ["Yielothax", "Death Blob", "Sandcrawler", "Gnarlhound"],
+    "skills": { "knight": 80, "paladin": 80 },
+    "wiki": "Yielothax Dimension"
+  },
+  "Yielothaxes": {
+    "city": "Farmine",
+    "creatures": ["Yielothax", "Death Blob", "Sandcrawler", "Gnarlhound"],
+    "skills": { "knight": 80, "paladin": 80 },
+    "wiki": "Yielothax Dimension"
+  },
+  "Zaoan Draken Walls": { "city": "Zao" },
+  "Zombies Cemetery Yalahar": {
+    "city": "Yalahar",
+    "creatures": ["Grim Reaper", "Nightmare", "Nightmare Scion", "Lich", "Banshee"],
+    "skills": { "knight": 55, "paladin": 60 },
+    "wiki": "Cemetery Quarter"
+  },
+  "Zombies Treasure Island": {
+    "city": "Liberty Bay",
+    "creatures": ["Crypt Shambler", "Blood Crab", "Ghost", "Scarab", "Ghoul"],
+    "skills": { "knight": 50, "paladin": 50 },
+    "wiki": "Treasure Island"
+  }
+}

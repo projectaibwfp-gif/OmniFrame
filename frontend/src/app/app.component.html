@@ -2,17 +2,7 @@
   <header class="topbar">
     <a class="brand" routerLink="/" (click)="closeMobileNav()">{{ appDisplayName }}</a>
 
-    @for (boosted of boostedTargets(); track boosted.kind) {
-      <a class="boosted" routerLink="/boosted" (click)="closeMobileNav()">
-        <span class="boosted__slot">
-          <img [src]="boosted.imageUrl" alt="" width="40" height="40" />
-        </span>
-        <span class="boosted__text">
-          <span>{{ boosted.label }}:</span>
-          <strong>{{ boosted.name }}</strong>
-        </span>
-      </a>
-    }
+    <ng-container [ngTemplateOutlet]="boostedLinks" />
 
     @if (authService.isAuthenticated()) {
       <a class="account" routerLink="/profile" (click)="closeMobileNav()">
@@ -21,23 +11,8 @@
       </a>
     }
 
-    <div class="topbar-actions" [class.topbar-actions--open]="navOpen() || isLoginPage()">
-      <app-theme-switcher></app-theme-switcher>
-      <app-language-switcher></app-language-switcher>
-      @if (authService.isAuthenticated()) {
-        <button
-          class="bar-button"
-          type="button"
-          [disabled]="authService.signingOut()"
-          (click)="logout()"
-        >
-          {{ authService.signingOut() ? labels().loggingOut : labels().logout }}
-        </button>
-      } @else if (!isLoginPage()) {
-        <a class="bar-button" routerLink="/login" (click)="closeMobileNav()">{{
-          labels().login
-        }}</a>
-      }
+    <div class="topbar-actions" [class.topbar-actions--login]="isLoginPage()">
+      <ng-container [ngTemplateOutlet]="actions" />
     </div>
 
     @if (!isLoginPage()) {
@@ -48,10 +23,16 @@
         [attr.aria-expanded]="navOpen()"
         (click)="toggleMobileNav()"
       >
-        {{ labels().menu }}
+        {{ navOpen() ? labels().close : labels().menu }}
       </button>
     }
   </header>
+
+  @if (!isLoginPage() && boostedTargets().length > 0) {
+    <div class="boosted-strip">
+      <ng-container [ngTemplateOutlet]="boostedLinks" />
+    </div>
+  }
 
   @if (authService.logoutFailed()) {
     <p class="logout-error" role="alert">{{ labels().logoutFailed }}</p>
@@ -70,27 +51,32 @@
         @for (group of navGroups(); track group.title) {
           <section class="nav-group">
             <h2 class="nav-group__title">{{ group.title }}</h2>
-            @for (item of group.items; track item.path) {
-              <a
-                class="nav-item"
-                [routerLink]="item.path"
-                routerLinkActive="nav-item--active"
-                ariaCurrentWhenActive="page"
-                [routerLinkActiveOptions]="{ exact: item.path === '/' }"
-                (click)="closeMobileNav()"
-              >
-                <img
-                  class="nav-item__icon"
-                  [src]="'/icons/' + item.icon + '.webp'"
-                  alt=""
-                  width="28"
-                  height="28"
-                />
-                <span>{{ item.label }}</span>
-              </a>
-            }
+            <div class="nav-group__items">
+              @for (item of group.items; track item.path) {
+                <a
+                  class="nav-item"
+                  [routerLink]="item.path"
+                  routerLinkActive="nav-item--active"
+                  ariaCurrentWhenActive="page"
+                  [routerLinkActiveOptions]="{ exact: item.path === '/' }"
+                  (click)="closeMobileNav()"
+                >
+                  <img
+                    class="nav-item__icon"
+                    [src]="'/icons/' + item.icon + '.webp'"
+                    alt=""
+                    width="28"
+                    height="28"
+                  />
+                  <span>{{ item.label }}</span>
+                </a>
+              }
+            </div>
           </section>
         }
+        <div class="menu-actions">
+          <ng-container [ngTemplateOutlet]="actions" />
+        </div>
       </nav>
 
       <main class="content">
@@ -104,3 +90,34 @@
     </div>
   }
 </div>
+
+<ng-template #boostedLinks>
+  @for (boosted of boostedTargets(); track boosted.kind) {
+    <a class="boosted" routerLink="/boosted" (click)="closeMobileNav()">
+      <span class="boosted__slot">
+        <img [src]="boosted.imageUrl" alt="" width="40" height="40" />
+      </span>
+      <span class="boosted__text">
+        <span>{{ boosted.label }}:</span>
+        <strong>{{ boosted.name }}</strong>
+      </span>
+    </a>
+  }
+</ng-template>
+
+<ng-template #actions>
+  <app-theme-switcher></app-theme-switcher>
+  <app-language-switcher></app-language-switcher>
+  @if (authService.isAuthenticated()) {
+    <button
+      class="bar-button"
+      type="button"
+      [disabled]="authService.signingOut()"
+      (click)="logout()"
+    >
+      {{ authService.signingOut() ? labels().loggingOut : labels().logout }}
+    </button>
+  } @else if (!isLoginPage()) {
+    <a class="bar-button" routerLink="/login" (click)="closeMobileNav()">{{ labels().login }}</a>
+  }
+</ng-template>

@@ -5,35 +5,102 @@
       <p class="app-window__intro">
         <a routerLink="/quests">{{ labels().back }}</a>
       </p>
-      <dl class="app-facts">
+      @if (quest.guide; as guide) {
+        <p class="app-window__lead" lang="pl">{{ guide.description }}</p>
+      }
+      <dl class="app-stats">
         <div>
-          <dt>{{ labels().minLevel }}</dt>
-          <dd>{{ quest.minLevel }}+</dd>
+          <dt>{{ labels().level }}</dt>
+          <dd>{{ quest.minLevel || labels().noLevel }}</dd>
         </div>
         <div>
-          <dt>{{ labels().city }}</dt>
-          <dd>{{ quest.city }}</dd>
+          <dt>{{ labels().recommended }}</dt>
+          <dd>{{ quest.recommendedLevel ?? '-' }}</dd>
         </div>
         <div>
-          <dt>{{ labels().category }}</dt>
-          <dd>{{ getCategoryLabel(quest.category) }}</dd>
-        </div>
-        @if (quest.rewards?.length) {
-          <div>
-            <dt>{{ labels().rewards }}</dt>
-            <dd>{{ quest.rewards?.join(', ') }}</dd>
-          </div>
-        }
-        <div>
-          <dt>{{ labels().description }}</dt>
-          <dd>{{ quest.description }}</dd>
+          <dt>{{ labels().premiumLabel }}</dt>
+          <dd>{{ labels().premium[quest.premium] }}</dd>
         </div>
       </dl>
     </section>
-    <details class="app-window">
-      <summary class="app-window__title">{{ labels().spoiler }}</summary>
-      <p class="app-window__body">{{ quest.spoiler }}</p>
-    </details>
+
+    <div class="app-columns app-columns--main-first">
+      <div>
+        @if (quest.guide; as guide) {
+          <section class="app-window">
+            <h2 class="app-window__title">{{ labels().steps }}</h2>
+            <ol class="app-steps" lang="pl">
+              @for (step of guide.steps; track step) {
+                <li>{{ step }}</li>
+              }
+            </ol>
+            <p class="app-window__intro">
+              {{ labels().source }}
+              <a [href]="wikiUrl(quest.wiki)" target="_blank" rel="noopener">TibiaWiki</a>
+            </p>
+          </section>
+        } @else {
+          <section class="app-window">
+            <h2 class="app-window__title">{{ labels().steps }}</h2>
+            <p class="app-window__lead">
+              {{ labels().noGuide }}
+              <a [href]="wikiUrl(quest.wiki)" target="_blank" rel="noopener">TibiaWiki</a>
+            </p>
+          </section>
+        }
+      </div>
+      <div>
+        @if (quest.guide?.requirements; as requirements) {
+          <section class="app-window">
+            <h2 class="app-window__title">{{ labels().requirements }}</h2>
+            <ul class="app-steps" lang="pl">
+              @for (item of requirements; track item) {
+                <li>{{ item }}</li>
+              }
+            </ul>
+          </section>
+        }
+        @if (quest.rewards.length > 0) {
+          <section class="app-window">
+            <h2 class="app-window__title">{{ labels().rewards }}</h2>
+            <ul class="app-chips app-window__body">
+              @for (reward of quest.rewards; track reward) {
+                <li class="app-chip">{{ reward }}</li>
+              }
+            </ul>
+            @if (quest.rewardChoice) {
+              <p class="app-window__intro">{{ labels().rewardChoice }}</p>
+            }
+          </section>
+        }
+        @if (quest.places.length > 0) {
+          <section class="app-window">
+            <h2 class="app-window__title">{{ labels().places }}</h2>
+            <ul class="app-chips app-window__body">
+              @for (place of quest.places; track place) {
+                <li class="app-chip">{{ place }}</li>
+              }
+            </ul>
+          </section>
+        }
+        @if (quest.dangers; as dangers) {
+          <section class="app-window">
+            <h2 class="app-window__title">{{ labels().dangers }}</h2>
+            <ul class="app-chips app-window__body">
+              @for (danger of dangers; track danger.name) {
+                <li class="app-chip">
+                  @if (danger.slug) {
+                    <a [routerLink]="['/creature', danger.slug]">{{ danger.name }}</a>
+                  } @else {
+                    {{ danger.name }}
+                  }
+                </li>
+              }
+            </ul>
+          </section>
+        }
+      </div>
+    </div>
   </div>
 } @else {
   <div class="app-message app-window"

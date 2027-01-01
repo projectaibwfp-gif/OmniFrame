@@ -6,6 +6,7 @@ export interface AppLabels {
   loggingOut: string;
   logoutFailed: string;
   menu: string;
+  close: string;
   navigation: string;
   disclaimer: string;
   privacy: string;
@@ -21,6 +22,7 @@ const POLISH_LABELS: AppLabels = {
   login: 'Zaloguj',
   logout: 'Wyloguj',
   loggingOut: 'Wylogowuję...',
+  close: 'Zamknij',
   logoutFailed: 'Nie udało się wylogować. Sprawdź połączenie i spróbuj ponownie.',
   menu: 'Menu',
   privacy: 'Polityka prywatności',
@@ -35,6 +37,7 @@ const ENGLISH_LABELS: AppLabels = {
   login: 'Log in',
   logout: 'Log out',
   loggingOut: 'Logging out...',
+  close: 'Close',
   logoutFailed: 'Could not log out. Check your connection and try again.',
   menu: 'Menu',
   privacy: 'Privacy policy',

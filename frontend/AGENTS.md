@@ -55,7 +55,7 @@ projektu).
     Tokeny zależne od motywu wskazują na custom property `--c-*`, więc nie da się
     na nich wołać funkcji Sassa (`rgba()`, `darken()`, `mix()`). Potrzebny wariant
     z alfą dodaj jako osobny token.
-18. Kolory chipów profesji i kategorii questów bierz z mixinów
+18. Kolory chipów profesji bierz z mixina
     `frontend/src/styles/_chips.scss` (`@use 'chips' as chips;`), nie powielaj par
     tło/tekst w komponencie.
 19. Poza kolorami: pozostałe zmienne SCSS (spacing, breakpointy) na górze pliku

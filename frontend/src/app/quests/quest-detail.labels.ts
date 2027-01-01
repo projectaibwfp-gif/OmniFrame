@@ -1,34 +1,62 @@
-export interface DetailLabels {
+import type { QuestPremium } from './quests.data';
+
+export interface QuestDetailLabels {
   back: string;
   notFound: string;
   notFoundAction: string;
-  city: string;
-  minLevel: string;
-  category: string;
-  description: string;
-  spoiler: string;
+  level: string;
+  recommended: string;
+  noLevel: string;
+  premiumLabel: string;
+  premium: Record<QuestPremium, string>;
+  places: string;
   rewards: string;
-  main: string;
-  side: string;
-  daily: string;
-  access: string;
+  rewardChoice: string;
+  requirements: string;
+  steps: string;
+  dangers: string;
+  noGuide: string;
+  source: string;
 }
 
-// eslint-disable-next-line complexity
-export function buildQuestDetailLabels(isPl: boolean): DetailLabels {
-  return {
-    back: isPl ? '← Wróć do listy' : '← Back to list',
-    notFound: isPl ? 'Nie znaleziono questa' : 'Quest not found',
-    notFoundAction: isPl ? 'Wróć do listy' : 'Back to list',
-    city: isPl ? 'Miasto' : 'City',
-    minLevel: isPl ? 'Min. poziom' : 'Min level',
-    category: isPl ? 'Kategoria' : 'Category',
-    description: isPl ? 'Opis' : 'Description',
-    spoiler: isPl ? 'Przebieg questa (spoiler)' : 'Walkthrough (spoiler)',
-    rewards: isPl ? 'Nagrody' : 'Rewards',
-    main: isPl ? 'Główny' : 'Main',
-    side: isPl ? 'Poboczny' : 'Side',
-    daily: isPl ? 'Dzienny' : 'Daily',
-    access: isPl ? 'Dostęp' : 'Access',
-  };
+const POLISH_LABELS: QuestDetailLabels = {
+  back: '← Wróć do listy',
+  notFound: 'Nie znaleziono questa',
+  notFoundAction: 'Wróć do listy',
+  level: 'Wymagany poziom',
+  recommended: 'Zalecany poziom',
+  noLevel: 'brak',
+  premiumLabel: 'Premium',
+  premium: { yes: 'tak', no: 'nie', partial: 'częściowo' },
+  places: 'Gdzie',
+  rewards: 'Nagrody',
+  rewardChoice: 'Część nagród jest do wyboru.',
+  requirements: 'Co przygotować',
+  steps: 'Przebieg krok po kroku',
+  dangers: 'Potwory po drodze',
+  noGuide: 'Ten quest nie ma jeszcze u nas opisu krok po kroku. Pełny przebieg (po angielsku):',
+  source: 'Mapy, dialogi i szczegóły (po angielsku):',
+};
+
+const ENGLISH_LABELS: QuestDetailLabels = {
+  back: '← Back to list',
+  notFound: 'Quest not found',
+  notFoundAction: 'Back to list',
+  level: 'Required level',
+  recommended: 'Recommended level',
+  noLevel: 'none',
+  premiumLabel: 'Premium',
+  premium: { yes: 'yes', no: 'no', partial: 'partly' },
+  places: 'Where',
+  rewards: 'Rewards',
+  rewardChoice: 'Some of the rewards are a choice.',
+  requirements: 'What to prepare',
+  steps: 'Step by step',
+  dangers: 'Creatures on the way',
+  noGuide: 'This quest has no step by step guide here yet. Full walkthrough:',
+  source: 'Maps, dialogues and details:',
+};
+
+export function buildQuestDetailLabels(isPl: boolean): QuestDetailLabels {
+  return isPl ? POLISH_LABELS : ENGLISH_LABELS;
 }

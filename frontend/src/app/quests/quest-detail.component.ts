@@ -1,11 +1,11 @@
 import { ChangeDetectionStrategy, Component, computed, inject, input } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { LocalizationService } from '../services/localization.service';
-import { QUESTS, type Quest } from './quests.data';
-import type { QuestCategory } from './quest-category';
-import { buildQuestDetailLabels } from './quest-detail.labels';
 import { questSeo, type PageSeo } from '../core/seo-pages';
 import { injectPageSeo } from '../core/seo.service';
+import { wikiUrl } from '../core/tibia-wiki';
+import { LocalizationService } from '../services/localization.service';
+import { buildQuestDetailLabels } from './quest-detail.labels';
+import { QUESTS, type Quest } from './quests.data';
 
 @Component({
   selector: 'app-quest-detail',
@@ -16,8 +16,10 @@ import { injectPageSeo } from '../core/seo.service';
 export class QuestDetailComponent {
   readonly id = input.required<string>();
 
+  protected readonly wikiUrl = wikiUrl;
+
   protected readonly quest = computed<Quest | undefined>(() =>
-    QUESTS.find((q) => q.id === this.id()),
+    QUESTS.find((quest) => quest.id === this.id()),
   );
 
   protected readonly labels = computed(() =>
@@ -33,9 +35,5 @@ export class QuestDetailComponent {
         return quest ? questSeo(quest) : null;
       }),
     );
-  }
-
-  protected getCategoryLabel(category: QuestCategory): string {
-    return this.labels()[category];
   }
 }

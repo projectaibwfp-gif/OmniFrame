@@ -7,7 +7,8 @@ import { TibiaMinimapComponent } from '../tibia/tibia-minimap.component';
 import { buildResistanceEntries, resistanceClass, type ResistanceEntry } from '../tibia/resistance';
 import { HUNTING_PLACES, type HuntingMonster, type HuntingPlace } from './hunting-places.data';
 import { buildHuntingDetailLabels } from './hunting-places-detail.labels';
-import { spotsForPlace } from './hunting-spots.data';
+import { infoForPlace, spotsForPlace, type HuntingInfo } from './hunting-spots.data';
+import { wikiUrl } from '../core/tibia-wiki';
 import { huntingPlaceSeo, type PageSeo } from '../core/seo-pages';
 import { injectPageSeo } from '../core/seo.service';
 
@@ -22,12 +23,25 @@ export class HuntingPlacesDetailComponent {
 
   protected readonly defaultMapZoom = DEFAULT_MAP_ZOOM;
   protected readonly resistanceClass = resistanceClass;
+  protected readonly wikiUrl = wikiUrl;
 
   protected readonly place = computed<HuntingPlace | undefined>(() =>
     HUNTING_PLACES.find((p) => p.id === this.id()),
   );
 
   protected readonly spots = computed(() => spotsForPlace(this.id()));
+
+  protected readonly info = computed<HuntingInfo>(() => {
+    const place = this.place();
+    return place ? infoForPlace(place) : {};
+  });
+
+  protected readonly skills = computed(() => {
+    const { knight, paladin } = this.info().skills ?? {};
+    return [knight && `Knight ${knight}`, paladin && `Paladin ${paladin}`]
+      .filter(Boolean)
+      .join(', ');
+  });
 
   protected readonly labels = computed(() =>
     buildHuntingDetailLabels(this.localization.currentLocale() === 'pl'),

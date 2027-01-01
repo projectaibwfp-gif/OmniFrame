@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { HUNTING_PLACES } from './hunting-places.data';
-import { HUNTING_SPOTS, parseAmount, spotsForPlace } from './hunting-spots.data';
+import { HUNTING_SPOTS, infoForPlace, parseAmount, spotsForPlace } from './hunting-spots.data';
 
 describe('parseAmount', () => {
   it.each([
@@ -26,5 +26,18 @@ describe('HUNTING_SPOTS', () => {
     const missing = HUNTING_PLACES.filter((place) => spotsForPlace(place.id).length === 0);
 
     expect(missing).toEqual([]);
+  });
+});
+
+describe('place details', () => {
+  it('adds the city and creatures to places without their own page', () => {
+    const spot = HUNTING_SPOTS.find(({ name }) => name === 'Haunted Treelings Vengoth');
+
+    expect(spot?.city).toBe('Yalahar');
+    expect(spot?.creatures?.[0]).toBe('Haunted Treeling');
+  });
+
+  it('returns an empty object for an unknown place', () => {
+    expect(infoForPlace({ id: 'missing', name: 'Missing place' })).toEqual({});
   });
 });

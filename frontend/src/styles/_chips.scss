@@ -34,25 +34,3 @@
     color: c.$warning-fg;
   }
 }
-
-@mixin quest-category-colors {
-  &.category-main {
-    background: c.$danger-strong-bg;
-    color: c.$danger-strong-fg;
-  }
-
-  &.category-side {
-    background: c.$success-bg;
-    color: c.$success-fg;
-  }
-
-  &.category-daily {
-    background: c.$info-bg;
-    color: c.$info-fg;
-  }
-
-  &.category-access {
-    background: c.$warning-bg;
-    color: c.$warning-fg;
-  }
-}
