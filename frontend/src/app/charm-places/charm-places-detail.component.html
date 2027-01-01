@@ -1,47 +1,47 @@
-<div class="charm-place-detail-page">
-  @if (place(); as place) {
-    <div class="detail-header">
-      <a class="back-link" routerLink="/charm-places">{{ labels().back }}</a>
+@if (place(); as place) {
+  <div class="app-page">
+    <section class="app-window">
       <h1>{{ place.creatureName }}</h1>
-      <span class="detail-place">{{ place.placeName }} · {{ place.city }}</span>
-    </div>
-
-    <div class="detail-grid">
-      <div class="detail-info card">
-        <div class="info-row">
-          <span class="info-label">{{ labels().minLevel }}</span>
-          <span class="info-value">{{ place.minLevel }}+</span>
+      <p class="app-window__intro">
+        <a routerLink="/charm-places">{{ labels().back }}</a>
+      </p>
+      <dl class="app-facts">
+        <div>
+          <dt>{{ labels().place }}</dt>
+          <dd>{{ place.placeName }}</dd>
         </div>
-
-        <div class="info-section">
-          <h3>{{ labels().vocations }}</h3>
-          <div class="vocations-list">
-            @for (vocation of place.recommendedVocations; track vocation) {
-              <span class="vocation-chip {{ vocationClass(vocation) }}">{{ vocation }}</span>
-            }
-          </div>
+        <div>
+          <dt>{{ labels().city }}</dt>
+          <dd>{{ place.city }}</dd>
         </div>
-
-        <div class="info-section">
-          <h3>{{ labels().description }}</h3>
-          <p>{{ place.description }}</p>
+        <div>
+          <dt>{{ labels().minLevel }}</dt>
+          <dd>{{ place.minLevel }}+</dd>
         </div>
-      </div>
-
-      <div class="detail-map card">
-        <h3>{{ labels().map }}</h3>
-        <iframe
-          [src]="mapUrl()"
-          title="Tibia Map"
-          loading="lazy"
-          referrerpolicy="no-referrer"
-        ></iframe>
-      </div>
-    </div>
-  } @else {
-    <div class="not-found">
-      <h2>{{ labels().notFound }}</h2>
-      <a routerLink="/charm-places">{{ labels().notFoundAction }}</a>
-    </div>
-  }
-</div>
+        <div>
+          <dt>{{ labels().vocations }}</dt>
+          <dd>{{ place.recommendedVocations.join(', ') }}</dd>
+        </div>
+        <div>
+          <dt>{{ labels().description }}</dt>
+          <dd>{{ place.description }}</dd>
+        </div>
+      </dl>
+    </section>
+    <section class="app-window">
+      <h2 class="app-window__title">{{ labels().map }}</h2>
+      <iframe
+        class="map"
+        [src]="mapUrl()"
+        [title]="labels().map"
+        loading="lazy"
+        referrerpolicy="no-referrer"
+      ></iframe>
+    </section>
+  </div>
+} @else {
+  <div class="app-message app-window"
+    ><p>{{ labels().notFound }}</p
+    ><a routerLink="/charm-places">{{ labels().notFoundAction }}</a></div
+  >
+}

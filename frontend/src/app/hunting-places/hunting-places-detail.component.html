@@ -1,138 +1,163 @@
-<div class="hunting-place-detail-page">
-  @if (place(); as place) {
-    <div class="detail-header">
-      <a class="back-link" routerLink="/hunting-places">{{ labels().back }}</a>
+@if (place(); as place) {
+  <div class="app-page">
+    <section class="app-window">
       <h1>{{ place.name }}</h1>
-      <span class="detail-badge">{{ labels().level }} {{ place.minLevel }}+</span>
-    </div>
-
-    <div class="detail-grid">
-      <div class="detail-info card">
-        <div class="info-row">
-          <span class="info-label">{{ labels().access }}</span>
-          <span class="info-value">
-            {{ place.premium ? labels().premium : labels().free }}
-          </span>
-        </div>
-        <div class="info-row">
-          <span class="info-label">{{ labels().rawExp }}</span>
-          <span class="info-value">{{ place.rawExp }}</span>
-        </div>
-        <div class="info-row">
-          <span class="info-label">{{ labels().profit }}</span>
-          <span class="info-value">{{ place.profit }}</span>
-        </div>
-
-        <div class="info-section">
-          <h3>{{ labels().vocations }}</h3>
-          <div class="vocations-list">
-            @for (vocation of place.recommendedVocations; track vocation) {
-              <span class="vocation-chip {{ vocationClass(vocation) }}">{{ vocation }}</span>
+      <p class="app-window__intro">
+        <a routerLink="/hunting-places">{{ labels().back }}</a>
+      </p>
+      <table class="app-table app-table--stack">
+        <thead>
+          <tr>
+            <th>{{ labels().vocation }}</th>
+            <th>{{ labels().level }}</th>
+            <th>{{ labels().rawExp }}</th>
+            <th>{{ labels().loot }}</th>
+            <th>{{ labels().setup }}</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (spot of spots(); track spot) {
+            <tr>
+              <td class="app-table__main">{{ spot.group }}</td>
+              <td class="app-table__number" [attr.data-label]="labels().level"
+                >{{ spot.level }}+</td
+              >
+              <td class="app-table__number" [attr.data-label]="labels().rawExp">{{
+                spot.rawExp ?? '-'
+              }}</td>
+              <td class="app-table__number" [attr.data-label]="labels().loot">{{
+                spot.loot ?? '-'
+              }}</td>
+              <td [attr.data-label]="labels().setup">{{ spot.setup ?? '-' }}</td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </section>
+    <div class="app-columns">
+      <div>
+        <section class="app-window">
+          <h2 class="app-window__title">{{ labels().gear }}</h2>
+          <dl class="app-facts">
+            @if (place.rawExp) {
+              <div>
+                <dt>{{ labels().rawExp }}</dt>
+                <dd>{{ place.rawExp }}/h</dd>
+              </div>
             }
-          </div>
-        </div>
-
-        @if (place.quests.length > 0) {
-          <div class="info-section">
-            <h3>{{ labels().requirements }}</h3>
-            <ul class="quests-list">
-              @for (quest of place.quests; track quest.url) {
-                <li
-                  ><a [href]="quest.url" target="_blank" rel="nofollow noopener">{{
-                    quest.name
-                  }}</a></li
-                >
-              }
-            </ul>
-          </div>
-        }
-
-        @if (place.imbuements.length > 0) {
-          <div class="info-section">
-            <h3>{{ labels().imbuements }}</h3>
-            <div class="imbuements-list">
-              @for (imbuement of place.imbuements; track imbuement.name) {
-                <span class="imbuement-chip">{{ imbuement.name }} x{{ imbuement.count }}</span>
-              }
+            @if (place.profit) {
+              <div>
+                <dt>{{ labels().loot }}</dt>
+                <dd>{{ place.profit }}/h</dd>
+              </div>
+            }
+            <div>
+              <dt>{{ labels().access }}</dt>
+              <dd>{{ place.premium ? labels().premium : labels().free }}</dd>
             </div>
-          </div>
-        }
-
-        @if (place.trinkets.length > 0) {
-          <div class="info-section">
-            <h3>{{ labels().trinkets }}</h3>
-            <div class="item-chips">
-              @for (trinket of place.trinkets; track trinket) {
-                <span class="item-chip">{{ trinket }}</span>
-              }
-            </div>
-          </div>
-        }
-
-        @if (place.valuableDrop.length > 0) {
-          <div class="info-section">
-            <h3>{{ labels().valuableDrop }}</h3>
-            <div class="item-chips">
-              @for (item of place.valuableDrop; track item) {
-                <span class="item-chip">{{ item }}</span>
-              }
-            </div>
-          </div>
-        }
-      </div>
-
-      <div class="detail-side">
+            @if (place.quests.length > 0) {
+              <div>
+                <dt>{{ labels().requirements }}</dt>
+                <dd>
+                  <ul class="app-chips">
+                    @for (quest of place.quests; track quest.url) {
+                      <li
+                        ><a [href]="quest.url" target="_blank" rel="noopener">{{
+                          quest.name
+                        }}</a></li
+                      >
+                    }
+                  </ul>
+                </dd>
+              </div>
+            }
+            @if (place.imbuements.length > 0) {
+              <div>
+                <dt>{{ labels().imbuements }}</dt>
+                <dd>
+                  @for (imbuement of place.imbuements; track imbuement.name; let last = $last) {
+                    {{ imbuement.name }} x{{ imbuement.count }}{{ last ? '' : ', ' }}
+                  }
+                </dd>
+              </div>
+            }
+            @if (place.trinkets.length > 0) {
+              <div>
+                <dt>{{ labels().trinkets }}</dt>
+                <dd>{{ place.trinkets.join(', ') }}</dd>
+              </div>
+            }
+            @if (place.valuableDrop.length > 0) {
+              <div>
+                <dt>{{ labels().valuableDrop }}</dt>
+                <dd>{{ place.valuableDrop.join(', ') }}</dd>
+              </div>
+            }
+          </dl>
+        </section>
         @if (place.coordinates && place.route) {
-          <div class="detail-map card">
-            <h3>{{ labels().map }}</h3>
+          <section class="app-window">
+            <h2 class="app-window__title">{{ labels().map }}</h2>
             <app-tibia-minimap
               [coordinates]="place.coordinates"
               [zoom]="place.mapZoom ?? defaultMapZoom"
               [route]="place.route"
               [size]="480"
             />
-          </div>
+          </section>
         }
-
-        <div class="detail-monsters card">
-          <h3>{{ labels().monsters }}</h3>
-          <div class="monsters-grid">
-            @for (monster of place.monsters; track monster.slug) {
-              <article class="monster-card">
-                <h4>
-                  <a [routerLink]="['/creature', monster.slug]">{{ monster.name }}</a>
-                </h4>
-                <div class="monster-stats">
-                  <span
-                    >{{ labels().health }}: <strong>{{ monster.health }}</strong></span
-                  >
-                  <span
-                    >{{ labels().rawExp }}: <strong>{{ monster.experience }}</strong></span
-                  >
-                  <span
-                    >{{ labels().charmPoints }}: <strong>{{ monster.charmPoints }}</strong></span
-                  >
-                </div>
-                <div class="monster-resistances">
-                  <span class="resist-label">{{ labels().resistances }}</span>
-                  <div class="resist-grid">
-                    @for (entry of resistanceEntries(monster); track entry.label) {
-                      <span class="resist-badge {{ resistanceClass(entry.value) }}">
-                        {{ entry.label }} {{ entry.value > 0 ? '+' : '' }}{{ entry.value }}%
-                      </span>
-                    }
-                  </div>
-                </div>
-              </article>
-            }
-          </div>
-        </div>
+      </div>
+      <div>
+        @if (place.monsters.length > 0) {
+          <section class="app-window">
+            <h2 class="app-window__title">{{ labels().monsters }}</h2>
+            <table class="app-table app-table--stack">
+              <thead>
+                <tr>
+                  <th>{{ labels().monster }}</th>
+                  <th>{{ labels().health }}</th>
+                  <th>{{ labels().monsterExp }}</th>
+                  <th>{{ labels().charmPoints }}</th>
+                  <th>{{ labels().resistances }}</th>
+                </tr>
+              </thead>
+              <tbody>
+                @for (monster of place.monsters; track monster.slug) {
+                  <tr>
+                    <td class="app-table__main"
+                      ><a [routerLink]="['/creature', monster.slug]">{{ monster.name }}</a></td
+                    >
+                    <td class="app-table__number" [attr.data-label]="labels().health">{{
+                      monster.health | appNumber
+                    }}</td>
+                    <td class="app-table__number" [attr.data-label]="labels().monsterExp">{{
+                      monster.experience | appNumber
+                    }}</td>
+                    <td class="app-table__number" [attr.data-label]="labels().charmPoints">{{
+                      monster.charmPoints
+                    }}</td>
+                    <td>
+                      <ul class="app-chips">
+                        @for (entry of resistanceEntries(monster); track entry.label) {
+                          <li class="app-chip {{ resistanceClass(entry.value) }}"
+                            >{{ entry.label }} {{ entry.value > 0 ? '+' : ''
+                            }}{{ entry.value }}%</li
+                          >
+                        }
+                      </ul>
+                    </td>
+                  </tr>
+                }
+              </tbody>
+            </table>
+          </section>
+        }
       </div>
     </div>
-  } @else {
-    <div class="not-found">
-      <h2>{{ labels().notFound }}</h2>
-      <a routerLink="/hunting-places">{{ labels().notFoundAction }}</a>
-    </div>
-  }
-</div>
+  </div>
+} @else {
+  <div class="app-message app-window"
+    ><p>{{ labels().notFound }}</p
+    ><a routerLink="/hunting-places">{{ labels().notFoundAction }}</a></div
+  >
+}

@@ -7,14 +7,17 @@ export interface DetailLabels {
   premium: string;
   free: string;
   rawExp: string;
-  profit: string;
-  vocations: string;
+  vocation: string;
+  loot: string;
+  setup: string;
+  gear: string;
   monsters: string;
+  monster: string;
+  monsterExp: string;
   health: string;
   charmPoints: string;
   resistances: string;
   requirements: string;
-  quests: string;
   imbuements: string;
   trinkets: string;
   valuableDrop: string;
@@ -32,17 +35,20 @@ export function buildHuntingDetailLabels(isPl: boolean): DetailLabels {
     premium: isPl ? 'Premium' : 'Premium',
     free: isPl ? 'Darmowy' : 'Free',
     rawExp: 'Raw EXP',
-    profit: isPl ? 'Profit' : 'Profit',
-    vocations: isPl ? 'Profesje' : 'Vocations',
+    vocation: isPl ? 'Profesja' : 'Vocation',
+    loot: 'Loot',
+    setup: isPl ? 'Czym bić' : 'What to use',
+    gear: isPl ? 'Przygotowanie i drop' : 'Preparation and drop',
+    monster: isPl ? 'Potwór' : 'Creature',
+    monsterExp: 'EXP',
     monsters: isPl ? 'Potwory' : 'Monsters',
     health: isPl ? 'HP' : 'HP',
-    charmPoints: isPl ? 'Punkty charmu' : 'Charm points',
+    charmPoints: isPl ? 'Charm points' : 'Charm points',
     resistances: isPl ? 'Odporności' : 'Resistances',
-    requirements: isPl ? 'Wymagania trasy' : 'Route requirements',
-    quests: isPl ? 'Questy' : 'Quests',
-    imbuements: isPl ? 'Rekomendowane imbuingi' : 'Recommended imbuements',
+    requirements: isPl ? 'Wymagane questy' : 'Required quests',
+    imbuements: isPl ? 'Imbuementy' : 'Imbuements',
     trinkets: isPl ? 'Trinkety' : 'Trinkets',
     valuableDrop: isPl ? 'Wartościowy drop' : 'Valuable drop',
-    map: isPl ? 'Lokalizacja na mapie' : 'Location on map',
+    map: isPl ? 'Mapa' : 'Map',
   };
 }

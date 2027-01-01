@@ -1,8 +1,6 @@
 export interface BoostedDetailLabels {
   back: string;
-  currentTarget: string;
-  overview: string;
-  description: string;
+  kind: string;
   accessQuest: string;
   location: string;
   soloLevel: string;
@@ -11,6 +9,10 @@ export interface BoostedDetailLabels {
   resistances: string;
   loot: string;
   lootChance: string;
+  item: string;
+  notes: string;
+  save: string;
+  saving: string;
   noDetails: string;
   boss: string;
   creature: string;
@@ -24,35 +26,35 @@ export interface BoostedDetailLabels {
 }
 
 const POLISH_LABELS: BoostedDetailLabels = {
-  back: '← Wroc do boosted',
-  currentTarget: 'Aktualny typ',
-  overview: 'Przeglad',
-  description: 'Opis',
-  accessQuest: 'Quest dostepowy',
-  location: 'Gdzie wystepuje',
+  back: '← Wróć do boosted',
+  kind: 'Typ',
+  accessQuest: 'Quest dostępowy',
+  location: 'Gdzie występuje',
   soloLevel: 'Poziom solo',
-  groupLevel: 'Poziom group',
+  groupLevel: 'Poziom w grupie',
   attackStyle: 'Jak atakuje',
-  resistances: 'Odpornosci',
+  resistances: 'Odporności',
   loot: 'Loot',
   lootChance: 'Szansa',
-  noDetails: 'Brak szczegolowych danych dla tego wpisu.',
+  item: 'Item',
+  notes: 'Uwagi',
+  save: 'Zapisz',
+  saving: 'Zapisuję...',
+  noDetails: 'Nie mamy jeszcze opisu tego potwora.',
   boss: 'Boss',
-  creature: 'Potwor',
-  progress: 'Status dla glownej postaci',
+  creature: 'Potwór',
+  progress: 'Status postaci',
   firstTime: 'Pierwszy raz',
-  completed: 'Juz robione',
-  saveError: 'Nie udalo sie zapisac statusu.',
+  completed: 'Już robione',
+  saveError: 'Nie udało się zapisać statusu.',
   saveSuccess: 'Status zapisany.',
-  noMainCharacter: 'Najpierw ustaw glowna postac w profilu.',
-  viewCreaturePage: 'Pelna strona potwora →',
+  noMainCharacter: 'Najpierw ustaw główną postać w profilu.',
+  viewCreaturePage: 'Pełna strona potwora →',
 };
 
 const ENGLISH_LABELS: BoostedDetailLabels = {
   back: '← Back to boosted',
-  currentTarget: 'Current type',
-  overview: 'Overview',
-  description: 'Description',
+  kind: 'Type',
   accessQuest: 'Access quest',
   location: 'Where it spawns',
   soloLevel: 'Solo level',
@@ -61,10 +63,14 @@ const ENGLISH_LABELS: BoostedDetailLabels = {
   resistances: 'Resistances',
   loot: 'Loot',
   lootChance: 'Chance',
-  noDetails: 'No detailed data for this entry.',
+  item: 'Item',
+  notes: 'Notes',
+  save: 'Save',
+  saving: 'Saving...',
+  noDetails: 'We have no description of this creature yet.',
   boss: 'Boss',
   creature: 'Creature',
-  progress: 'Main character status',
+  progress: 'Character status',
   firstTime: 'First time',
   completed: 'Already done',
   saveError: 'Could not save status.',

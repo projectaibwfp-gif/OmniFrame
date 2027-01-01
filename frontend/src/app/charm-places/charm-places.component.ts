@@ -2,10 +2,11 @@ import { ChangeDetectionStrategy, Component, computed, inject, signal } from '@a
 import { FormsModule } from '@angular/forms';
 import { RouterLink } from '@angular/router';
 import { PaginationComponent } from '../components/pagination/pagination.component';
+import { SortHeaderComponent } from '../components/sort-header/sort-header.component';
 import { createPagedList } from '../core/paged-list';
 import { createSort } from '../core/sort';
 import { LocalizationService } from '../services/localization.service';
-import { VOCATIONS, vocationClass, type Vocation } from '../tibia/vocation';
+import { VOCATIONS, type Vocation } from '../tibia/vocation';
 import { CITIES, CHARM_PLACES, type CharmPlace } from './charm-places.data';
 import { buildCharmLabels } from './charm-places.labels';
 
@@ -33,15 +34,13 @@ function matchesFilters(place: CharmPlace, filters: CharmFilters): boolean {
 
 @Component({
   selector: 'app-charm-places',
-  imports: [FormsModule, RouterLink, PaginationComponent],
+  imports: [FormsModule, RouterLink, PaginationComponent, SortHeaderComponent],
   templateUrl: './charm-places.component.html',
-  styleUrl: './charm-places.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class CharmPlacesComponent {
   protected readonly vocations = VOCATIONS;
   protected readonly cities = CITIES;
-  protected readonly vocationClass = vocationClass;
 
   protected readonly labels = computed(() =>
     buildCharmLabels(this.localizationService.currentLocale() === 'pl'),

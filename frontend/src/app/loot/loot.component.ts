@@ -2,6 +2,7 @@ import { ChangeDetectionStrategy, Component, computed, inject, signal } from '@a
 import { FormsModule } from '@angular/forms';
 import { RouterLink } from '@angular/router';
 import { PaginationComponent } from '../components/pagination/pagination.component';
+import { SortHeaderComponent } from '../components/sort-header/sort-header.component';
 import { AppNumberPipe } from '../core/number-format.pipe';
 import { createPagedList } from '../core/paged-list';
 import { createSort } from '../core/sort';
@@ -18,8 +19,6 @@ interface LootFilters {
   category: LootCategory | '';
   members: MembersFilter;
   stackable: StackableFilter;
-  minValue: number | null;
-  maxValue: number | null;
 }
 
 function matchesSearch(item: LootItem, search: string): boolean {
@@ -53,32 +52,19 @@ function matchesStackable(item: LootItem, stackable: StackableFilter): boolean {
   return stackable === 'stackable' ? item.stackable : !item.stackable;
 }
 
-function matchesMarketValue(
-  item: LootItem,
-  minValue: number | null,
-  maxValue: number | null,
-): boolean {
-  const matchesMin = minValue === null || item.marketValue >= minValue;
-  const matchesMax = maxValue === null || item.marketValue <= maxValue;
-
-  return matchesMin && matchesMax;
-}
-
 function matchesFilters(item: LootItem, filters: LootFilters): boolean {
   return [
     matchesSearch(item, filters.search),
     matchesCategory(item, filters.category),
     matchesMembers(item, filters.members),
     matchesStackable(item, filters.stackable),
-    matchesMarketValue(item, filters.minValue, filters.maxValue),
   ].every(Boolean);
 }
 
 @Component({
   selector: 'app-loot',
-  imports: [FormsModule, RouterLink, PaginationComponent, AppNumberPipe],
+  imports: [FormsModule, RouterLink, PaginationComponent, SortHeaderComponent, AppNumberPipe],
   templateUrl: './loot.component.html',
-  styleUrl: './loot.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class LootComponent {
@@ -91,8 +77,6 @@ export class LootComponent {
   protected readonly selectedCategory = signal<LootCategory | ''>('');
   protected readonly selectedMembers = signal<MembersFilter>('');
   protected readonly selectedStackable = signal<StackableFilter>('');
-  protected readonly minValue = signal<number | null>(null);
-  protected readonly maxValue = signal<number | null>(null);
 
   protected readonly sort = createSort<SortField>('marketValue', 'desc');
 
@@ -102,8 +86,6 @@ export class LootComponent {
       category: this.selectedCategory(),
       members: this.selectedMembers(),
       stackable: this.selectedStackable(),
-      minValue: this.minValue(),
-      maxValue: this.maxValue(),
     };
 
     return LOOT_ITEMS.filter((item) => matchesFilters(item, filters));
@@ -153,23 +135,11 @@ export class LootComponent {
     this.paged.resetPage();
   }
 
-  protected setMinValue(value: number | null): void {
-    this.minValue.set(value);
-    this.paged.resetPage();
-  }
-
-  protected setMaxValue(value: number | null): void {
-    this.maxValue.set(value);
-    this.paged.resetPage();
-  }
-
   protected clearFilters(): void {
     this.search.set('');
     this.selectedCategory.set('');
     this.selectedMembers.set('');
     this.selectedStackable.set('');
-    this.minValue.set(null);
-    this.maxValue.set(null);
     this.sort.reset();
     this.paged.resetPage();
   }

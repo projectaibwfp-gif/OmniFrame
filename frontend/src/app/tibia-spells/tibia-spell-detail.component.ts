@@ -1,16 +1,18 @@
 import { ChangeDetectionStrategy, Component, computed, inject, input } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { rxResource } from '@angular/core/rxjs-interop';
+import { AppNumberPipe } from '../core/number-format.pipe';
 import { resourceValueOr } from '../core/resource-value';
 import { LocalizationService } from '../services/localization.service';
 import { TibiaSpellsService } from './tibia-spells.service';
 import { buildSpellDetailLabels } from './tibia-spell-detail.labels';
+import { spellSeo, type PageSeo } from '../core/seo-pages';
+import { injectPageSeo } from '../core/seo.service';
 
 @Component({
   selector: 'app-tibia-spell-detail',
-  imports: [RouterLink],
+  imports: [RouterLink, AppNumberPipe],
   templateUrl: './tibia-spell-detail.component.html',
-  styleUrl: './tibia-spell-detail.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class TibiaSpellDetailComponent {
@@ -37,4 +39,13 @@ export class TibiaSpellDetailComponent {
 
   private readonly tibiaSpellsService = inject(TibiaSpellsService);
   private readonly localization = inject(LocalizationService);
+
+  constructor() {
+    injectPageSeo(
+      computed<PageSeo | null>(() => {
+        const spell = this.spell();
+        return spell ? spellSeo(spell.name) : null;
+      }),
+    );
+  }
 }

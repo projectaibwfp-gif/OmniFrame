@@ -1,76 +1,19 @@
 import { ChangeDetectionStrategy, Component, computed, inject, signal } from '@angular/core';
-import { Router, RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
+import { toSignal } from '@angular/core/rxjs-interop';
+import { NavigationEnd, Router, RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
+import { filter, map } from 'rxjs';
 import { AuthService } from './auth/auth.service';
+import { buildAppLabels } from './app.labels';
+import { buildNavGroups } from './app.navigation';
 import { BoostedService } from './services/boosted.service';
-import { LocalizationService, type Locale } from './services/localization.service';
+import { LocalizationService } from './services/localization.service';
 import { MainCharacterService } from './services/main-character.service';
 import { LanguageSwitcherComponent } from './components/language-switcher.component';
 import { ThemeSwitcherComponent } from './components/theme-switcher.component';
 import { APP_DISPLAY_NAME } from '@shared/runtime-config';
 
-const INITIALS_MAX_CHARS = 2;
-const ADMIN_ONLY_NAV_PATHS: ReadonlySet<string> = new Set(['/', '/users']);
-
-interface NavTranslations {
-  dashboard: string;
-  news: string;
-  boostedData: string;
-  character: string;
-  huntingPlaces: string;
-  charmPlaces: string;
-  quests: string;
-  loot: string;
-  snapshots: string;
-  killstatistics: string;
-  worlds: string;
-  spells: string;
-  houses: string;
-  fansites: string;
-  users: string;
-  profile: string;
-  about: string;
-}
-
-const NAV_TRANSLATIONS: Record<Locale, NavTranslations> = {
-  en: {
-    dashboard: 'Dashboard',
-    news: 'News',
-    boostedData: 'Boosted data',
-    character: 'Character lookup',
-    huntingPlaces: 'Hunting places',
-    charmPlaces: 'Charm places',
-    quests: 'Quests',
-    loot: 'Loot',
-    snapshots: 'Highscores DB',
-    killstatistics: 'Killstatistics',
-    worlds: 'Worlds',
-    spells: 'Spells',
-    houses: 'Houses',
-    fansites: 'Fansites',
-    users: 'Users',
-    profile: 'Profile',
-    about: 'About project',
-  },
-  pl: {
-    dashboard: 'Pulpit',
-    news: 'Aktualności',
-    boostedData: 'Boosted dane',
-    character: 'Wyszukaj postać',
-    huntingPlaces: 'Miejsca polowań',
-    charmPlaces: 'Charm places',
-    quests: 'Questy',
-    loot: 'Loot',
-    snapshots: 'Highscores DB',
-    killstatistics: 'Killstatistics',
-    worlds: 'Światy',
-    spells: 'Zaklęcia',
-    houses: 'Domy',
-    fansites: 'Fansite’y',
-    users: 'Użytkownicy',
-    profile: 'Profil',
-    about: 'O projekcie',
-  },
-};
+const LOGIN_PATH = '/login';
+const FALLBACK_INITIAL = 'U';
 
 @Component({
   selector: 'app-root',
@@ -88,56 +31,53 @@ const NAV_TRANSLATIONS: Record<Locale, NavTranslations> = {
 export class AppComponent {
   protected readonly appDisplayName = APP_DISPLAY_NAME;
   protected readonly authService = inject(AuthService);
-  protected readonly localizationService = inject(LocalizationService);
-  protected readonly mainCharacterService = inject(MainCharacterService);
-  protected readonly boostedService = inject(BoostedService);
-  protected readonly currentUser = this.authService.user;
-  protected readonly currentLocale = this.localizationService.currentLocale;
-  protected readonly mainCharacter = this.mainCharacterService.character;
-  protected readonly mainCharacterBadge = this.mainCharacterService.badge;
-  protected readonly boostedBoss = this.boostedService.boostedBoss;
-  protected readonly boostedCreature = this.boostedService.boostedCreature;
   protected readonly navOpen = signal(false);
 
-  protected readonly navItems = computed(() => {
-    const translations = NAV_TRANSLATIONS[this.currentLocale()];
-    const isAdmin = this.authService.isAdmin();
-    const items = [
-      { path: '/', label: translations.dashboard, icon: '▦', exact: true },
-      { path: '/users', label: translations.users, icon: '👤', exact: false },
-      { path: '/profile', label: translations.profile, icon: '◉', exact: false },
-      { path: '/about', label: translations.about, icon: 'ⓘ', exact: false },
-      { path: '/news', label: translations.news, icon: '📰', exact: false },
-      { path: '/boosted', label: translations.boostedData, icon: '⚔', exact: false },
-      { path: '/character', label: translations.character, icon: '🧝', exact: false },
-      { path: '/hunting-places', label: translations.huntingPlaces, icon: '🗺', exact: false },
-      { path: '/charm-places', label: translations.charmPlaces, icon: '✨', exact: false },
-      { path: '/quests', label: translations.quests, icon: '📜', exact: false },
-      { path: '/loot', label: translations.loot, icon: '💰', exact: false },
-      { path: '/highscores-snapshots', label: translations.snapshots, icon: '📊', exact: false },
-      { path: '/killstatistics', label: translations.killstatistics, icon: '☠', exact: false },
-      { path: '/worlds', label: translations.worlds, icon: '🌍', exact: false },
-      { path: '/spells', label: translations.spells, icon: '🔮', exact: false },
-      { path: '/houses', label: translations.houses, icon: '🏠', exact: false },
-      { path: '/fansites', label: translations.fansites, icon: '💬', exact: false },
-    ] as const;
-    return items.filter((item) => isAdmin || !ADMIN_ONLY_NAV_PATHS.has(item.path));
-  });
+  protected readonly labels = computed(() =>
+    buildAppLabels(this.localizationService.currentLocale() === 'pl'),
+  );
+  protected readonly navGroups = computed(() =>
+    buildNavGroups(this.localizationService.currentLocale(), this.authService.isAdmin()),
+  );
+  protected readonly isLoginPage = computed(() => this.currentUrl().startsWith(LOGIN_PATH));
 
-  protected readonly initials = computed(() => {
-    const user = this.currentUser();
-    if (!user) {
-      return '';
+  protected readonly accountLabel = computed(() => {
+    const character = this.mainCharacterService.character();
+    if (!character) {
+      return this.authService.user()?.fullName ?? '';
     }
-    const fullName = `${user.givenName} ${user.familyName}`.trim() || user.fullName;
-    const parts = fullName.split(/\s+/).filter(Boolean);
-    return parts
-      .slice(0, INITIALS_MAX_CHARS)
-      .map((value) => value.charAt(0).toUpperCase())
-      .join('');
+    const details = [
+      `${this.mainCharacterService.vocationShort()} ${character.level ?? ''}`.trim(),
+      character.world,
+    ];
+    return [character.name, ...details].filter(Boolean).join(', ');
+  });
+  protected readonly accountInitial = computed(
+    () => this.accountLabel().charAt(0).toUpperCase() || FALLBACK_INITIAL,
+  );
+
+  protected readonly boostedTargets = computed(() => {
+    const boss = this.boostedService.boostedBoss();
+    const creature = this.boostedService.boostedCreature();
+    return [
+      { kind: 'boss', label: this.labels().boss, target: boss },
+      { kind: 'creature', label: this.labels().creature, target: creature },
+    ].flatMap(({ kind, label, target }) =>
+      target ? [{ kind, label, name: target.name, imageUrl: target.imageUrl }] : [],
+    );
   });
 
+  private readonly boostedService = inject(BoostedService);
+  private readonly localizationService = inject(LocalizationService);
+  private readonly mainCharacterService = inject(MainCharacterService);
   private readonly router = inject(Router);
+  private readonly currentUrl = toSignal(
+    this.router.events.pipe(
+      filter((event): event is NavigationEnd => event instanceof NavigationEnd),
+      map((event) => event.urlAfterRedirects),
+    ),
+    { initialValue: this.router.url },
+  );
 
   protected toggleMobileNav(): void {
     this.navOpen.update((value) => !value);
@@ -149,7 +89,8 @@ export class AppComponent {
 
   protected async logout(): Promise<void> {
     if (await this.authService.logout()) {
-      await this.router.navigateByUrl('/login');
+      this.closeMobileNav();
+      await this.router.navigateByUrl(LOGIN_PATH);
     }
   }
 }

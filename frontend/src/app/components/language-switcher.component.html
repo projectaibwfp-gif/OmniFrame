@@ -1,20 +1,13 @@
-<div class="language-switcher">
-  <button
-    class="lang-btn"
-    [class.active]="localizationService.currentLocale() === 'en'"
-    (click)="setLocale('en')"
-    type="button"
-    title="English"
-  >
-    🇬🇧
-  </button>
-  <button
-    class="lang-btn"
-    [class.active]="localizationService.currentLocale() === 'pl'"
-    (click)="setLocale('pl')"
-    type="button"
-    title="Polski"
-  >
-    🇵🇱
-  </button>
+<div class="language-switcher" role="group" aria-label="Język / Language">
+  @for (locale of locales; track locale) {
+    <button
+      class="lang-btn"
+      type="button"
+      [class.active]="localizationService.currentLocale() === locale"
+      [attr.aria-pressed]="localizationService.currentLocale() === locale"
+      (click)="setLocale(locale)"
+    >
+      {{ locale.toUpperCase() }}
+    </button>
+  }
 </div>

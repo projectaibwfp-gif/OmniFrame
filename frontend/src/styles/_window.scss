@@ -1,0 +1,226 @@
+// =============================================================================
+// Okna w stylu klienta Tibii: proste rogi, ramka 2px i fazowane krawędzie.
+// Mixiny nakłada się na element w komponencie; kolory biorą się z tokenów,
+// więc oba motywy działają bez dodatkowych reguł.
+// =============================================================================
+@use 'colors' as c;
+
+$bar-padding: 9px 14px;
+$control-height: 36px;
+$touch-height: 44px;
+
+@mixin frame {
+  border: 2px solid c.$frame;
+  background-color: c.$surface-card;
+  box-shadow:
+    inset 1px 1px 0 c.$frame-light,
+    inset -1px -1px 0 c.$frame-dark;
+}
+
+@mixin bar {
+  background-color: c.$bar;
+  color: c.$bar-text;
+  box-shadow:
+    inset 1px 1px 0 c.$bar-light,
+    inset -1px -1px 0 c.$bar-dark;
+}
+
+@mixin title-bar {
+  @include bar;
+
+  margin: 0;
+  padding: $bar-padding;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: normal;
+  line-height: 1.3;
+}
+
+@mixin raised {
+  border: 1px solid c.$frame;
+  background-color: c.$brand-primary;
+  color: c.$bar-text;
+  box-shadow:
+    inset 1px 1px 0 c.$bar-light,
+    inset -1px -1px 0 c.$bar-dark;
+
+  &:hover:not(:disabled) {
+    background-color: c.$brand-primary-strong;
+    color: c.$bar-text;
+  }
+
+  &:active:not(:disabled) {
+    box-shadow:
+      inset 1px 1px 0 c.$bar-dark,
+      inset -1px -1px 0 c.$bar-light;
+  }
+
+  &:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+  }
+}
+
+@mixin field {
+  border: 1px solid c.$border-subtle;
+  background-color: c.$field;
+  color: c.$text-700;
+  box-shadow: inset 1px 1px 0 c.$border-muted;
+}
+
+@mixin slot {
+  border: 1px solid c.$bar-dark;
+  background-color: c.$bar-slot;
+  box-shadow:
+    inset 1px 1px 0 c.$bar-dark,
+    inset -1px -1px 0 c.$bar-light;
+}
+
+// Nagłówek strony: belka z tytułem i krótki opis pod nią.
+@mixin page-header {
+  @include frame;
+
+  h1 {
+    @include title-bar;
+
+    font-size: 20px;
+  }
+}
+
+@mixin page-intro {
+  margin: 0;
+  padding: 10px 14px;
+  color: c.$text-500;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+// Belka sekcji wewnątrz okna, które ma własny padding.
+@mixin section-bar($inset) {
+  @include title-bar;
+
+  margin: (-$inset) (-$inset) $inset;
+}
+
+@mixin table {
+  width: 100%;
+  border-collapse: collapse;
+
+  th,
+  td {
+    padding: 8px 14px;
+    text-align: left;
+    vertical-align: middle;
+  }
+
+  th {
+    @include bar;
+
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  td {
+    border-bottom: 1px solid c.$row-line;
+    color: c.$text-700;
+    font-size: 13px;
+  }
+
+  th + th,
+  td + td {
+    border-left: 1px solid c.$row-line;
+  }
+
+  tbody tr:nth-child(odd) {
+    background-color: c.$row-odd;
+  }
+
+  tbody tr:nth-child(even) {
+    background-color: c.$row-even;
+  }
+
+  tbody tr:hover {
+    background-color: c.$row-hover;
+  }
+}
+
+// Nagłówki kolumn będące przyciskami sortowania.
+@mixin sortable-headers {
+  th[aria-sort] {
+    padding: 0;
+
+    button {
+      width: 100%;
+      min-height: $control-height;
+      padding: 8px 14px;
+      border: 0;
+      background: none;
+      color: inherit;
+      font-weight: inherit;
+      text-align: left;
+      cursor: pointer;
+
+      &:hover {
+        background: c.$bar-dark;
+      }
+    }
+  }
+
+  th[aria-sort$='ending'] {
+    color: c.$selected;
+  }
+}
+
+// Jeden zwarty rząd: szukanie, filtry, czyszczenie, liczba wyników.
+@mixin toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  padding: 12px 14px;
+  border-bottom: 2px solid c.$frame;
+
+  input,
+  select,
+  button {
+    min-height: $control-height;
+    padding: 6px 10px;
+    font-size: 13px;
+  }
+
+  input[type='search'] {
+    flex: 1 1 200px;
+    max-width: 320px;
+  }
+
+  &__count {
+    margin: 0 0 0 auto;
+    color: c.$text-700;
+  }
+}
+
+@mixin toolbar-mobile {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  padding: 8px;
+
+  input,
+  select,
+  button {
+    width: 100%;
+    min-height: $touch-height;
+    font-size: 16px; // mniejszy font powoduje przybliżenie strony w iOS
+  }
+
+  input[type='search'] {
+    grid-column: 1 / -1;
+    max-width: none;
+  }
+
+  &__count {
+    grid-column: 1 / -1;
+    margin: 0;
+  }
+}

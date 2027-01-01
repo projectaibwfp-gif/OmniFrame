@@ -1,14 +1,13 @@
-import { Injectable, computed, effect, inject, signal } from '@angular/core';
+import { Injectable, computed, inject, signal } from '@angular/core';
 import { firstValueFrom } from 'rxjs';
 import type { BoostableBossDto, TibiaCreatureDto } from '@shared/api-contract';
-import { AuthService } from '../auth/auth.service';
 import { BoostableBossesService } from '../boostable-bosses/boostable-bosses.service';
 import { withResolvedBossImage } from '../boostable-bosses/boosted-bosses.data';
 import { withResolvedCreatureImage } from '../boostable-bosses/boosted-creatures.data';
 
 /**
  * Global cache of the currently boosted boss and creature from TibiaData.
- * Fetched once when the user becomes authenticated - backend keeps a 15-min
+ * Fetched once at startup, for guests too - backend keeps a 15-min
  * cache in memory so repeated hits are cheap, but the UI should read from
  * signals, not fire its own HTTP.
  */
@@ -22,18 +21,10 @@ export class BoostedService {
     () => this.boostedBoss() !== null || this.boostedCreature() !== null,
   );
 
-  private readonly authService = inject(AuthService);
   private readonly boostableBossesService = inject(BoostableBossesService);
-  private hasFetched = false;
 
   constructor() {
-    effect(() => {
-      if (!this.authService.isAuthenticated() || this.hasFetched) {
-        return;
-      }
-      this.hasFetched = true;
-      void this.refresh();
-    });
+    void this.refresh();
   }
 
   async refresh(): Promise<void> {

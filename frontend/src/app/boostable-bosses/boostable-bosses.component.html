@@ -1,127 +1,88 @@
-<div class="boostable-bosses-page">
-  <header class="boostable-bosses-page__header">
-    <p class="boostable-bosses-page__eyebrow">TibiaData v4</p>
-    <h1>Boosted boss i boosted creature</h1>
-    <p class="boostable-bosses-page__intro">
-      Jedna strona z dwoma usługami: `GET /v4/boostablebosses` i `GET /v4/creatures`.
-    </p>
-  </header>
+<div class="app-page">
+  <section class="app-window">
+    <h1>{{ labels().title }}</h1>
+    <p class="app-window__intro">{{ labels().intro }}</p>
 
-  @if (bossesResource.isLoading()) {
-    <div class="boostable-bosses-page__message">Ładowanie danych bossów...</div>
-  } @else if (bossesResource.error()) {
-    <div class="boostable-bosses-page__message boostable-bosses-page__message--error">
-      Nie udało się pobrać listy boostable bossów.
-    </div>
-  } @else if (bossesData()) {
-    <section class="boss-card">
-      <h2>Aktualnie boostowany</h2>
-      @if (boostedBoss(); as boosted) {
-        <article
-          class="boss-item boss-item--highlighted boss-item--clickable"
-          [routerLink]="['/boosted', 'boss', boosted.name]"
-        >
-          <img [src]="boosted.imageUrl" [alt]="boosted.name" loading="lazy" />
-          <div>
-            <strong>{{ boosted.name }}</strong>
-            <small>Featured: {{ boosted.featured ? 'Tak' : 'Nie' }}</small>
-          </div>
-        </article>
-      } @else {
-        <div class="boostable-bosses-page__message">Brak aktualnie boostowanego bossa.</div>
-      }
-    </section>
-
-    <section class="boss-card">
-      <div class="section-header">
-        <h2>Dostępni bossowie</h2>
-        <button class="toggle-button" type="button" (click)="toggleBossList()">
-          {{ isBossListCollapsed() ? 'Rozwiń listę' : 'Zwiń listę' }}
-        </button>
-      </div>
-      @if (isBossListCollapsed()) {
-        <p class="boostable-bosses-page__collapsed-note">Lista jest domyślnie zwinięta.</p>
-      } @else {
-        @if (availableBosses().length > 0) {
-          <div class="boss-list">
-            @for (boss of availableBosses(); track boss.name) {
-              <article
-                class="boss-item boss-item--clickable"
-                [routerLink]="['/boosted', 'boss', boss.name]"
-              >
-                <img [src]="boss.imageUrl" [alt]="boss.name" loading="lazy" />
-                <div>
-                  <strong>{{ boss.name }}</strong>
-                  @if (boss.featured) {
-                    <small class="boss-item__featured">Featured</small>
-                  } @else {
-                    <small>Standard</small>
-                  }
-                </div>
-              </article>
-            }
-          </div>
+    <div class="today">
+      @for (boosted of boostedToday(); track boosted.kind) {
+        @if (boosted.target; as target) {
+          <a class="today__item" [routerLink]="['/boosted', boosted.kind, target.name]">
+            <span class="today__slot">
+              <img [src]="target.imageUrl" alt="" width="64" height="64" />
+            </span>
+            <span>
+              {{ boosted.label }}
+              <strong>{{ target.name }}</strong>
+            </span>
+          </a>
         } @else {
-          <div class="boostable-bosses-page__message">Brak bossów na liście.</div>
+          <p class="today__item">{{ boosted.label }}: {{ labels().noBoosted }}</p>
         }
       }
-    </section>
-  }
-
-  @if (creaturesResource.isLoading()) {
-    <div class="boostable-bosses-page__message">Ładowanie danych creature...</div>
-  } @else if (creaturesResource.error()) {
-    <div class="boostable-bosses-page__message boostable-bosses-page__message--error">
-      Nie udało się pobrać listy creature.
     </div>
-  } @else if (creaturesData()) {
-    <section class="boss-card">
-      <h2>Aktualnie boostowany potwór</h2>
-      @if (boostedCreature(); as boostedCreature) {
-        <article
-          class="boss-item boss-item--highlighted boss-item--clickable"
-          [routerLink]="['/boosted', 'creature', boostedCreature.name]"
-        >
-          <img [src]="boostedCreature.imageUrl" [alt]="boostedCreature.name" loading="lazy" />
-          <div>
-            <strong>{{ boostedCreature.name }}</strong>
-            <small>Race: {{ boostedCreature.race }}</small>
-          </div>
-        </article>
-      } @else {
-        <div class="boostable-bosses-page__message">Brak aktualnie boostowanego potwora.</div>
-      }
-    </section>
+  </section>
 
-    <section class="boss-card">
-      <div class="section-header">
-        <h2>Lista zwykłych potworów</h2>
-        <button class="toggle-button" type="button" (click)="toggleCreatureList()">
-          {{ isCreatureListCollapsed() ? 'Rozwiń listę' : 'Zwiń listę' }}
+  <section class="app-window">
+    <div class="app-tabs" role="group" [attr.aria-label]="labels().kinds">
+      @for (option of kinds; track option) {
+        <button
+          class="app-tab"
+          type="button"
+          [class.app-tab--active]="kind() === option"
+          [attr.aria-pressed]="kind() === option"
+          (click)="setKind(option)"
+        >
+          {{ option === 'boss' ? labels().bosses : labels().creatures }}
+        </button>
+      }
+    </div>
+
+    <div class="app-toolbar">
+      <input
+        type="search"
+        autocomplete="off"
+        [attr.aria-label]="labels().searchPlaceholder"
+        [placeholder]="labels().searchPlaceholder"
+        [ngModel]="search()"
+        (ngModelChange)="setSearch($event)"
+      />
+      <p class="app-toolbar__count">{{ labels().found }}: {{ filteredList().length }}</p>
+    </div>
+
+    @if (activeResource().isLoading()) {
+      <p class="app-message">{{ labels().loading }}</p>
+    } @else if (activeResource().error()) {
+      <div class="app-message app-message--error" role="alert">
+        <p>{{ labels().error }}</p>
+        <button class="btn btn-primary" type="button" (click)="activeResource().reload()">
+          {{ labels().retry }}
         </button>
       </div>
-      @if (isCreatureListCollapsed()) {
-        <p class="boostable-bosses-page__collapsed-note">Lista jest domyślnie zwinięta.</p>
-      } @else {
-        @if (availableCreatures().length > 0) {
-          <div class="boss-list">
-            @for (creature of availableCreatures(); track creature.race) {
-              <article
-                class="boss-item boss-item--clickable"
-                [routerLink]="['/boosted', 'creature', creature.name]"
-              >
-                <img [src]="creature.imageUrl" [alt]="creature.name" loading="lazy" />
-                <div>
-                  <strong>{{ creature.name }}</strong>
-                  <small>Race: {{ creature.race }}</small>
-                </div>
-              </article>
-            }
-          </div>
-        } @else {
-          <div class="boostable-bosses-page__message">Brak potworów na liście.</div>
+    } @else {
+      <ul class="creature-list">
+        @for (item of paged.items(); track item.name) {
+          <li>
+            <a [routerLink]="['/boosted', kind(), item.name]">
+              <img [src]="item.imageUrl" alt="" width="40" height="40" loading="lazy" />
+              {{ item.name }}
+            </a>
+          </li>
+        } @empty {
+          <li class="app-message">{{ labels().empty }}</li>
         }
-      }
-    </section>
-  }
+      </ul>
+    }
+  </section>
+
+  <app-pagination
+    [page]="paged.page()"
+    [totalPages]="paged.totalPages()"
+    [startIndex]="paged.startIndex()"
+    [endIndex]="paged.endIndex()"
+    [total]="paged.total()"
+    [previousLabel]="labels().previous"
+    [nextLabel]="labels().next"
+    [ariaLabel]="labels().pagination"
+    (pageChange)="paged.setPage($event)"
+  />
 </div>

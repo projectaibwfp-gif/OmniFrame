@@ -1,0 +1,24 @@
+<div class="app-page">
+  <section class="app-window">
+    <h1>{{ labels().title }}</h1>
+  </section>
+
+  @for (section of labels().sections; track section.title) {
+    <section class="app-window">
+      <h2 class="app-window__title">{{ section.title }}</h2>
+      <div class="app-window__body">
+        @for (paragraph of section.paragraphs; track paragraph) {
+          <p>{{ paragraph }}</p>
+        }
+      </div>
+    </section>
+  }
+
+  <section class="app-window">
+    <h2 class="app-window__title">{{ labels().contactTitle }}</h2>
+    <p class="app-window__body">
+      {{ labels().contact }}
+      <a [href]="contactUrl" target="_blank" rel="noopener">{{ labels().contactLink }}</a>
+    </p>
+  </section>
+</div>

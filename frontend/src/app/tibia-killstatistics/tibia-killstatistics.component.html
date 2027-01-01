@@ -1,148 +1,112 @@
-<section class="killstatistics-page">
-  <header class="killstatistics-page__header">
-    <p class="killstatistics-page__eyebrow">TibiaData v4</p>
-    <h1>Killstatistics</h1>
-    <p class="killstatistics-page__intro">
-      Wybierz świat, żeby zobaczyć dane z
-      <code>GET /v4/killstatistics/{{ '{' }}world{{ '}' }}</code
-      >.
-    </p>
-  </header>
+<div class="app-page">
+  <section class="app-window">
+    <h1>{{ labels().title }}</h1>
+    <p class="app-window__intro">{{ labels().intro }}</p>
 
-  <div class="killstatistics-page__controls">
-    <label class="control-group">
-      <span>Świat</span>
+    <div class="app-tabs" role="group" [attr.aria-label]="labels().filters">
+      @for (filter of bossFilters; track filter) {
+        <button
+          class="app-tab"
+          type="button"
+          [class.app-tab--active]="bossFilter() === filter"
+          [attr.aria-pressed]="bossFilter() === filter"
+          (click)="setBossFilter(filter)"
+        >
+          {{ labels()[filter] }}
+        </button>
+      }
+    </div>
+
+    <div class="app-toolbar">
       <select
-        [value]="selectedWorld() ?? ''"
-        (change)="onWorldChange($event)"
+        [attr.aria-label]="labels().world"
         [disabled]="statisticsResource.isLoading()"
+        (change)="onWorldChange($event)"
       >
-        <option value="">Wybierz świat</option>
+        <option value="">{{ labels().worldPlaceholder }}</option>
         @for (world of worlds(); track world) {
           <option [value]="world" [selected]="world === selectedWorld()">{{ world }}</option>
         }
       </select>
-    </label>
-
-    <button
-      class="action-button"
-      type="button"
-      (click)="refresh()"
-      [disabled]="statisticsResource.isLoading()"
-    >
-      Odśwież
-    </button>
-  </div>
-
-  @if (worldsError()) {
-    <div class="killstatistics-page__message killstatistics-page__message--error">
-      Nie udało się pobrać listy światów.
-    </div>
-  }
-
-  @if (statisticsResource.isLoading()) {
-    <div class="killstatistics-page__message">Ładowanie danych...</div>
-  } @else if (statisticsResource.error()) {
-    <div class="killstatistics-page__message killstatistics-page__message--error">
-      Nie udało się pobrać danych.
-    </div>
-  } @else if (!selectedWorld()) {
-    <div class="killstatistics-page__message">Wybierz świat, aby zobaczyć statystyki.</div>
-  } @else if (hasStatistics()) {
-    <div class="killstatistics-page__summary">
-      Wybrany świat: <strong>{{ selectedWorldLabel() }}</strong>
-      @if (updatedAt()) {
-        | Aktualizacja: <strong>{{ updatedAt() | appDateTime }}</strong>
+      <input
+        type="search"
+        autocomplete="off"
+        [attr.aria-label]="labels().searchPlaceholder"
+        [placeholder]="labels().searchPlaceholder"
+        [ngModel]="search()"
+        (ngModelChange)="setSearch($event)"
+      />
+      <button
+        class="btn btn-primary"
+        type="button"
+        [disabled]="statisticsResource.isLoading() || !selectedWorld()"
+        (click)="refresh()"
+      >
+        {{ labels().refresh }}
+      </button>
+      @if (updatedAt(); as date) {
+        <p class="app-toolbar__count">
+          {{ labels().found }}: {{ filteredStatistics().length }} ({{ labels().updatedAt }}
+          {{ date | appDateTime }})
+        </p>
       }
     </div>
 
-    @if (bossesKilledToday().length > 0) {
-      <section class="boss-today-card">
-        <header class="boss-today-card__header">
-          <span class="boss-today-card__badge">Padło dziś</span>
-          <h2>Bossowie ubici dziś ({{ bossesKilledToday().length }})</h2>
-        </header>
-        <div class="boss-today-card__list">
-          @for (boss of bossesKilledToday(); track boss.race) {
-            <article class="boss-today-item">
-              <strong class="boss-today-item__name">{{ boss.race }}</strong>
-              <span class="boss-today-item__count"
-                >{{ boss.lastDayKilled | appNumber }} ubić dziś</span
-              >
-              <span class="boss-today-item__meta"
-                >{{ boss.lastWeekKilled | appNumber }} w tygodniu</span
-              >
-            </article>
-          }
-        </div>
-      </section>
-    }
-
-    <div class="boss-filter" role="tablist" aria-label="Filtr bossów">
-      <button
-        type="button"
-        class="boss-filter__chip"
-        [class.is-active]="bossFilter() === 'all'"
-        (click)="setBossFilter('all')"
-      >
-        Wszystko
-      </button>
-      <button
-        type="button"
-        class="boss-filter__chip"
-        [class.is-active]="bossFilter() === 'today'"
-        (click)="setBossFilter('today')"
-      >
-        Bossowie · dziś
-      </button>
-      <button
-        type="button"
-        class="boss-filter__chip"
-        [class.is-active]="bossFilter() === 'week'"
-        (click)="setBossFilter('week')"
-      >
-        Bossowie · ten tydzień
-      </button>
-      <button
-        type="button"
-        class="boss-filter__chip"
-        [class.is-active]="bossFilter() === 'old'"
-        (click)="setBossFilter('old')"
-      >
-        Dawno
-      </button>
-    </div>
-
-    @if (filteredStatistics().length === 0) {
-      <div class="killstatistics-page__message">Brak wpisów pasujących do wybranego filtra.</div>
+    @if (worldsError()) {
+      <p class="app-message app-message--error" role="alert">{{ labels().worldsError }}</p>
+    } @else if (statisticsResource.isLoading()) {
+      <p class="app-message">{{ labels().loading }}</p>
+    } @else if (statisticsResource.error()) {
+      <p class="app-message app-message--error" role="alert">{{ labels().error }}</p>
+    } @else if (!selectedWorld()) {
+      <p class="app-message">{{ labels().noWorld }}</p>
     } @else {
-      <div class="killstatistics-grid">
-        @for (entry of filteredStatistics(); track entry.race) {
-          <article class="killstatistics-card">
-            <span class="killstatistics-card__label">{{ entry.race }}</span>
-            <div class="killstatistics-card__metrics">
-              <div>
-                <span class="killstatistics-card__metric-label">Players / day</span>
-                <strong>{{ entry.lastDayPlayersKilled | appNumber }}</strong>
-              </div>
-              <div>
-                <span class="killstatistics-card__metric-label">Killed / day</span>
-                <strong>{{ entry.lastDayKilled | appNumber }}</strong>
-              </div>
-              <div>
-                <span class="killstatistics-card__metric-label">Players / week</span>
-                <strong>{{ entry.lastWeekPlayersKilled | appNumber }}</strong>
-              </div>
-              <div>
-                <span class="killstatistics-card__metric-label">Killed / week</span>
-                <strong>{{ entry.lastWeekKilled | appNumber }}</strong>
-              </div>
-            </div>
-          </article>
-        }
-      </div>
+      <table class="app-table app-table--stack">
+        <thead>
+          <tr>
+            @for (column of columns; track column.field) {
+              <th appSortHeader [field]="column.field" [sort]="sort" (sorted)="paged.resetPage()">
+                {{ labels()[column.label] }}
+              </th>
+            }
+          </tr>
+        </thead>
+        <tbody>
+          @for (entry of paged.items(); track entry.race) {
+            <tr>
+              <td class="app-table__main">{{ entry.race }}</td>
+              <td class="app-table__number" [attr.data-label]="labels().killedDay">
+                {{ entry.lastDayKilled | appNumber }}
+              </td>
+              <td class="app-table__number" [attr.data-label]="labels().killedWeek">
+                {{ entry.lastWeekKilled | appNumber }}
+              </td>
+              <td class="app-table__number" [attr.data-label]="labels().playersDay">
+                {{ entry.lastDayPlayersKilled | appNumber }}
+              </td>
+              <td class="app-table__number" [attr.data-label]="labels().playersWeek">
+                {{ entry.lastWeekPlayersKilled | appNumber }}
+              </td>
+            </tr>
+          } @empty {
+            <tr>
+              <td class="app-message" colspan="5">{{ labels().empty }}</td>
+            </tr>
+          }
+        </tbody>
+      </table>
     }
-  } @else {
-    <div class="killstatistics-page__message">Brak danych dla wybranego świata.</div>
-  }
-</section>
+  </section>
+
+  <app-pagination
+    [page]="paged.page()"
+    [totalPages]="paged.totalPages()"
+    [startIndex]="paged.startIndex()"
+    [endIndex]="paged.endIndex()"
+    [total]="paged.total()"
+    [previousLabel]="labels().previous"
+    [nextLabel]="labels().next"
+    [ariaLabel]="labels().pagination"
+    (pageChange)="paged.setPage($event)"
+  />
+</div>

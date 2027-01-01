@@ -9,8 +9,8 @@ export const BOOSTED_CREATURES: BoostedCreatureDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/dragonlord.gif',
     boss: false,
     shortDescription:
-      'Klasyczny fire caster z mocnym melee, dobry kandydat do oznaczania czy glowna postac ma go juz zrobionego.',
-    accessQuest: 'Brak specjalnego tego dostepowego.',
+      'Klasyczny fire caster z mocnym melee, dobry kandydat do oznaczania czy główna postać ma go już zrobionego.',
+    accessQuest: 'Brak specjalnego tego dostępowego.',
     location: 'Fenrock, Darashia Dragon Lair, PoH, okolice Yalahar.',
     soloLevel: '70+',
     groupLevel: '45+',

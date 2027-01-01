@@ -1,6 +1,11 @@
 export interface CreatureDetailLabels {
   back: string;
-  overview: string;
+  kind: string;
+  item: string;
+  lootChance: string;
+  notes: string;
+  place: string;
+  level: string;
   health: string;
   experience: string;
   charmPoints: string;
@@ -18,35 +23,43 @@ export interface CreatureDetailLabels {
   marketValue: string;
   notFound: string;
   notFoundAction: string;
-  noData: string;
 }
 
 const POLISH_LABELS: CreatureDetailLabels = {
-  back: '← Wroc',
-  overview: 'Przeglad',
+  back: '← Wróć do boosted',
+  kind: 'Typ',
+  item: 'Item',
+  lootChance: 'Szansa',
+  notes: 'Uwagi',
+  place: 'Miejsce',
+  level: 'Poziom',
   health: 'HP',
   experience: 'EXP',
   charmPoints: 'Charm points',
   boss: 'Boss',
-  creature: 'Potwor',
-  resistances: 'Odpornosci',
+  creature: 'Potwór',
+  resistances: 'Odporności',
   attackStyle: 'Jak atakuje',
   loot: 'Loot',
-  location: 'Gdzie wystepuje',
-  accessQuest: 'Quest dostepowy',
+  location: 'Gdzie występuje',
+  accessQuest: 'Quest dostępowy',
   soloLevel: 'Poziom solo',
-  groupLevel: 'Poziom group',
-  droppedItems: 'Dropowane itemy',
-  huntingPlaces: 'Miejsca polowan',
-  marketValue: 'Market value',
+  groupLevel: 'Poziom w grupie',
+  droppedItems: 'Dropi też',
+  huntingPlaces: 'Miejsca polowań',
+  marketValue: 'Cena',
   notFound: 'Nie znaleziono potwora.',
-  notFoundAction: 'Wroc do listy',
-  noData: 'Brak szczegolowych danych dla tego potwora.',
+  notFoundAction: 'Wróć do listy',
 };
 
 const ENGLISH_LABELS: CreatureDetailLabels = {
-  back: '← Back',
-  overview: 'Overview',
+  back: '← Back to boosted',
+  kind: 'Type',
+  item: 'Item',
+  lootChance: 'Chance',
+  notes: 'Notes',
+  place: 'Place',
+  level: 'Level',
   health: 'HP',
   experience: 'EXP',
   charmPoints: 'Charm points',
@@ -59,12 +72,11 @@ const ENGLISH_LABELS: CreatureDetailLabels = {
   accessQuest: 'Access quest',
   soloLevel: 'Solo level',
   groupLevel: 'Group level',
-  droppedItems: 'Dropped items',
+  droppedItems: 'Also drops',
   huntingPlaces: 'Hunting places',
   marketValue: 'Market value',
   notFound: 'Creature not found.',
   notFoundAction: 'Back to list',
-  noData: 'No detailed data for this creature.',
 };
 
 export function buildCreatureDetailLabels(isPl: boolean): CreatureDetailLabels {

@@ -1,58 +1,60 @@
 export interface CharmLabels {
-  eyebrow: string;
   title: string;
   intro: string;
   searchPlaceholder: string;
-  allCities: string;
-  allVocations: string;
+  all: string;
   cityLabel: string;
   vocationLabel: string;
   clearFilters: string;
-  sortBy: string;
-  sortCreature: string;
-  sortPlace: string;
-  sortCity: string;
-  sortLevel: string;
   found: string;
-  perPage: string;
+  level: string;
   creature: string;
   place: string;
   professions: string;
+  pagination: string;
   previous: string;
   next: string;
   emptyTitle: string;
-  emptyAction: string;
 }
 
-// eslint-disable-next-line complexity
+const POLISH_LABELS: CharmLabels = {
+  title: 'Charm places',
+  intro: 'Gdzie robić bestiariusz i charmy: potwór, miejsce, poziom i profesje.',
+  searchPlaceholder: 'Szukaj potwora lub miejsca...',
+  all: 'wszystkie',
+  cityLabel: 'Miasto',
+  vocationLabel: 'Profesja',
+  clearFilters: 'Wyczyść',
+  found: 'Wyniki',
+  level: 'Poziom',
+  creature: 'Potwór',
+  place: 'Miejsce',
+  professions: 'Profesje',
+  pagination: 'Stronicowanie charm places',
+  previous: 'Poprzednia',
+  next: 'Następna',
+  emptyTitle: 'Brak miejsc dla tych filtrów.',
+};
+
+const ENGLISH_LABELS: CharmLabels = {
+  title: 'Charm places',
+  intro: 'Where to fill the bestiary and earn charms: creature, place, level and vocations.',
+  searchPlaceholder: 'Search creature or place...',
+  all: 'all',
+  cityLabel: 'City',
+  vocationLabel: 'Vocation',
+  clearFilters: 'Clear',
+  found: 'Results',
+  level: 'Level',
+  creature: 'Creature',
+  place: 'Place',
+  professions: 'Vocations',
+  pagination: 'Charm places pages',
+  previous: 'Previous',
+  next: 'Next',
+  emptyTitle: 'No places for these filters.',
+};
+
 export function buildCharmLabels(isPl: boolean): CharmLabels {
-  return {
-    eyebrow: 'Tibia',
-    title: isPl ? 'Charm places' : 'Charm places',
-    intro: isPl
-      ? 'Znajdź miejsca do zdobywania charmów dla wybranej profesji i poziomu.'
-      : 'Find places to farm charms for your vocation and level.',
-    searchPlaceholder: isPl ? 'Szukaj potwora lub miejsca...' : 'Search creature or place...',
-    allCities: isPl ? 'Wszystkie' : 'All',
-    allVocations: isPl ? 'Wszystkie' : 'All',
-    cityLabel: isPl ? 'Miasto' : 'City',
-    vocationLabel: isPl ? 'Profesja' : 'Vocation',
-    clearFilters: isPl ? 'Wyczyść filtry' : 'Clear filters',
-    sortBy: isPl ? 'Sortuj' : 'Sort',
-    sortCreature: isPl ? 'Potwór' : 'Creature',
-    sortPlace: isPl ? 'Miejsce' : 'Place',
-    sortCity: isPl ? 'Miasto' : 'City',
-    sortLevel: isPl ? 'Poziom' : 'Level',
-    found: isPl ? 'Znaleziono' : 'Found',
-    perPage: isPl ? 'Na stronę' : 'Per page',
-    creature: isPl ? 'Potwór' : 'Creature',
-    place: isPl ? 'Miejsce' : 'Place',
-    professions: isPl ? 'Profesje' : 'Professions',
-    previous: isPl ? 'Poprzednia' : 'Previous',
-    next: isPl ? 'Następna' : 'Next',
-    emptyTitle: isPl
-      ? 'Nie znaleziono charm places pasujących do filtrów.'
-      : 'No charm places match the selected filters.',
-    emptyAction: isPl ? 'Wyczyść filtry' : 'Clear filters',
-  };
+  return isPl ? POLISH_LABELS : ENGLISH_LABELS;
 }

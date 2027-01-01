@@ -7,6 +7,8 @@ import { resourceValueOr } from '../core/resource-value';
 import { LocalizationService } from '../services/localization.service';
 import { TibiaHousesService } from './tibia-houses.service';
 import { buildHouseDetailLabels } from './tibia-house-detail.labels';
+import { houseSeo, type PageSeo } from '../core/seo-pages';
+import { injectPageSeo } from '../core/seo.service';
 
 const MIN_HOUSE_ID = 1;
 const INVALID_HOUSE_ID_MESSAGE = 'Invalid house id';
@@ -20,7 +22,6 @@ interface HouseRequest {
   selector: 'app-tibia-house-detail',
   imports: [RouterLink, AppDateTimePipe],
   templateUrl: './tibia-house-detail.component.html',
-  styleUrl: './tibia-house-detail.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class TibiaHouseDetailComponent {
@@ -42,6 +43,15 @@ export class TibiaHouseDetailComponent {
 
   private readonly tibiaHousesService = inject(TibiaHousesService);
   private readonly localization = inject(LocalizationService);
+
+  constructor() {
+    injectPageSeo(
+      computed<PageSeo | null>(() => {
+        const house = this.house();
+        return house ? houseSeo(house.name ?? '', this.worldName()) : null;
+      }),
+    );
+  }
 }
 
 function isValidHouseId(houseId: number): boolean {

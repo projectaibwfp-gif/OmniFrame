@@ -1,0 +1,328 @@
+// =============================================================================
+// Wspólne klasy stron: okno, pasek filtrów, zakładki, tabela, komunikaty.
+// Strona z listą składa się z nich bez własnego SCSS.
+// =============================================================================
+@use 'colors' as c;
+@use 'window' as w;
+
+.app-prerendered {
+  max-width: 1760px;
+  margin: 0 auto;
+  padding: 12px;
+}
+
+.app-page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+}
+
+.app-window {
+  @include w.frame;
+
+  h1,
+  &__title {
+    @include w.title-bar;
+  }
+
+  h1 {
+    font-size: 20px;
+  }
+
+  &__intro {
+    @include w.page-intro;
+
+    a {
+      text-decoration: underline;
+    }
+  }
+
+  &__body {
+    margin: 0;
+    padding: 14px;
+  }
+
+  summary {
+    cursor: pointer;
+  }
+}
+
+.app-toolbar {
+  @include w.toolbar;
+
+  &__number {
+    width: 108px;
+  }
+}
+
+.app-window__intro + .app-toolbar,
+.app-tabs + .app-toolbar {
+  border-top: 1px solid c.$row-line;
+}
+
+.app-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 10px 14px;
+}
+
+.app-tab {
+  @include w.raised;
+
+  min-height: w.$control-height;
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+
+  &--link {
+    display: inline-flex;
+    align-items: center;
+  }
+
+  &--active,
+  &--active:hover:not(:disabled) {
+    background-color: c.$selected;
+    color: c.$on-selected;
+  }
+}
+
+.app-message {
+  margin: 0;
+  padding: 20px 14px;
+  color: c.$text-700;
+  text-align: center;
+
+  &--error {
+    background: c.$danger-strong-bg;
+    color: c.$danger-strong-fg;
+  }
+}
+
+.app-chip {
+  display: inline-block;
+  margin: 1px 2px 1px 0;
+  padding: 2px 7px;
+  border: 1px solid c.$row-line;
+  background: c.$surface-alt;
+  color: c.$text-700;
+  font-size: 12px;
+}
+
+.app-table-wrap {
+  overflow-x: auto;
+}
+
+.app-table {
+  @include w.table;
+  @include w.sortable-headers;
+
+  tbody tr {
+    position: relative;
+  }
+
+  &__main {
+    font-weight: 700;
+  }
+
+  &__number {
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+
+  &__image {
+    width: 52px;
+    height: 40px;
+    margin: -4px 8px -4px 0;
+    object-fit: contain;
+    vertical-align: middle;
+  }
+
+  // Link obejmuje cały wiersz, więc łatwo w niego trafić.
+  &__link {
+    color: c.$text-800;
+
+    &:hover {
+      text-decoration: underline;
+    }
+
+    &::after {
+      position: absolute;
+      inset: 0;
+      content: '';
+    }
+  }
+}
+
+.app-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+  gap: 12px;
+  align-items: start;
+
+  > * {
+    display: grid;
+    gap: 12px;
+  }
+}
+
+// Lista „cecha: wartość” w pasach jak w tabelach tibia.com.
+.app-facts {
+  margin: 0;
+
+  > div {
+    display: grid;
+    grid-template-columns: minmax(120px, 180px) minmax(0, 1fr);
+    gap: 12px;
+    padding: 8px 14px;
+
+    &:nth-child(odd) {
+      background: c.$row-odd;
+    }
+
+    &:nth-child(even) {
+      background: c.$row-even;
+    }
+  }
+
+  dt {
+    color: c.$text-500;
+    font-weight: 400;
+  }
+
+  dd {
+    margin: 0;
+    color: c.$text-800;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+  }
+}
+
+.app-portrait {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  img {
+    flex-shrink: 0;
+    object-fit: contain;
+    image-rendering: pixelated;
+  }
+
+  p {
+    margin: 0;
+    line-height: 1.5;
+  }
+}
+
+.app-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  &.app-window__body {
+    padding: 10px 14px;
+  }
+}
+
+.app-chip {
+  &.resist-immune,
+  &.resist-strong {
+    background: c.$success-bg;
+    color: c.$success-fg;
+  }
+
+  &.resist-weak {
+    background: c.$danger-bg;
+    color: c.$danger-fg;
+  }
+}
+
+@media (max-width: c.$bp-mobile) {
+  .app-page,
+  .app-columns,
+  .app-columns > * {
+    gap: 8px;
+  }
+
+  .app-columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .app-toolbar {
+    @include w.toolbar-mobile;
+  }
+
+  .app-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    padding: 8px;
+  }
+
+  .app-tab {
+    min-height: w.$touch-height;
+    padding: 6px 4px;
+  }
+
+  // Na telefonie wiersz to blok: nazwa na górze, pod nią reszta z podpisami.
+  .app-table--stack {
+    &,
+    tbody {
+      display: block;
+    }
+
+    thead {
+      display: block;
+
+      tr {
+        display: flex;
+        overflow-x: auto;
+      }
+
+      th {
+        flex: 1 0 auto;
+      }
+
+      th:not([aria-sort]) {
+        display: none;
+      }
+
+      button {
+        min-height: w.$touch-height;
+        padding: 6px 10px;
+      }
+    }
+
+    tbody tr {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2px 14px;
+      padding: 10px;
+      border-bottom: 1px solid c.$row-line;
+    }
+
+    tbody td {
+      padding: 0;
+      border: 0;
+
+      &[data-label]::before {
+        color: c.$text-500;
+        content: attr(data-label) ': ';
+      }
+    }
+
+    tbody .app-table__main {
+      order: -1;
+      flex-basis: 100%;
+      font-size: 15px;
+    }
+
+    tbody .app-message {
+      flex-basis: 100%;
+    }
+  }
+}

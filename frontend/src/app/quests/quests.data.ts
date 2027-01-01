@@ -29,9 +29,9 @@ export const QUESTS: Quest[] = [
     minLevel: 120,
     category: 'main',
     description:
-      'Długi quest dający dostęp do Pits of Inferno - endgameowej kopalni demonów i bosów.',
+      'Długi quest dający dostęp do Pits of Inferno - endgameowej kopalni demonów i bossów.',
     spoiler:
-      'Rozpocznij u NPC Hjaern na Svargrond. Zbierz błogosławieństwa od 7 kapłanów po świecie, potem udaj się do Edron i wejdź do POI przez teleport w Hero Cave. W środku pokonaj bosów i udaj się na najniższe poziomy.',
+      'Rozpocznij u NPC Hjaern na Svargrond. Zbierz błogosławieństwa od 7 kapłanów po świecie, potem udaj się do Edron i wejdź do POI przez teleport w Hero Cave. W środku pokonaj bossów i udaj się na najniższe poziomy.',
     rewards: ['Access to Pits of Inferno'],
   },
   {
@@ -42,7 +42,7 @@ export const QUESTS: Quest[] = [
     category: 'main',
     description: 'Quest na dostęp do Demonwing i walkę z Ushuriel.',
     spoiler:
-      'Rozpocznij u NPC Henricus w Thais Temple. Wykonaj serie zadań w różnych miastach, w tym wykonaj exorcyzmy i pokonaj demony. Końcowy boss to Ushuriel w Inquisition Quarter.',
+      'Rozpocznij u NPC Henricus w Thais Temple. Wykonaj serię zadań w różnych miastach, w tym wykonaj exorcyzmy i pokonaj demony. Końcowy boss to Ushuriel w Inquisition Quarter.',
     rewards: ['Access to Demonwing', 'Holy Icon'],
   },
   {
@@ -75,7 +75,7 @@ export const QUESTS: Quest[] = [
     category: 'access',
     description: 'Główny quest Yalahar dający dostęp do różnych części miasta.',
     spoiler:
-      'Rozpocznij u NPC Palimuth w Yalahar. Wykonaj serie misji dla różnych frakcji w mieście. Końcowo zdobądź dostęp do Sunken Quarter i innych zamkniętych dzielnic.',
+      'Rozpocznij u NPC Palimuth w Yalahar. Wykonaj serię misji dla różnych frakcji w mieście. Końcowo zdobądź dostęp do Sunken Quarter i innych zamkniętych dzielnic.',
     rewards: ['Access to Yalahar quarters'],
   },
   {

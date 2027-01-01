@@ -3,17 +3,21 @@ import {
   Component,
   type ElementRef,
   afterNextRender,
+  computed,
   effect,
   inject,
   signal,
   viewChild,
 } from '@angular/core';
-import { ActivatedRoute, Router } from '@angular/router';
+import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { AuthService } from '../auth/auth.service';
+import { LocalizationService } from '../services/localization.service';
+import { buildLoginLabels } from './login.labels';
 import { APP_DISPLAY_NAME } from '@shared/runtime-config';
 
 @Component({
   selector: 'app-login',
+  imports: [RouterLink],
   templateUrl: './login.component.html',
   styleUrl: './login.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -22,7 +26,11 @@ export class LoginComponent {
   protected readonly appDisplayName = APP_DISPLAY_NAME;
   protected readonly authService = inject(AuthService);
   protected readonly buttonFailed = signal(false);
+  protected readonly labels = computed(() =>
+    buildLoginLabels(this.localizationService.currentLocale() === 'pl'),
+  );
 
+  private readonly localizationService = inject(LocalizationService);
   private readonly route = inject(ActivatedRoute);
   private readonly router = inject(Router);
   private readonly googleButton = viewChild.required<ElementRef<HTMLElement>>('googleButton');

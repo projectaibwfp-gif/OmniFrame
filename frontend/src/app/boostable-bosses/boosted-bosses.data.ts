@@ -904,13 +904,13 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/darkfang.gif',
     boss: true,
     shortDescription:
-      'Wilkolaczy boss z Grimvale, walczacy glownie w zwarciu i wspierajacy sie przywolaniami. Najwieksze zagrozenie robi, gdy summonowane wilki zaczynaja dokladac obrazenia obok jego falowego ataku.',
+      'Wilkołaczy boss z Grimvale, walczący głównie w zwarciu i wspierający się przywołaniami. Największe zagrożenie robi, gdy summonowane wilki zaczynają dokładać obrażenia obok jego falowego ataku.',
     accessQuest:
       'Teleport w jaskini werebestii na Edron w trakcie Grimvale Quest (The Curse Spreads).',
-    location: 'Edron, po teleporcie wewnatrz jaskini werebestii.',
+    location: 'Edron, po teleporcie wewnątrz jaskini werebestii.',
     soloLevel: '130+',
     groupLevel: '80+',
-    attackStyle: ['uderzenia wrecz', 'przywolania gloom wolfow', 'falowy atak obszarowy'],
+    attackStyle: ['uderzenia wręcz', 'przywołania gloom wolfów', 'falowy atak obszarowy'],
     resistances: {
       physical: 0,
       earth: -75,
@@ -961,16 +961,16 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/deathstrike.gif',
     boss: true,
     shortDescription:
-      "Warzone'owy geo-elemental z bardzo mocnym melee, niewidzialnoscia i czestym leczeniem. Walka dluzy sie przez jego self-heal, wiec potrzebuje stalej presji i sensownego focusu druzyny.",
-    accessQuest: "Wymagany dostep do Warzone 1 w Bigfoot's Burden oraz wejscie do sali bossa.",
+      "Warzone'owy geo-elemental z bardzo mocnym melee, niewidzialnością i częstym leczeniem. Walka dłuży się przez jego self-heal, więc potrzebuje stałej presji i sensownego focusu drużyny.",
+    accessQuest: "Wymagany dostęp do Warzone 1 w Bigfoot's Burden oraz wejście do sali bossa.",
     location: 'Warzone 1.',
     soloLevel: '700+',
     groupLevel: '250+',
     attackStyle: [
-      'mocne uderzenia wrecz',
+      'mocne uderzenia wręcz',
       'mana drain wave',
       'fire beam i energy missile',
-      'niewidzialnosc oraz samoleczenie',
+      'niewidzialność oraz samoleczenie',
     ],
     resistances: {
       physical: -75,
@@ -1022,16 +1022,16 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/representingdespor.gif',
     boss: true,
     shortDescription:
-      'To nie klasyczny pojedynczy boss, lecz reprezentacja Dragon Hoard z finalu 20 Years a Cook Quest. Sam cel jest nieosiagalny, a zagrozenie pochodzi od ostatniego smoka, z ktorym dzieli pule zycia.',
+      'To nie klasyczny pojedynczy boss, lecz reprezentacja Dragon Hoard z finalu 20 Years a Cook Quest. Sam cel jest nieosiągalny, a zagrożenie pochodzi od ostatniego smoka, z którym dzieli pulę życia.',
     accessQuest:
-      'Pojawia sie tylko w finalnej walce 20 Years a Cook Quest po ubiciu siedmiu smokow.',
+      'Pojawia się tylko w finalnej walce 20 Years a Cook Quest po ubiciu siedmiu smoków.',
     location: 'Sala finalna Dragon Hoard w 20 Years a Cook Quest.',
     soloLevel: '900+',
     groupLevel: '400+',
     attackStyle: [
-      'brak bezposrednich atakow',
+      'brak bezpośrednich ataków',
       'dzielona pula hp z ostatnim smokiem',
-      'zagrozenia zalezne od aktywnego smoka',
+      'zagrożenia zależne od aktywnego smoka',
     ],
     resistances: {
       physical: -100,
@@ -1083,17 +1083,17 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/drume.gif',
     boss: true,
     shortDescription:
-      'Uzurpator z Order of the Lion walczacy w zwarciu, ale dorzucajacy mocne earth i death. Dodatkowe ryzyko daja jego przywolania, wiec walka robi sie niebezpieczna, gdy zespol traci kontrole nad polem.',
+      'Uzurpator z Order of the Lion walczący w zwarciu, ale dorzucający mocne earth i death. Dodatkowe ryzyko dają jego przywołania, więc walka robi się niebezpieczna, gdy zespół traci kontrole nad polem.',
     accessQuest:
-      'Boss z The Order of the Lion Quest, odblokowywany podczas watku uzurpatorow w Bounac.',
-    location: 'Bounac, pola na poludniowy wschod od miasta.',
+      'Boss z The Order of the Lion Quest, odblokowywany podczas wątku uzurpatorów w Bounac.',
+    location: 'Bounac, pola na południowy wschód od miasta.',
     soloLevel: '400+',
     groupLevel: '250+',
     attackStyle: [
-      'uderzenia wrecz',
+      'uderzenia wręcz',
       'earth strike i trucizna',
       'death projectile',
-      'przywolania rycerzy zakonu',
+      'przywołania rycerzy zakonu',
     ],
     resistances: {
       physical: -75,
@@ -1145,16 +1145,16 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/dukekrule.gif',
     boss: true,
     shortDescription:
-      'Undead boss z Grave Danger, ktory sam nie jest najgorszy, ale jego summony i mechanika ognia oraz wody potrafia skasowac nieustawiona druzyne. Gracze z rozna przemiana nie powinni podchodzic do siebie, bo dostaja bardzo wysoki burst.',
-    accessQuest: 'Wymagany postep w Grave Danger Quest i wejscie do instancji pod Ancient Temple.',
+      'Undead boss z Grave Danger, który sam nie jest najgorszy, ale jego summony i mechanika ognia oraz wody potrafią skasować nieustawioną drużynę. Gracze z różną przemianą nie powinni podchodzić do siebie, bo dostają bardzo wysoki burst.',
+    accessQuest: 'Wymagany postęp w Grave Danger Quest i wejście do instancji pod Ancient Temple.',
     location: 'Pod Ancient Temple pod Thais.',
     soloLevel: '900+',
     groupLevel: '450+',
     attackStyle: [
-      'uderzenia wrecz',
-      'przywolania',
-      'obrazenia od efektow ognia i lodu',
-      'mechanika przemiany druzyny',
+      'uderzenia wręcz',
+      'przywołania',
+      'obrażenia od efektów ognia i lodu',
+      'mechanika przemiany drużyny',
     ],
     resistances: {
       physical: 0,
@@ -1206,16 +1206,16 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/earlosam.gif',
     boss: true,
     shortDescription:
-      'Nekromantyczny boss z Grave Danger oparty o ice i earth. Kluczowy moment walki to faza channelingu, kiedy trzeba blyskawicznie zbijac Magical Spheres, bo kazda kula moze podleczyc go o ogromna ilosc hp.',
-    accessQuest: 'Wymagany postep w Grave Danger Quest i dostep do walki na cmentarzu Cormayi.',
+      'Nekromantyczny boss z Grave Danger oparty o ice i earth. Kluczowy moment walki to faza channelingu, kiedy trzeba błyskawicznie zbijać Magical Spheres, bo każda kula może podleczyć go o ogromną ilość hp.',
+    accessQuest: 'Wymagany postęp w Grave Danger Quest i dostęp do walki na cmentarzu Cormayi.',
     location: 'Cmentarz na Cormayi.',
     soloLevel: '900+',
     groupLevel: '450+',
     attackStyle: [
-      'uderzenia wrecz',
+      'uderzenia wręcz',
       'ice beam i ice chain',
       'earth wave',
-      'faza channelingu z leczacymi kulami',
+      'faza channelingu z leczącymi kulami',
     ],
     resistances: {
       physical: 0,
@@ -1267,8 +1267,8 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/ekatrix.gif',
     boss: true,
     shortDescription:
-      'Niski poziomem boss-czarownica z Tainted Souls, walczaca jak mocniejsza Witch. Trzyma dystans, rzuca ogien i zostawia fire fieldy, ale dla przygotowanej postaci nie stanowi duzego zagrozenia.',
-    accessQuest: 'Czesc The Tainted Souls Quest, z dostepem do Tainted Caves w Green Claw Swamp.',
+      'Niski poziomem boss-czarownica z Tainted Souls, walcząca jak mocniejsza Witch. Trzyma dystans, rzuca ogień i zostawia fire fieldy, ale dla przygotowanej postaci nie stanowi dużego zagrożenia.',
+    accessQuest: 'Część The Tainted Souls Quest, z dostępem do Tainted Caves w Green Claw Swamp.',
     location: 'Tainted Caves w Green Claw Swamp.',
     soloLevel: '80+',
     groupLevel: '40+',
@@ -1323,13 +1323,13 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/eldritchdragonlord.gif',
     boss: true,
     shortDescription:
-      'Nowoczesny smok-boss z Roost of the Graveborn, nastawiony na mocna presje i nagrody questowe. Przy skromnych danych na wiki najlepiej traktowac go jak znacznie wzmocnionego Dragon Lorda z wysoka kara za bledy pozycyjne.',
+      'Nowoczesny smok-boss z Roost of the Graveborn, nastawiony na mocną presję i nagrody questowe. Przy skromnych danych na wiki najlepiej traktować go jak znacznie wzmocnionego Dragon Lorda z wysoką karą za błędy pozycyjne.',
     accessQuest:
-      'Czesc The Roost of the Graveborn Quest; cooldown mozna resetowac Golden Claw, a Fiery Crypt Rune wypada dopiero po pelnym ukonczeniu questa.',
+      'Część The Roost of the Graveborn Quest; cooldown można resetować Golden Claw, a Fiery Crypt Rune wypada dopiero po pełnym ukończeniu questa.',
     location: 'Pits of Inferno Dragon Lair.',
     soloLevel: '1000+',
     groupLevel: '600+',
-    attackStyle: ['mocne ataki ogniowe', 'obrazenia obszarowe smoczego typu', 'uderzenia wrecz'],
+    attackStyle: ['mocne ataki ogniowe', 'obrażenia obszarowe smoczego typu', 'uderzenia wręcz'],
     resistances: {
       physical: 0,
       earth: 0,
@@ -1380,16 +1380,16 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/eradicator.gif',
     boss: true,
     shortDescription:
-      'Elektryczny boss z Heart of Destruction z bardzo mocnym melee i stalym spamem energy wave oraz beam. Co pewien czas zmienia forme i przywoluje Sparks of Destruction, wiec druzyna musi szybko przelaczac fokus.',
-    accessQuest: 'Jeden z bossow Heart of Destruction Quest, wymagajacy dostepu do Otherworldu.',
+      'Elektryczny boss z Heart of Destruction z bardzo mocnym melee i stałym spamem energy wave oraz beam. Co pewien czas zmienia formę i przywołuje Sparks of Destruction, więc drużyna musi szybko przełączać fokus.',
+    accessQuest: 'Jeden z bossów Heart of Destruction Quest, wymagający dostępu do Otherworldu.',
     location: 'Otherworld.',
     soloLevel: '900+',
     groupLevel: '450+',
     attackStyle: [
-      'bardzo mocne uderzenia wrecz',
+      'bardzo mocne uderzenia wręcz',
       'great energy wave',
       'great energy beam',
-      'zmiana formy i przywolania spark of destruction',
+      'zmiana formy i przywołania spark of destruction',
     ],
     resistances: {
       physical: -75,
@@ -1441,12 +1441,12 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/essenceofmalice.gif',
     boss: true,
     shortDescription:
-      'Smoczo-undeadowy boss z Cults of Tibia, bijacy glownie death i walczacy bez szczegolnie skomplikowanej mechaniki. Najwazniejsze to nie opierac dps-u na death i wykorzystywac jego wyrazne slabosci na zywioly.',
-    accessQuest: 'Czesc Cults of Tibia Quest, z walka odblokowywana w Forbidden Temple pod Carlin.',
+      'Smoczo-undeadowy boss z Cults of Tibia, bijący głównie death i walczący bez szczególnie skomplikowanej mechaniki. Najważniejsze to nie opierać dps-u na death i wykorzystywać jego wyraźne słabości na żywioły.',
+    accessQuest: 'Część Cults of Tibia Quest, z walką odblokowywaną w Forbidden Temple pod Carlin.',
     location: 'Forbidden Temple pod Carlin.',
     soloLevel: '350+',
     groupLevel: '220+',
-    attackStyle: ['uderzenia wrecz', 'death missile', 'death beam', 'chain lightning z death'],
+    attackStyle: ['uderzenia wręcz', 'death missile', 'death beam', 'chain lightning z death'],
     resistances: {
       physical: 0,
       earth: 25,
@@ -1497,17 +1497,17 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/facelessbane.gif',
     boss: true,
     shortDescription:
-      'Dream Courtsowy duch-boss, ktory laczy energy, death i life drain oraz doklada trzy typy spectrow naraz. W praktyce trzeba unikac death damage i dobrze zabezpieczyc blockerowi energy/death, bo combo wchodzi niemal co ture.',
+      'Dream Courtsowy duch-boss, który łączy energy, death i life drain oraz dokłada trzy typy spectrów naraz. W praktyce trzeba unikać death damage i dobrze zabezpieczyć blockerowi energy/death, bo combo wchodzi niemal co turę.',
     accessQuest:
-      'Czesc The Dream Courts Quest (linia Haunted House), z dostepem do Buried Cathedral.',
+      'Część The Dream Courts Quest (linia Haunted House), z dostępem do Buried Cathedral.',
     location: 'Buried Cathedral.',
     soloLevel: '450+',
     groupLevel: '250+',
     attackStyle: [
-      'uderzenia wrecz',
+      'uderzenia wręcz',
       'energy strike',
       'death strike',
-      'beam life drain i przywolania spectrow',
+      'beam life drain i przywołania spectrów',
     ],
     resistances: {
       physical: -75,
@@ -1559,14 +1559,14 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/ghulosh.gif',
     boss: true,
     shortDescription:
-      'Biblioteczny demon z Secret Library z charakterystyczna faza Deathgaze. Walka polega na ustawianiu odbitych beamow w Concentrated Death i jednoczesnym pilnowaniu minionow, bo samo bicie bossa nie wystarczy.',
+      'Biblioteczny demon z Secret Library z charakterystyczną fazą Deathgaze. Walka polega na ustawianiu odbitych beamów w Concentrated Death i jednoczesnym pilnowaniu minionów, bo samo bicie bossa nie wystarczy.',
     accessQuest:
-      'Czesc The Secret Library Quest; wejscie przez Fire Section i aktywacja walki przy Ostentatious Bookstand.',
+      'Część The Secret Library Quest; wejście przez Fire Section i aktywacja walki przy Ostentatious Bookstand.',
     location: 'Fire Section w Secret Library.',
     soloLevel: '1100+',
     groupLevel: '600+',
     attackStyle: [
-      'uderzenia wrecz',
+      'uderzenia wręcz',
       'death beam i death wave',
       'poison explosion',
       'physical chain i faza deathgaze',
@@ -1621,16 +1621,16 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/gnomehorticulist.gif',
     boss: true,
     shortDescription:
-      'Warzone 2 boss, relatywnie latwy jak na swoja pule hp, ale z bardzo mocnym melee i paskudnym mana drainem. Najbezpieczniej zamknac go na blokerach, bo wtedy jego beamy i retarget na najwyzszy dps sa duzo latwiejsze do opanowania.',
-    accessQuest: "Wymagany dostep do Warzone 2 w Bigfoot's Burden.",
+      'Warzone 2 boss, relatywnie łatwy jak na swoją pulę hp, ale z bardzo mocnym melee i paskudnym mana drainem. Najbezpieczniej zamknąć go na blokerach, bo wtedy jego beamy i retarget na najwyższy dps są dużo łatwiejsze do opanowania.',
+    accessQuest: "Wymagany dostęp do Warzone 2 w Bigfoot's Burden.",
     location: 'Sala bossa w Warzone 2.',
     soloLevel: '650+',
     groupLevel: '250+',
     attackStyle: [
-      'mocne uderzenia wrecz',
+      'mocne uderzenia wręcz',
       'ice i earth strike',
       'mana drain beams',
-      'niewidzialnosc i samoleczenie',
+      'niewidzialność i samoleczenie',
     ],
     resistances: {
       physical: -75,
@@ -1682,17 +1682,17 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/gorzindel.gif',
     boss: true,
     shortDescription:
-      'Demoniczny boss z Secret Library, ktorego najpierw trzeba oslabic przez niszczenie ksiag w osobnych pokojach. Walka mocno premiuje kontrole minionow, szybkie przejscia przez teleport i odporna druzyne na paralize.',
+      'Demoniczny boss z Secret Library, którego najpierw trzeba osłabić przez niszczenie ksiąg w osobnych pokojach. Walka mocno premiuje kontrolę minionów, szybkie przejścia przez teleport i odporną drużynę na paraliż.',
     accessQuest:
-      'Czesc The Secret Library Quest; wejscie przez Fire Section i teleport aktywowany Ostentatious Bookstand.',
+      'Część The Secret Library Quest; wejście przez Fire Section i teleport aktywowany Ostentatious Bookstand.',
     location: 'Secret Library.',
     soloLevel: '1200+',
     groupLevel: '650+',
     attackStyle: [
       'mocne czary obszarowe',
-      'paraliza',
-      'przywolania minionow',
-      'mechanika niszczenia ksiag',
+      'paraliż',
+      'przywołania minionów',
+      'mechanika niszczenia ksiąg',
     ],
     resistances: {
       physical: 0,
@@ -1744,13 +1744,13 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/goshnarscruelty.gif',
     boss: true,
     shortDescription:
-      'Soul Warowy boss-duch walczacy przewaznie w zwarciu, ale regularnie mieszajacy fizyczne combosy z life drainem. Nie ma wyraznych slabosci elementarnych, wiec najwazniejsze sa defensy i stabilne utrzymanie pozycji.',
-    accessQuest: 'Czesc Soul War Quest; wymagany dostep do Furious Crater i instancji bossa.',
+      'Soul Warowy boss-duch walczący przeważnie w zwarciu, ale regularnie mieszający fizyczne combosy z life drainem. Nie ma wyraźnych słabości elementarnych, więc najważniejsze są defensy i stabilne utrzymanie pozycji.',
+    accessQuest: 'Część Soul War Quest; wymagany dostęp do Furious Crater i instancji bossa.',
     location: 'Furious Crater.',
     soloLevel: '1600+',
     groupLevel: '800+',
     attackStyle: [
-      'uderzenia wrecz',
+      'uderzenia wręcz',
       'life drain wave',
       'physical chain i dust berserk',
       'krwawe pociski obszarowe',
@@ -1805,16 +1805,16 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/goshnarsgreed.gif',
     boss: true,
     shortDescription:
-      'Soul Warowy boss z Mirrored Nightmare, opisany na wiki dosc skromnie, ale traktowany jako dluga i wymagajaca walka endgame. Przy braku oczywistych slabosci najlepiej wejsc z pelnym przygotowaniem defensywnym i mocnym, rownym dps-em.',
-    accessQuest: 'Czesc Soul War Quest; wymagany dostep do Mirrored Nightmare i instancji bossa.',
+      'Soul Warowy boss z Mirrored Nightmare, opisany na wiki dość skromnie, ale traktowany jako długa i wymagająca walka endgame. Przy braku oczywistych słabości najlepiej wejść z pełnym przygotowaniem defensywnym i mocnym, równym dps-em.',
+    accessQuest: 'Część Soul War Quest; wymagany dostęp do Mirrored Nightmare i instancji bossa.',
     location: 'Mirrored Nightmare.',
     soloLevel: '1600+',
     groupLevel: '800+',
     attackStyle: [
-      'uderzenia wrecz',
-      'obrazenia obszarowe',
-      'dluga walka na wytrzymalosc',
-      'brak wyraznych slabosci elementarnych',
+      'uderzenia wręcz',
+      'obrażenia obszarowe',
+      'długa walka na wytrzymałość',
+      'brak wyraźnych słabości elementarnych',
     ],
     resistances: {
       physical: 0,
@@ -1866,8 +1866,8 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/goshnarshatred.gif',
     boss: true,
     shortDescription:
-      'Upiorny archfoe z Soul War skupiony na czystej wytrzymalosci i dlugiej walce w ciasnej arenie.',
-    accessQuest: 'Wymaga dostepu do Soul War Quest.',
+      'Upiorny archfoe z Soul War skupiony na czystej wytrzymałości i długiej walce w ciasnej arenie.',
+    accessQuest: 'Wymaga dostępu do Soul War Quest.',
     location: 'Rotten Wasteland.',
     soloLevel: '1000+',
     groupLevel: '600+',
@@ -1921,12 +1921,12 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/goshnarsmalice.gif',
     boss: true,
     shortDescription:
-      'Lodowy archfoe z Soul War, ktory odbija zywiolowe obrazenia i potrafi mocno karac za zly element ataku.',
-    accessQuest: 'Wymaga dostepu do Soul War Quest.',
+      'Lodowy archfoe z Soul War, który odbija żywiołowe obrażenia i potrafi mocno karać za zły element ataku.',
+    accessQuest: 'Wymaga dostępu do Soul War Quest.',
     location: 'Claustrophobic Inferno.',
     soloLevel: '1000+',
     groupLevel: '600+',
-    attackStyle: ['mocne ataki ice', 'odbicie obrazen zywiolowych', 'ice beamy', 'krwawe bomby'],
+    attackStyle: ['mocne ataki ice', 'odbicie obrażeń żywiołowych', 'ice beamy', 'krwawe bomby'],
     resistances: {
       physical: 0,
       earth: -30,
@@ -1977,12 +1977,12 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/goshnarsspite.gif',
     boss: true,
     shortDescription:
-      'Soul Warowy archfoe bazujacy na energii, earth i life drainie, grozny zwlaszcza dla zle ustawionej druzyny.',
-    accessQuest: 'Wymaga dostepu do Soul War Quest.',
+      'Soul Warowy archfoe bazujący na energii, earth i life drainie, groźny zwłaszcza dla źle ustawionej drużyny.',
+    accessQuest: 'Wymaga dostępu do Soul War Quest.',
     location: 'Ebb and Flow.',
     soloLevel: '1000+',
     groupLevel: '600+',
-    attackStyle: ['fale energy', 'beam earth', 'life drain wave', 'mocne obrazenia fizyczne'],
+    attackStyle: ['fale energy', 'beam earth', 'life drain wave', 'mocne obrażenia fizyczne'],
     resistances: {
       physical: 0,
       earth: 0,
@@ -2033,13 +2033,13 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/grandmasteroberon.gif',
     boss: true,
     shortDescription:
-      'Lider Order of the Falcon z wyrazna mechanika debat i resetowania zycia przy niskim hp.',
-    accessQuest: 'Czesc The Secret Library Quest i wejscie do Falcon Bastion.',
+      'Lider Order of the Falcon z wyraźną mechaniką debat i resetowania życia przy niskim hp.',
+    accessQuest: 'Część The Secret Library Quest i wejście do Falcon Bastion.',
     location: 'Falcon Bastion.',
     soloLevel: '500+',
     groupLevel: '300+',
     attackStyle: [
-      'mocne uderzenia wrecz',
+      'mocne uderzenia wręcz',
       'holy beam',
       'groundshaker earth',
       'death strike i leczenie z debata',
@@ -2094,13 +2094,13 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/icehorror.gif',
     boss: true,
     shortDescription:
-      'Nowoczesny boss z Okolnir oparty o burst energy i death, z lodowa odpornoscia i questowym cooldown resetem.',
+      'Nowoczesny boss z Okolnir oparty o burst energy i death, z lodową odpornością i questowym cooldown resetem.',
     accessQuest:
-      'Czesc The Roost of the Graveborn Quest; cooldown mozna resetowac Icy Horns, a Icy Crypt Rune wypada dopiero po ukonczeniu questa.',
+      'Część The Roost of the Graveborn Quest; cooldown można resetować Icy Horns, a Icy Crypt Rune wypada dopiero po ukończeniu questa.',
     location: 'Okolnir.',
     soloLevel: '1000+',
     groupLevel: '600+',
-    attackStyle: ['uderzenia wrecz', 'death ring', 'szeroka fala energy', 'presja obszarowa'],
+    attackStyle: ['uderzenia wręcz', 'death ring', 'szeroka fala energy', 'presja obszarowa'],
     resistances: {
       physical: 0,
       earth: 0,
@@ -2151,16 +2151,16 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/ichgahal.gif',
     boss: true,
     shortDescription:
-      'Jeden z najciezszych bossow Rotten Blood, z ogromnym hp, przywolaniami i bardzo mocnym death ringiem.',
-    accessQuest: 'Jeden z bossow Rotten Blood Quest.',
+      'Jeden z najcięższych bossów Rotten Blood, z ogromnym hp, przywołaniami i bardzo mocnym death ringiem.',
+    accessQuest: 'Jeden z bossów Rotten Blood Quest.',
     location: 'Putrefactory.',
     soloLevel: '1200+',
     groupLevel: '700+',
     attackStyle: [
-      'mocne uderzenia wrecz',
+      'mocne uderzenia wręcz',
       'great death ring',
       'agony beam',
-      'mana drain i summon grzybow',
+      'mana drain i summon grzybów',
     ],
     resistances: {
       physical: 0,
@@ -2212,12 +2212,12 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/irgix.gif',
     boss: true,
     shortDescription:
-      'Widmowy boss z Feaster of Souls, prostszy mechanicznie, ale mocno niewrazliwy na energy i death.',
-    accessQuest: 'Czesc Feaster of Souls Quest.',
+      'Widmowy boss z Feaster of Souls, prostszy mechanicznie, ale mocno niewrażliwy na energy i death.',
+    accessQuest: 'Część Feaster of Souls Quest.',
     location: 'Netherworld.',
     soloLevel: '900+',
     groupLevel: '500+',
-    attackStyle: ['walka wrecz'],
+    attackStyle: ['walka wręcz'],
     resistances: {
       physical: -75,
       earth: 0,
@@ -2268,16 +2268,16 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/katex.gif',
     boss: true,
     shortDescription:
-      'Werehyaenowy boss z Lion Sanctum, niepozorny na papierze, ale grozny przez summon i szybkie kombo death plus earth.',
-    accessQuest: 'Czesc Grimvale Quest, etap An Ancient Feud.',
+      'Werehyaenowy boss z Lion Sanctum, niepozorny na papierze, ale groźny przez summon i szybkie kombo death plus earth.',
+    accessQuest: 'Część Grimvale Quest, etap An Ancient Feud.',
     location: 'Lion Sanctum.',
     soloLevel: '250+',
     groupLevel: '180+',
     attackStyle: [
-      'uderzenia wrecz',
+      'uderzenia wręcz',
       'death bomb i death wave',
       'earth hit',
-      'przywolanie werehyaeny',
+      'przywołanie werehyaeny',
     ],
     resistances: {
       physical: 0,
@@ -2329,16 +2329,16 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/kingzelos.gif',
     boss: true,
     shortDescription:
-      'Final Grave Danger, byly krol Thais oparty na death obrazeniach, hexie i skalowaniu trudnosci zaleznie od postepu druzyny.',
-    accessQuest: 'Finalny boss Grave Danger Quest po pokonaniu czterech minibossow.',
+      'Final Grave Danger, były król Thais oparty na death obrażeniach, hexie i skalowaniu trudności zależnie od postępu drużyny.',
+    accessQuest: 'Finalny boss Grave Danger Quest po pokonaniu czterech minibossów.',
     location: 'Isle of the Kings.',
     soloLevel: '1000+',
     groupLevel: '500+',
     attackStyle: [
-      'mocne uderzenia wrecz',
+      'mocne uderzenia wręcz',
       'great hex beam',
-      'rozszerzajacy sie death ring',
-      'przywolania risen soldierow',
+      'rozszerzający się death ring',
+      'przywołania risen soldierów',
     ],
     resistances: {
       physical: 0,
@@ -2390,12 +2390,12 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/kusuma.gif',
     boss: true,
     shortDescription:
-      "Asuryjski boss z Marapur, mobilny i wygodny do kite'owania dzieki unikaniu energy fieldow.",
-    accessQuest: 'Dostep do areny przez Energy Vein na Marapur.',
+      "Asuryjski boss z Marapur, mobilny i wygodny do kite'owania dzięki unikaniu energy fieldów.",
+    accessQuest: 'Dostęp do areny przez Energy Vein na Marapur.',
     location: 'Marapur.',
     soloLevel: '250+',
     groupLevel: '180+',
-    attackStyle: ['uderzenia wrecz', 'earth damage', 'death damage', 'samoleczenie'],
+    attackStyle: ['uderzenia wręcz', 'earth damage', 'death damage', 'samoleczenie'],
     resistances: {
       physical: 0,
       earth: -100,
@@ -2446,13 +2446,13 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/ladytenebris.gif',
     boss: true,
     shortDescription:
-      'Boss Forgotten Knowledge skupiony na death obrazeniach i groznej eksplozji po teleportowaniu graczy do srodka areny.',
-    accessQuest: 'Jeden z bossow Forgotten Knowledge Quest.',
+      'Boss Forgotten Knowledge skupiony na death obrażeniach i groźnej eksplozji po teleportowaniu graczy do środka areny.',
+    accessQuest: 'Jeden z bossów Forgotten Knowledge Quest.',
     location: 'Dungeon za Death Portalem i Old Masonry.',
     soloLevel: '500+',
     groupLevel: '300+',
     attackStyle: [
-      'mocne uderzenia wrecz',
+      'mocne uderzenia wręcz',
       'death beam',
       'death strike',
       'teleport do centrum i eksplozja',
@@ -2507,12 +2507,12 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/lloyd.gif',
     boss: true,
     shortDescription:
-      'Piracki boss nastawiony na obrazenia fizyczne i death, dobry do szybkiego sprawdzenia statusu pod glowna postac.',
-    accessQuest: 'Brak specjalnego questa dostepowego.',
+      'Piracki boss nastawiony na obrażenia fizyczne i death, dobry do szybkiego sprawdzenia statusu pod główną postać.',
+    accessQuest: 'Brak specjalnego questa dostępowego.',
     location: 'Vandura, piracka forteca na Vandura.',
     soloLevel: '250+',
     groupLevel: '150+',
-    attackStyle: ['mocne uderzenia fizyczne', 'obrazenia death', 'przywolania'],
+    attackStyle: ['mocne uderzenia fizyczne', 'obrażenia death', 'przywołania'],
     resistances: {
       physical: -50,
       earth: -20,
@@ -2563,8 +2563,8 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/lokathmor.gif',
     boss: true,
     shortDescription:
-      'Demoniczny boss z Secret Library, slaby na earth i energy, a odporny na fire, z klasycznym bibliotekowym lootem tokenowym.',
-    accessQuest: 'Czesc The Secret Library Quest.',
+      'Demoniczny boss z Secret Library, słaby na earth i energy, a odporny na fire, z klasycznym bibliotekowym lootem tokenowym.',
+    accessQuest: 'Część The Secret Library Quest.',
     location: 'The Secret Library.',
     soloLevel: '500+',
     groupLevel: '300+',
@@ -2618,15 +2618,15 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/lordazaram.gif',
     boss: true,
     shortDescription:
-      "Jeden z bossow Grave Danger, oparty na fazie z Azaram's Soul i wymuszajacy dobre prowadzenie duszy przez fioletowy ogien.",
-    accessQuest: 'Jeden z bossow Grave Danger Quest.',
+      "Jeden z bossów Grave Danger, oparty na fazie z Azaram's Soul i wymuszający dobre prowadzenie duszy przez fioletowy ogień.",
+    accessQuest: 'Jeden z bossów Grave Danger Quest.',
     location: 'Ghostlands.',
     soloLevel: '900+',
     groupLevel: '450+',
     attackStyle: [
-      'uderzenia wrecz',
+      'uderzenia wręcz',
       'earth beam',
-      'male i duze poison wave',
+      'male i duże poison wave',
       "faza z Azaram's Soul",
     ],
     resistances: {
@@ -2679,7 +2679,7 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/lordretro.gif',
     boss: true,
     shortDescription:
-      'Rocznicowy final 25 Years of Tibia Quest, bardziej mechaniczny niz lootowy, z praktycznie pelna niewrazliwoscia na standardowe obrazenia.',
+      'Rocznicowy final 25 Years of Tibia Quest, bardziej mechaniczny niż lootowy, z praktycznie pełną niewrażliwością na standardowe obrażenia.',
     accessQuest: 'Finalny boss 25 Years of Tibia Quest.',
     location: 'Time Travel Dungeon.',
     soloLevel: '400+',
@@ -2700,7 +2700,7 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/magmacolossus.gif',
     boss: true,
     shortDescription:
-      'Finalny boss Primal Ordeal stojacy w miejscu i zasypujacy arene projektylami fire oraz efektami obszarowymi.',
+      'Finalny boss Primal Ordeal stojący w miejscu i zasypujący arenę projektylami fire oraz efektami obszarowymi.',
     accessQuest: 'Finalny boss Primal Ordeal Quest.',
     location: 'Sparkling Pools.',
     soloLevel: '1000+',
@@ -2709,7 +2709,7 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
       'stacjonarna walka',
       'fire balle',
       'obszarowe eksplozje',
-      'duza presja dystansowa',
+      'duża presja dystansowa',
     ],
     resistances: {
       physical: 0,
@@ -2761,8 +2761,8 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/maiordomus.gif',
     boss: true,
     shortDescription:
-      'Pierwsza forma Maior Domus z finalnej walki Make Believe Quest, dostepna tez w Boss Difficulty System.',
-    accessQuest: 'Pojawia sie podczas Make Believe Quest i w Boss Difficulty System.',
+      'Pierwsza forma Maior Domus z finalnej walki Make Believe Quest, dostępna też w Boss Difficulty System.',
+    accessQuest: 'Pojawia się podczas Make Believe Quest i w Boss Difficulty System.',
     soloLevel: '1200+',
     groupLevel: '700+',
     resistances: {
@@ -2795,16 +2795,16 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/mazoran.gif',
     boss: true,
     shortDescription:
-      "Demoniczny boss z Ferumbras' Ascension, ktory sam w sobie jest prosty, ale arena regularnie zamienia sie w lawe. Najwieksze zagrozenie to obrazenia fire z podlogi i dodatkowe przywolania podczas kolejnych fal.",
-    accessQuest: "Wymagany dostep do Ferumbras' Ascension Quest i wejscie do Grounds of Fire.",
+      "Demoniczny boss z Ferumbras' Ascension, który sam w sobie jest prosty, ale arena regularnie zamienia się w lawę. Największe zagrożenie to obrażenia fire z podłogi i dodatkowe przywołania podczas kolejnych fal.",
+    accessQuest: "Wymagany dostęp do Ferumbras' Ascension Quest i wejście do Grounds of Fire.",
     location: "Grounds of Fire, obszar Ferumbras' Ascension Quest.",
     soloLevel: '600+',
     groupLevel: '300+',
     attackStyle: [
       'mocne uderzenia fizyczne',
       'zalewanie areny lawa',
-      'obrazenia fire z podlogi',
-      'przywolania Rage of Mazoran',
+      'obrażenia fire z podłogi',
+      'przywołania Rage of Mazoran',
     ],
     resistances: {
       physical: 0,
@@ -2852,17 +2852,17 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/mazzinor.gif',
     boss: true,
     shortDescription:
-      'Biblioteczny demon energy, ktory co pewien czas przechodzi w faze niesmiertelnosci i przygotowuje zabojcze eksplozje na cala komnate. Kluczowe jest tworzenie vortexow z Wild Knowledge i wejscie w nie we wlasciwym momencie.',
+      'Biblioteczny demon energy, który co pewien czas przechodzi w fazę nieśmiertelności i przygotowuje zabójcze eksplozje na całą komnatę. Kluczowe jest tworzenie vortexów z Wild Knowledge i wejście w nie we właściwym momencie.',
     accessQuest:
-      'Walka w ramach The Secret Library Quest; druzyna musi dotrzec do Earth Section i aktywowac Ostentatious Bookstand.',
+      'Walka w ramach The Secret Library Quest; drużyna musi dotrzeć do Earth Section i aktywować Ostentatious Bookstand.',
     location: 'The Secret Library, sekcja Earth Section.',
     soloLevel: '950+',
     groupLevel: '500+',
     attackStyle: [
-      'obrazenia energy z beamow i chainow',
-      'faza niesmiertelnosci',
-      'pelnopokojowe eksplozje energy',
-      'przywolania Wild Knowledge',
+      'obrażenia energy z beamów i chainów',
+      'faza nieśmiertelności',
+      'pełnopokojowe eksplozje energy',
+      'przywołania Wild Knowledge',
     ],
     resistances: {
       physical: 0,
@@ -2914,15 +2914,15 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/yselda.gif',
     boss: true,
     shortDescription:
-      'Stacjonarny boss z Adventures of Galthen Quest, ktorego trzeba najpierw oslabic wypowiadajac konkretne slowa. Do pelnego zaliczenia walki warto dodatkowo utrzymac przy zyciu cztery Megasylvan Saplings w rogach sali.',
+      'Stacjonarny boss z Adventures of Galthen Quest, którego trzeba najpierw osłabić wypowiadając konkretne słowa. Do pełnego zaliczenia walki warto dodatkowo utrzymać przy życiu cztery Megasylvan Saplings w rogach sali.',
     accessQuest:
-      'Wymagany postep w Adventures of Galthen Quest; do pelnego zaliczenia walki trzeba tez uleczyc cztery Megasylvan Saplings.',
+      'Wymagany postęp w Adventures of Galthen Quest; do pełnego zaliczenia walki trzeba też uleczyć cztery Megasylvan Saplings.',
     location: 'Forest of Life, przez Sleeping Carnisylvan.',
     soloLevel: '250+',
     groupLevel: '180+',
     attackStyle: [
       'uderzenia fizyczne',
-      'przywolania Carnisylvan Sapling',
+      'przywołania Carnisylvan Sapling',
       'mechanika aktywacji haslem',
       'presja na leczenie sadzonek',
     ],
@@ -2972,17 +2972,17 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/frozenhorror.gif',
     boss: true,
     shortDescription:
-      'Lodowy boss z Forgotten Knowledge, ktory leczy sie od obrazen ice i wymusza gre wokol Dragon Egg. Druzyna musi utrzymac bossa z dala od jajka i kontrolowac przywolane Frozen Miniony, bo ich ataki rowniez go wzmacniaja.',
+      'Lodowy boss z Forgotten Knowledge, który leczy się od obrażeń ice i wymusza grę wokół Dragon Egg. Drużyna musi utrzymać bossa z dala od jajka i kontrolować przywołane Frozen Miniony, bo ich ataki również go wzmacniają.',
     accessQuest:
-      'Boss z Forgotten Knowledge Quest; trzeba wejsc do komnaty w Formorgar Mines i obsluzyc mechanike z Dragon Egg.',
+      'Boss z Forgotten Knowledge Quest; trzeba wejść do komnaty w Formorgar Mines i obsłużyć mechanikę z Dragon Egg.',
     location: 'Formorgar Mines.',
     soloLevel: '500+',
     groupLevel: '180+',
     attackStyle: [
       'mocne uderzenia fizyczne',
-      'leczenie od obrazen ice',
-      'presja wokol Dragon Egg',
-      'wsparcie Frozen Minionow',
+      'leczenie od obrażeń ice',
+      'presja wokół Dragon Egg',
+      'wsparcie Frozen Minionów',
     ],
     resistances: {
       physical: -75,
@@ -3030,16 +3030,16 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/mimarhaffar.gif',
     boss: true,
     shortDescription:
-      'Pierwsza forma Mimar Haffar z Make Believe Quest i zarazem walka podpieta pod Boss Difficulty System. Strona wiki jest uboga, ale sam encounter nalezy traktowac jako nowoczesnego questa-bossa z rosnaca presja zalezne od wybranego poziomu trudnosci.',
+      'Pierwsza forma Mimar Haffar z Make Believe Quest i zarazem walka podpięta pod Boss Difficulty System. Strona wiki jest uboga, ale sam encounter należy traktować jako nowoczesnego questa-bossa z rosnącą presją, zależną od wybranego poziomu trudności.',
     accessQuest:
-      'Walka podczas Make Believe Quest w Moonstone Crater; dostep i nagrody zaleza od ustawien Boss Difficulty System.',
+      'Walka podczas Make Believe Quest w Moonstone Crater; dostęp i nagrody zależą od ustawień Boss Difficulty System.',
     location: 'Moonstone Crater.',
     soloLevel: '900+',
     groupLevel: '500+',
     attackStyle: [
       'presja pierwszej fazy',
       'atak bossa questowego',
-      'mechaniki zalezne od poziomu trudnosci',
+      'mechaniki zależne od poziomu trudności',
     ],
     resistances: {
       physical: 0,
@@ -3075,16 +3075,16 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/mitmahvanguard.gif',
     boss: true,
     shortDescription:
-      'Bardzo niebezpieczny boss Iksupan, ktory teleportuje sie, rootuje cala druzyne i karze stanie blisko poteznym energy UE. Walka wymaga dystansu, bo potrafi tez przebijac magic wall i wild growth.',
+      'Bardzo niebezpieczny boss Iksupan, który teleportuje się, rootuje całą drużynę i karze stanie blisko potężnym energy UE. Walka wymaga dystansu, bo potrafi też przebijać magic wall i wild growth.',
     accessQuest:
-      'Dostep przez Iksupan Occupied Sanctuary; pierwsze zabicie daje Museum Goer i drugi addon Ancient Aucar Outfits.',
+      'Dostęp przez Iksupan Occupied Sanctuary; pierwsze zabicie daje Museum Goer i drugi addon Ancient Aucar Outfits.',
     location: 'Iksupan Occupied Sanctuary.',
     soloLevel: '650+',
     groupLevel: '350+',
     attackStyle: [
       'ciosy w zwarciu',
       'energy UE i energy beam',
-      'pelnoekranowy root',
+      'pełnoekranowy root',
       'fire wave oraz death ring',
     ],
     resistances: {
@@ -3129,16 +3129,16 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/murcion.gif',
     boss: true,
     shortDescription:
-      'Jeden z trudniejszych bossow Rotten Blood Quest, zostawiajacy mould zadajacy procentowe obrazenia i leczacy go, gdy sam na nim stoi. Dodatkowa presje robia wybuchajace Mushrooms oraz Elder Bloodjawy, przez co walka wymaga bardzo zdyscyplinowanego ruchu po malej sali.',
-    accessQuest: 'Jeden z bossow Rotten Blood Quest, dostepny po wejsciu do Jaded Roots.',
+      'Jeden z trudniejszych bossów Rotten Blood Quest, zostawiający mould zadający procentowe obrażenia i leczący go, gdy sam na nim stoi. Dodatkową presję robią wybuchające Mushrooms oraz Elder Bloodjawy, przez co walka wymaga bardzo zdyscyplinowanego ruchu po małej sali.',
+    accessQuest: 'Jeden z bossów Rotten Blood Quest, dostępny po wejściu do Jaded Roots.',
     location: 'Jaded Roots.',
     soloLevel: '1000+',
     groupLevel: '600+',
     attackStyle: [
-      'obrazenia death i agony',
-      'mould z procentowymi obrazeniami',
-      'wybuchajace Mushrooms z life drain',
-      'przywolania Elder Bloodjaw',
+      'obrażenia death i agony',
+      'mould z procentowymi obrażeniami',
+      'wybuchające Mushrooms z life drain',
+      'przywołania Elder Bloodjaw',
     ],
     resistances: {
       physical: 0,
@@ -3190,16 +3190,16 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/neferithespy.gif',
     boss: true,
     shortDescription:
-      'Miniboss z Kilmaresh, stawiajacy glownie na zwarcie, death damage i pojedyncze przywolanie Skeleton Elite Warrior. To raczej szybka walka, ale warto uwazac na nagle skoki obrazen oraz slabosc na ice.',
+      'Miniboss z Kilmaresh, stawiający głównie na zwarcie, death damage i pojedyncze przywołanie Skeleton Elite Warrior. To raczej szybka walka, ale warto uważać na nagłe skoki obrażeń oraz słabość na ice.',
     accessQuest:
-      'Miniboss Wanted mission z Kilmaresh Quest; wejscie przez teleport przy lodzi w Issavi.',
-    location: 'Teleport przy lodzi w Issavi prowadzi do komnaty bossa.',
+      'Miniboss Wanted mission z Kilmaresh Quest; wejście przez teleport przy łodzi w Issavi.',
+    location: 'Teleport przy łodzi w Issavi prowadzi do komnaty bossa.',
     soloLevel: '300+',
     groupLevel: '180+',
     attackStyle: [
       'mocne uderzenia fizyczne',
-      'obrazenia death',
-      'przywolania Skeleton Elite Warrior',
+      'obrażenia death',
+      'przywołania Skeleton Elite Warrior',
     ],
     resistances: {
       physical: 0,
@@ -3251,7 +3251,7 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/outburst.gif',
     boss: true,
     shortDescription:
-      'Elektro-elementalny boss z Otherworld, ktory po przyjeciu obrazen kilkukrotnie przechodzi w forme Charging Outburst. Sama walka jest prostsza od bardziej technicznych encounterow, ale transformacje i obrazenia energy nadal potrafia zabolec slabsze postacie.',
+      'Elektro-elementalny boss z Otherworld, który po przyjęciu obrażeń kilkukrotnie przechodzi w formę Charging Outburst. Sama walka jest prostsza od bardziej technicznych encounterów, ale transformacje i obrażenia energy nadal potrafią zaboleć słabsze postacie.',
     accessQuest:
       'Boss Heart of Destruction Quest w Otherworld; wymaga odblokowania odpowiedniej komnaty bossa.',
     location: 'Otherworld.',
@@ -3260,7 +3260,7 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     attackStyle: [
       'ciosy w zwarciu',
       'fazy Charging Outburst',
-      'obrazenia energy',
+      'obrażenia energy',
       'presja pojedynczego celu',
     ],
     resistances: {
@@ -3313,8 +3313,8 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/plagirath.gif',
     boss: true,
     shortDescription:
-      "Plagowy demon z Ferumbras' Ascension, ktory zasypuje sale Oozami, paraliza i mocnym poison damage. Dodatkowo czasami przemienia cel w Bog Raider, a po zakonczeniu efektu nastepuje bolesna eksplozja wokol gracza.",
-    accessQuest: "Wymagany dostep do Ferumbras' Ascension Quest i wejscie do Grounds of Plague.",
+      "Plagowy demon z Ferumbras' Ascension, który zasypuje salę Oozami, paraliżem i mocnym poison damage. Dodatkowo czasami przemienia cel w Bog Raider, a po zakończeniu efektu następuje bolesna eksplozja wokół gracza.",
+    accessQuest: "Wymagany dostęp do Ferumbras' Ascension Quest i wejście do Grounds of Plague.",
     location: "Grounds of Plague, obszar Ferumbras' Ascension Quest.",
     soloLevel: '750+',
     groupLevel: '350+',
@@ -3374,16 +3374,16 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/ragiaz.gif',
     boss: true,
     shortDescription:
-      'Nieumarlo-demoniczny boss z Grounds of Undeath, ktory miesza mocne ciosy fizyczne z earth damage i leczeniem. Najwazniejsza mechanika to szybkie zbicie Bone Capsule, bo w tej formie odzyskuje sporo zycia.',
-    accessQuest: "Wymagany dostep do Ferumbras' Ascension Quest i wejscie do Grounds of Undeath.",
+      'Nieumarło-demoniczny boss z Grounds of Undeath, który miesza mocne ciosy fizyczne z earth damage i leczeniem. Najważniejsza mechanika to szybkie zbicie Bone Capsule, bo w tej formie odzyskuje sporo życia.',
+    accessQuest: "Wymagany dostęp do Ferumbras' Ascension Quest i wejście do Grounds of Undeath.",
     location: "Grounds of Undeath, obszar Ferumbras' Ascension Quest.",
     soloLevel: '650+',
     groupLevel: '320+',
     attackStyle: [
       'mocne uderzenia fizyczne',
-      'obrazenia earth',
+      'obrażenia earth',
       'samoleczenie przez Bone Capsule',
-      'przywolania Death Dragon',
+      'przywołania Death Dragon',
     ],
     resistances: {
       physical: 0,
@@ -3435,15 +3435,15 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/ratmiral.gif',
     boss: true,
     shortDescription:
-      "Finalny boss A Pirate's Tail Quest, walczacy w zwarciu, ale wspierany przez cala piracko-szczurza zaloge. Sama postac Ratmirala nie jest najgorsza, lecz dodatkowe Piraty i minibossowie szybko podnosza presje na druzyne.",
+      "Finalny boss A Pirate's Tail Quest, walczący w zwarciu, ale wspierany przez całą piracko-szczurzą załogę. Sama postać Ratmirala nie jest najgorsza, lecz dodatkowe Piraty i minibossowie szybko podnoszą presję na drużynę.",
     accessQuest: "Finalny boss A Pirate's Tail Quest, walka w The Wreckoning.",
     location: 'The Wreckoning.',
     soloLevel: '400+',
     groupLevel: '220+',
     attackStyle: [
       'ciosy w zwarciu',
-      'presja life drain od zalogi',
-      'przywolania Elite Piratow i minibossow',
+      'presja life drain od załogi',
+      'przywołania Elite Piratów i minibossów',
       'walka single-target z dodatkiem AoE',
     ],
     resistances: {
@@ -3496,16 +3496,16 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/ravenoushunger.gif',
     boss: true,
     shortDescription:
-      'Popularny daily boss z Cults of Tibia, glownie przez szanse na Elven Mail. Walczy w zwarciu, przywoluje Mutated Bats i leczy sie life drain wave, dlatego magowie powinni trzymac bezpieczny dystans.',
+      'Popularny daily boss z Cults of Tibia, głównie przez szansę na Elven Mail. Walczy w zwarciu, przywołuje Mutated Bats i leczy się life drain wave, dlatego magowie powinni trzymać bezpieczny dystans.',
     accessQuest:
-      "Boss z Cults of Tibia Quest, odblokowywany po dostepie do kryjowki pod jaskinia trolli w Ab'Dendriel.",
+      "Boss z Cults of Tibia Quest, odblokowywany po dostępie do kryjówki pod jaskinia trolli w Ab'Dendriel.",
     location: "Pod trollowa jaskinia w Ab'Dendriel.",
     soloLevel: '450+',
     groupLevel: '250+',
     attackStyle: [
       'ciosy w zwarciu',
       'fala life drain',
-      'przywolania Mutated Bat',
+      'przywołania Mutated Bat',
       'kontrola pola Fire Bomb Rune',
     ],
     resistances: {
@@ -3558,9 +3558,9 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/razzargorn.gif',
     boss: true,
     shortDescription:
-      "Destrukcyjny demon z Ferumbras' Ascension, mieszajacy fire, energy i death damage z przywolaniami Eruption of Destruction. Gdy addy zostana zignorowane, boss staje sie wyraznie grozniejszy i walka szybko sie destabilizuje.",
+      "Destrukcyjny demon z Ferumbras' Ascension, mieszający fire, energy i death damage z przywołaniami Eruption of Destruction. Gdy addy zostaną zignorowane, boss staje się wyraźnie groźniejszy i walka szybko się destabilizuje.",
     accessQuest:
-      "Wymagany dostep do Ferumbras' Ascension Quest i wejscie do Grounds of Destruction.",
+      "Wymagany dostęp do Ferumbras' Ascension Quest i wejście do Grounds of Destruction.",
     location: "Grounds of Destruction, obszar Ferumbras' Ascension Quest.",
     soloLevel: '700+',
     groupLevel: '350+',
@@ -3568,7 +3568,7 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
       'uderzenia fizyczne',
       'death beam',
       'fire wave i eksplozje',
-      'przywolania Eruption of Destruction',
+      'przywołania Eruption of Destruction',
     ],
     resistances: {
       physical: 0,
@@ -3620,9 +3620,9 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/realityquake.gif',
     boss: true,
     shortDescription:
-      'Boss z Heart of Destruction pojawiajacy sie dopiero po pokonaniu Foreshock i Aftershock. Sama strona wiki podaje malo detali, ale encounter pelni role finalnego stat-checku tej sekwencji w Otherworld.',
+      'Boss z Heart of Destruction pojawiający się dopiero po pokonaniu Foreshock i Aftershock. Sama strona wiki podaje mało detali, ale encounter pełni role finalnego stat-checku tej sekwencji w Otherworld.',
     accessQuest:
-      'Boss Heart of Destruction Quest; pojawia sie po pokonaniu Foreshock i Aftershock.',
+      'Boss Heart of Destruction Quest; pojawia się po pokonaniu Foreshock i Aftershock.',
     location: 'Otherworld.',
     soloLevel: '450+',
     groupLevel: '250+',
@@ -3677,7 +3677,7 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/rupture.gif',
     boss: true,
     shortDescription:
-      'Boss z Otherworld, ktorego nie wolno bezmyslnie bic przez cala walke. Po pojawieniu sie Damage Resonance trzeba natychmiast przerzucic obrazenia na przywolanie, bo kazdy hit w Rupture leczy go o tysiace punktow zycia.',
+      'Boss z Otherworld, którego nie wolno bezmyślnie bić przez całą walkę. Po pojawieniu się Damage Resonance trzeba natychmiast przerzucić obrażenia na przywołanie, bo każdy hit w Rupture leczy go o tysiace punktów życia.',
     accessQuest:
       'Boss Heart of Destruction Quest w Otherworld; po odblokowaniu odpowiedniej areny.',
     location: 'Otherworld.',
@@ -3687,7 +3687,7 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
       'uderzenia fizyczne',
       'great drown beam',
       'great energy wave',
-      'przywolania Damage Resonance',
+      'przywołania Damage Resonance',
     ],
     resistances: {
       physical: 0,
@@ -3739,14 +3739,14 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/scarlettetzelstill.gif',
     boss: true,
     shortDescription:
-      "Boss z Cobra Bastion z mechanika luster i Galthen's Chestplate. Najwieksze ryzyko daje leczenie przy zlym oknie podatnosci oraz potezny wybuch earth podczas poprawnego trafienia.",
+      "Boss z Cobra Bastion z mechanika luster i Galthen's Chestplate. Największe ryzyko daje leczenie przy złym oknie podatności oraz potężny wybuch earth podczas poprawnego trafienia.",
     accessQuest:
-      'Wymagany dostep do Cobra Bastion i mozliwosc wejscia do sali Scarlet w ramach tego obszaru.',
+      'Wymagany dostęp do Cobra Bastion i możliwość wejścia do sali Scarlet w ramach tego obszaru.',
     location: 'Cobra Bastion.',
     soloLevel: '500+',
     groupLevel: '300+',
     attackStyle: [
-      'uderzenia wrecz',
+      'uderzenia wręcz',
       'holy beam',
       'death strike',
       'wybuch earth przy mechanice luster',
@@ -3797,12 +3797,12 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/blackpelt.gif',
     boss: true,
     shortDescription:
-      'Lider werebearow z Grimvale, walczacy glownie w zwarciu i wspierajacy sie leczeniem oraz summonem. Sama walka jest prosta, ale przedluzanie jej daje bossowi czas na odnowienie zycia.',
-    accessQuest: 'Czesc Grimvale Quest, etap The Curse Spreads.',
-    location: 'Cormaya, po przejsciu przez Earth Portal w jaskini werebestii.',
+      'Lider werebearów z Grimvale, walczący głównie w zwarciu i wspierający się leczeniem oraz summonem. Sama walka jest prosta, ale przedłużanie jej daje bossowi czas na odnowienie życia.',
+    accessQuest: 'Część Grimvale Quest, etap The Curse Spreads.',
+    location: 'Cormaya, po przejściu przez Earth Portal w jaskini werebestii.',
     soloLevel: '120+',
     groupLevel: '80+',
-    attackStyle: ['uderzenia wrecz', 'samoleczenie', 'przywolanie werebeara'],
+    attackStyle: ['uderzenia wręcz', 'samoleczenie', 'przywołanie werebeara'],
     resistances: {
       physical: 0,
       earth: -30,
@@ -3853,12 +3853,12 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/sharpclaw.gif',
     boss: true,
     shortDescription:
-      'Przywodca werebadgerow z Grimvale, nastawiony na zwarcie i irytujace wsparcie kontrola many. Dodatkowe zagrozenie tworza invis, oslabienie magii i przywolany werebadger.',
-    accessQuest: 'Czesc Grimvale Quest, etap The Curse Spreads.',
+      'Przywódca werebadgerów z Grimvale, nastawiony na zwarcie i irytujące wsparcie kontrola many. Dodatkowe zagrożenie tworzą invis, osłabienie magii i przywołany werebadger.',
+    accessQuest: 'Część Grimvale Quest, etap The Curse Spreads.',
     location: 'Edron, po teleporcie w jaskini werebestii.',
     soloLevel: '110+',
     groupLevel: '70+',
-    attackStyle: ['uderzenia wrecz', 'mana drain', 'niewidzialnosc', 'przywolanie werebadgera'],
+    attackStyle: ['uderzenia wręcz', 'mana drain', 'niewidzialność', 'przywołanie werebadgera'],
     resistances: {
       physical: 0,
       earth: -30,
@@ -3909,12 +3909,12 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/shulgrax.gif',
     boss: true,
     shortDescription:
-      "Ciezki demoniczny boss z Ferumbras' Ascension, ktory laczy wysokie melee z fire i smiercionosnym sustainem. Bloker traci na nim sporo skutecznosci przez czeste obnizanie skilli melee.",
-    accessQuest: "Wymagany dostep do Ferumbras' Ascension Quest i Dark Torturer Seal.",
+      "Ciężki demoniczny boss z Ferumbras' Ascension, który łączy wysokie melee z fire i śmiercionośnym sustainem. Bloker traci na nim sporo skuteczności przez częste obniżanie skilli melee.",
+    accessQuest: "Wymagany dostęp do Ferumbras' Ascension Quest i Dark Torturer Seal.",
     location: "Grounds of Damnation, obszar questa Ferumbras' Ascension.",
     soloLevel: '600+',
     groupLevel: '350+',
-    attackStyle: ['mocne uderzenia wrecz', 'fire wave', 'fire beam', 'leczenie'],
+    attackStyle: ['mocne uderzenia wręcz', 'fire wave', 'fire beam', 'leczenie'],
     resistances: {
       physical: 0,
       earth: 0,
@@ -3965,16 +3965,16 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/sirbaeloc.gif',
     boss: true,
     shortDescription:
-      'Undead boss z Grave Danger, ktory sam w sobie nie jest najgorszy, ale wymusza rownoczesne ubicie z Sir Nictrosem. Dodatkowy problem tworza summony i leczenie od death damage.',
-    accessQuest: 'Wymagany postep w Grave Danger Quest i wejscie na cmentarz Darashii.',
+      'Undead boss z Grave Danger, który sam w sobie nie jest najgorszy, ale wymusza równoczesne ubicie z Sir Nictrosem. Dodatkowy problem tworzą summony i leczenie od death damage.',
+    accessQuest: 'Wymagany postęp w Grave Danger Quest i wejście na cmentarz Darashii.',
     location: 'Cmentarz w Darashii.',
     soloLevel: '900+',
     groupLevel: '450+',
     attackStyle: [
       'hex',
-      'przywolania',
+      'przywołania',
       'presja w zwarciu',
-      'mechanika wspolnego killu z Sir Nictrosem',
+      'mechanika wspólnego killu z Sir Nictrosem',
     ],
     resistances: {
       physical: 0,
@@ -4026,16 +4026,16 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/sirnictros.gif',
     boss: true,
     shortDescription:
-      'Brat Sir Baeloca i druga polowa pary z Grave Danger. Kluczowe jest ubijanie obu bossow naraz, bo inaczej beda sie wzajemnie leczyc, a death damage dodatkowo bardzo mu pomaga.',
-    accessQuest: 'Wymagany postep w Grave Danger Quest i wejscie na cmentarz Darashii.',
+      'Brat Sir Baeloca i druga połowa pary z Grave Danger. Kluczowe jest ubijanie obu bossów naraz, bo inaczej będą się wzajemnie leczyć, a death damage dodatkowo bardzo mu pomaga.',
+    accessQuest: 'Wymagany postęp w Grave Danger Quest i wejście na cmentarz Darashii.',
     location: 'Cmentarz w Darashii.',
     soloLevel: '900+',
     groupLevel: '450+',
     attackStyle: [
       'hex',
-      'przywolania',
+      'przywołania',
       'presja w zwarciu',
-      'mechanika wspolnego killu z Sir Baelokiem',
+      'mechanika wspólnego killu z Sir Baelokiem',
     ],
     resistances: {
       physical: 0,
@@ -4059,13 +4059,13 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/sisterhetai.gif',
     boss: true,
     shortDescription:
-      'Miniboss kultystow Fafnara z Kilmaresh, oparty glownie na mocnym melee i presji w zwarciu. Nie ma rozbudowanej mechaniki, ale jej wytrzymalosc i szybki kontakt karza slabo przygotowane postacie.',
+      'Miniboss kultystów Fafnara z Kilmaresh, oparty głównie na mocnym melee i presji w zwarciu. Nie ma rozbudowanej mechaniki, ale jej wytrzymałość i szybki kontakt karza słabo przygotowane postacie.',
     accessQuest:
-      'Miniboss misji Wanted w Kilmaresh Quest, dostepny przez teleport w Kilmaresh Catacombs.',
+      'Miniboss misji Wanted w Kilmaresh Quest, dostępny przez teleport w Kilmaresh Catacombs.',
     location: 'Kilmaresh Catacombs, za teleportem w katakumbach.',
     soloLevel: '250+',
     groupLevel: '180+',
-    attackStyle: ['uderzenia wrecz', 'presja w zwarciu'],
+    attackStyle: ['uderzenia wręcz', 'presja w zwarciu'],
     resistances: {
       physical: 0,
       earth: 0,
@@ -4116,8 +4116,8 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/dragonkingzyrtrachkillable.gif',
     boss: true,
     shortDescription:
-      'Smiertelna forma Dragonking Zyrtarcha z Forgotten Knowledge. Wiki ma skromny opis walki, ale boss wyraznie nalezy do drakenow i jest calkowicie odporny na fire.',
-    accessQuest: 'Jeden z bossow Forgotten Knowledge Quest.',
+      'Śmiertelna forma Dragonking Zyrtarcha z Forgotten Knowledge. Wiki ma skromny opis walki, ale boss wyraźnie należy do drakenów i jest całkowicie odporny na fire.',
+    accessQuest: 'Jeden z bossów Forgotten Knowledge Quest.',
     location: 'Zao, Temple Complex.',
     soloLevel: '600+',
     groupLevel: '300+',
@@ -4171,12 +4171,12 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/srezz.gif',
     boss: true,
     shortDescription:
-      'Serpentowaty boss z Lion Sanctum, grozny glownie przez life drain i solidny earth burst. Nie ma skomplikowanej mechaniki, ale stale obrazenia wysysajace zycie szybko zuzywaja zasoby.',
-    accessQuest: 'Czesc Grimvale Quest, etap An Ancient Feud.',
+      'Serpentowaty boss z Lion Sanctum, groźny głównie przez life drain i solidny earth burst. Nie ma skomplikowanej mechaniki, ale stałe obrażenia wysysające życie szybko zużywają zasoby.',
+    accessQuest: 'Część Grimvale Quest, etap An Ancient Feud.',
     location: 'Lion Sanctum.',
     soloLevel: '220+',
     groupLevel: '130+',
-    attackStyle: ['uderzenia wrecz', 'life drain wave', 'life drain bomb', 'earth ball'],
+    attackStyle: ['uderzenia wręcz', 'life drain wave', 'life drain bomb', 'earth ball'],
     resistances: {
       physical: 0,
       earth: -30,
@@ -4283,13 +4283,13 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/fakeseamonster.gif',
     boss: true,
     shortDescription:
-      "Morski boss z A Pirate's Tail Quest, w praktyce walczony jako glowa Tentuglyego wspierana przez macki. Sam sie nie porusza, ale doklada energy i wymaga szybkiego focusu po pojawieniu sie.",
-    accessQuest: "Jeden z bossow A Pirate's Tail Quest.",
-    location: 'Lodz miedzy Rascacoon a The Wreckoning.',
+      "Morski boss z A Pirate's Tail Quest, w praktyce walczony jako głowa Tentuglyego wspierana przez macki. Sam się nie porusza, ale dokłada energy i wymaga szybkiego focusu po pojawieniu się.",
+    accessQuest: "Jeden z bossów A Pirate's Tail Quest.",
+    location: 'Łódź między Rascacoon a The Wreckoning.',
     soloLevel: '350+',
     groupLevel: '220+',
     attackStyle: [
-      'uderzenia wrecz',
+      'uderzenia wręcz',
       'thunderstorm',
       'energy wave',
       'walka wspierana przez tentacles',
@@ -4344,12 +4344,12 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/thaian.gif',
     boss: true,
     shortDescription:
-      'Boss z Feaster of Souls o ekstremalnie wysokich redukcjach na wszystkie typy obrazen. Najwiekszym problemem jest dlugosc walki i koniecznosc utrzymania stalego dps mimo jego twardosci.',
-    accessQuest: 'Czesc Feaster of Souls Quest.',
+      'Boss z Feaster of Souls o ekstremalnie wysokich redukcjach na wszystkie typy obrażeń. Największym problemem jest długość walki i konieczność utrzymania stałego dps mimo jego twardości.',
+    accessQuest: 'Część Feaster of Souls Quest.',
     location: 'Barren Drift.',
     soloLevel: '700+',
     groupLevel: '350+',
-    attackStyle: ['uderzenia wrecz', 'bardzo wysoka wytrzymalosc'],
+    attackStyle: ['uderzenia wręcz', 'bardzo wysoka wytrzymałość'],
     resistances: {
       physical: -75,
       earth: -75,
@@ -4400,8 +4400,8 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/blazingrose.gif',
     boss: true,
     shortDescription:
-      'Asuri boss z The Secret Library Quest, opisany na wiki bardzo skromnie. Najpewniejsza informacja to calkowita odpornosc na fire i osadzenie walki w Asura Palace.',
-    accessQuest: 'Czesc The Secret Library Quest.',
+      'Asuri boss z The Secret Library Quest, opisany na wiki bardzo skromnie. Najpewniejsza informacja to całkowita odporność na fire i osadzenie walki w Asura Palace.',
+    accessQuest: 'Część The Secret Library Quest.',
     location: 'Asura Palace.',
     soloLevel: '300+',
     groupLevel: '180+',
@@ -4451,16 +4451,16 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/brainstealer.gif',
     boss: true,
     shortDescription:
-      'Finalny boss Too Hot to Handle Quest, oparty o mocne life drainy i mechanike Madness. Walka wymaga dobrej pozycji, bo beam boli bardzo mocno, a Mental Nexus robi fazy niewrazliwosci.',
+      'Finalny boss Too Hot to Handle Quest, oparty o mocne life drainy i mechanikę Madness. Walka wymaga dobrej pozycji, bo beam boli bardzo mocno, a Mental Nexus robi fazy niewrażliwości.',
     accessQuest: 'Finalny boss Too Hot to Handle Quest.',
     location: 'Dwelling of the Forgotten.',
     soloLevel: '1000+',
     groupLevel: '500+',
     attackStyle: [
-      'uderzenia wrecz',
+      'uderzenia wręcz',
       'life drain beam',
       'death ring',
-      'fazy niewrazliwosci z Mental Nexus',
+      'fazy niewrażliwości z Mental Nexus',
     ],
     resistances: {
       physical: 0,
@@ -4512,8 +4512,8 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/diamondblossom.gif',
     boss: true,
     shortDescription:
-      'Asuri boss z The Secret Library Quest, o slabiej opisanej walce niz wiekszosc nowoczesnych bossow. Z pewnych danych wynika jedynie, ze lepiej znosi death niz pozostale zywioly i przebywa w Asura Palace.',
-    accessQuest: 'Czesc The Secret Library Quest.',
+      'Asuri boss z The Secret Library Quest, o słabiej opisanej walce niż większość nowoczesnych bossów. Z pewnych danych wynika jedynie, ze lepiej znosi death niż pozostałe żywioły i przebywa w Asura Palace.',
+    accessQuest: 'Część The Secret Library Quest.',
     location: 'Asura Palace.',
     soloLevel: '300+',
     groupLevel: '180+',
@@ -4563,12 +4563,12 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/dreadmaiden.gif',
     boss: true,
     shortDescription:
-      'Boss z Feaster of Souls, ktory trzeba oslabic przez prowadzenie kolorowych duchow do odpowiednich vorteksow. Zla obsluga tej mechaniki leczy bossa albo karze druzyne dodatkowymi obrazeniami.',
-    accessQuest: 'Czesc Feaster of Souls Quest.',
+      'Boss z Feaster of Souls, który trzeba osłabić przez prowadzenie kolorowych duchów do odpowiednich vorteksów. Zla obsługa tej mechaniki leczy bossa albo karze drużynę dodatkowymi obrażeniami.',
+    accessQuest: 'Część Feaster of Souls Quest.',
     location: 'Zarganash.',
     soloLevel: '1000+',
     groupLevel: '500+',
-    attackStyle: ['uderzenia wrecz', 'mechanika kolorowych duchow', 'oslabianie przez vorteksy'],
+    attackStyle: ['uderzenia wręcz', 'mechanika kolorowych duchów', 'osłabianie przez vorteksy'],
     resistances: {
       physical: 0,
       earth: 0,
@@ -4619,12 +4619,12 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/thornknight.gif',
     boss: true,
     shortDescription:
-      'Jedna z form Thorn Knighta w Forgotten Knowledge, wygladajaca jak Crystal Warlord. Najwazniejsza zasada walki to calkowite unikanie death damage, bo boss leczy wtedy wielokrotnosc otrzymanych obrazen.',
-    accessQuest: 'Jeden z bossow Forgotten Knowledge Quest, dostepny przez Desecrated Glade.',
-    location: 'Loch dostepny przez Desecrated Glade.',
+      'Jedna z form Thorn Knighta w Forgotten Knowledge, wyglądająca jak Crystal Warlord. Najważniejsza zasada walki to całkowite unikanie death damage, bo boss leczy wtedy wielokrotność otrzymanych obrażeń.',
+    accessQuest: 'Jeden z bossów Forgotten Knowledge Quest, dostępny przez Desecrated Glade.',
+    location: 'Loch dostępny przez Desecrated Glade.',
     soloLevel: '400+',
     groupLevel: '250+',
-    attackStyle: ['uderzenia wrecz', 'presja fizyczna', 'kara za death damage'],
+    attackStyle: ['uderzenia wręcz', 'presja fizyczna', 'kara za death damage'],
     resistances: {
       physical: 0,
       earth: 0,
@@ -4675,13 +4675,13 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/falsegod.gif',
     boss: true,
     shortDescription:
-      'Mocny minotaurzy boss z Cults of Tibia, oparty glownie na melee i presji obszarowej. Najwazniejsza mechanika walki to ciagly ruch po sali i unikanie Sphere of Wrath.',
-    accessQuest: 'Czesc Cults of Tibia Quest.',
-    location: 'Kryjowka kultu minotaurow niedaleko Mintwallin.',
+      'Mocny minotaurzy boss z Cults of Tibia, oparty głównie na melee i presji obszarowej. Najważniejsza mechanika walki to ciągły ruch po sali i unikanie Sphere of Wrath.',
+    accessQuest: 'Część Cults of Tibia Quest.',
+    location: 'Kryjówka kultu minotaurów niedaleko Mintwallin.',
     soloLevel: '350+',
     groupLevel: '220+',
     attackStyle: [
-      'mocne uderzenia wrecz',
+      'mocne uderzenia wręcz',
       'kamienna fala fizyczna',
       'presja obszarowa',
       'gonienie po arenie',
@@ -4736,13 +4736,13 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/fearfeaster.gif',
     boss: true,
     shortDescription:
-      'Nieumarla bestia z Feaster of Souls, ktora lubi cisnac walke w zwarciu. Jest wyraznie slabsza na physical, fire i energy, ale death zamiast szkodzic moze ja podleczyc.',
-    accessQuest: 'Czesc Feaster of Souls Quest.',
+      'Nieumarła bestia z Feaster of Souls, która lubi cisnąć walkę w zwarciu. Jest wyraźnie słabsza na physical, fire i energy, ale death zamiast szkodzić może ja podleczyć.',
+    accessQuest: 'Część Feaster of Souls Quest.',
     location: 'Zarganash.',
     soloLevel: '700+',
     groupLevel: '450+',
     attackStyle: [
-      'uderzenia wrecz',
+      'uderzenia wręcz',
       'wysoki burst w zwarciu',
       'brak odwrotu',
       'presja pod boss room',
@@ -4797,18 +4797,18 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/flamingorchid.gif',
     boss: true,
     shortDescription:
-      'Asuryjski boss z Asura Palace, ktory miesza fire, death i mana drain. Potrafi paralizowac, znikac i leczyc sie, wiec walka robi sie grozna dla postaci bez ochrony na zywioly.',
+      'Asuryjski boss z Asura Palace, który miesza fire, death i mana drain. Potrafi paraliżować, znikać i leczyć się, więc walka robi się groźna dla postaci bez ochrony na żywioły.',
     accessQuest:
-      'Boss z Asura Palace Quest; wejscie co 20 godzin po zabiciu 3 Cave Hydr i 2 Greater Fire Elementals.',
+      'Boss z Asura Palace Quest; wejście co 20 godzin po zabiciu 3 Cave Hydr i 2 Greater Fire Elementals.',
     location: 'Asura Palace.',
     soloLevel: '250+',
     groupLevel: '180+',
     attackStyle: [
-      'uderzenia wrecz',
+      'uderzenia wręcz',
       'beam z mana drainem',
       'pociski fire i death',
-      'paralizujaca chmura',
-      'niewidzialnosc i leczenie',
+      'paraliżująca chmura',
+      'niewidzialność i leczenie',
     ],
     resistances: {
       physical: 0,
@@ -4860,17 +4860,17 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/thegravedigger.gif',
     boss: true,
     shortDescription:
-      'Boss z The Roost of the Graveborn Quest, ktory stoi blisko celu, rzuca mocne fire balle i dorzuca przywolania Bonelord Totemow. Dodatkowo ignoruje Challenge i zwykle skupia sie na najblizszym graczu.',
+      'Boss z The Roost of the Graveborn Quest, który stoi blisko celu, rzuca mocne fire balle i dorzuca przywołania Bonelord Totemów. Dodatkowo ignoruje Challenge i zwykłe skupia się na najbliższym graczu.',
     accessQuest:
-      'Czesc The Roost of the Graveborn Quest; cooldown mozna resetowac itemem Shrunken Head, a Deathly Crypt Rune wypada dopiero po pelnym ukonczeniu questa.',
-    location: 'Wejscie do sali na dzwignie znajduje sie na pustyni Ankrahmun.',
+      'Część The Roost of the Graveborn Quest; cooldown można resetować itemem Shrunken Head, a Deathly Crypt Rune wypada dopiero po pełnym ukończeniu questa.',
+    location: 'Wejście do sali na dźwignię znajduje się na pustyni Ankrahmun.',
     soloLevel: '800+',
     groupLevel: '450+',
     attackStyle: [
-      'uderzenia wrecz',
+      'uderzenia wręcz',
       'fire balle',
-      'przywolania Bonelord Totemow',
-      'focus najblizszego celu',
+      'przywołania Bonelord Totemów',
+      'focus najbliższego celu',
     ],
     resistances: {
       physical: 0,
@@ -4922,8 +4922,8 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/lilyofnight.gif',
     boss: true,
     shortDescription:
-      'Slabo opisana bosska powiazana z Secret Library, ale z dostepna lista lootu i wyrazna odpornoscia na death. Z uwagi na skape dane z wiki najlepiej traktowac ja jako asuryjskiego archfoe z neutralnymi pozostalymi zywiolami.',
-    accessQuest: 'Powiazana z The Secret Library Quest.',
+      'Słabo opisana bosska powiązana z Secret Library, ale z dostępną listą lootu i wyraźna odpornością na death. Z uwagi na skape dane z wiki najlepiej traktować ja jako asuryjskiego archfoe z neutralnymi pozostałymi żywiołami.',
+    accessQuest: 'Powiązana z The Secret Library Quest.',
     location: 'Asura Palace.',
     soloLevel: '500+',
     groupLevel: '300+',
@@ -4977,8 +4977,8 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/megamagmaoid.gif',
     boss: true,
     shortDescription:
-      'Pyro-elementalny boss z Too Hot to Handle Quest. Jest odporny na earth, wzmacnia go fire i ma widoczna slabosc na death, ale wiki nie podaje jeszcze wiarygodnej tabeli lootu.',
-    accessQuest: 'Czesc Too Hot to Handle Quest.',
+      'Pyro-elementalny boss z Too Hot to Handle Quest. Jest odporny na earth, wzmacnia go fire i ma widoczną słabość na death, ale wiki nie podaje jeszcze wiarygodnej tabeli lootu.',
+    accessQuest: 'Część Too Hot to Handle Quest.',
     location: 'Dwelling of the Forgotten.',
     soloLevel: '350+',
     groupLevel: '220+',
@@ -4998,12 +4998,12 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/themonster.gif',
     boss: true,
     shortDescription:
-      'Finalowy eksperyment Doctor Marrow z Cradle of Monsters. Na starcie jest praktycznie niewrazliwy i trzeba oslabic go, przeciagajac po rozlanych odczynnikach z niszczonych pojemnikow.',
+      'Finalowy eksperyment Doctor Marrow z Cradle of Monsters. Na starcie jest praktycznie niewrażliwy i trzeba osłabić go, przeciągając po rozlanych odczynnikach z niszczonych pojemników.',
     accessQuest: 'Final boss The Cradle of Monsters Quest.',
     location: 'Deeper Ingol.',
     soloLevel: '500+',
     groupLevel: '300+',
-    attackStyle: ['uderzenia wrecz', 'hex', 'rzadki retarget', 'mechanika oslabiania pojemnikami'],
+    attackStyle: ['uderzenia wręcz', 'hex', 'rzadki retarget', 'mechanika osłabiania pojemnikami'],
     resistances: {
       physical: 0,
       earth: 0,
@@ -5054,18 +5054,18 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/moonlightaster.gif',
     boss: true,
     shortDescription:
-      'Asuryjski boss z wyraznym pakietem kontroli: mana drain, curse, paraliza, niewidzialnosc i samoleczenie. Walka jest podobna do Flaming Orchid, ale mocniej karze slabosci na earth i energy.',
+      'Asuryjski boss z wyraźnym pakietem kontroli: mana drain, curse, paraliż, niewidzialność i samoleczenie. Walka jest podobna do Flaming Orchid, ale mocniej karze słabości na earth i energy.',
     accessQuest:
-      'Boss z Asura Palace Quest; wejscie co 20 godzin po zabiciu 2 Vicious Liches i 2 Vile Destroyerow.',
+      'Boss z Asura Palace Quest; wejście co 20 godzin po zabiciu 2 Vicious Liches i 2 Vile Destroyerów.',
     location: 'Asura Palace.',
     soloLevel: '250+',
     groupLevel: '180+',
     attackStyle: [
-      'uderzenia wrecz',
+      'uderzenia wręcz',
       'beam z mana drainem',
       'kulka death z curse',
-      'paralizujaca chmura',
-      'niewidzialnosc i leczenie',
+      'paraliżująca chmura',
+      'niewidzialność i leczenie',
     ],
     resistances: {
       physical: 0,
@@ -5117,9 +5117,9 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/moonsnowmagnolia.gif',
     boss: true,
     shortDescription:
-      'Boss z Shards of a Broken Moon Quest, o slabo opisanej mechanice, ale dobrze udokumentowanych nagrodach. Zle znosi earth, fire i energy, a najlepiej broni sie przed ice.',
+      'Boss z Shards of a Broken Moon Quest, o słabo opisanej mechanice, ale dobrze udokumentowanych nagrodach. Złe znosi earth, fire i energy, a najlepiej broni się przed ice.',
     accessQuest:
-      'Czesc Shards of a Broken Moon Quest; cooldown mozna resetowac Frozen Peacock Feather.',
+      'Część Shards of a Broken Moon Quest; cooldown można resetować Frozen Peacock Feather.',
     location: 'Asura Citadel.',
     soloLevel: '700+',
     groupLevel: '450+',
@@ -5161,7 +5161,7 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/nightmarebeast.gif',
     boss: true,
     shortDescription:
-      'Final boss Dream Courts z bardzo mocnymi atakami death na dystans. Kluczem do walki jest rotacyjne uzywanie totemu i tworzenie Dream Catcherow, aby zdejmowac curse z druzyny.',
+      'Final boss Dream Courts z bardzo mocnymi atakami death na dystans. Kluczem do walki jest rotacyjne używanie totemu i tworzenie Dream Catcherów, aby zdejmować curse z drużyny.',
     accessQuest: 'Final boss The Dream Courts Quest.',
     location: 'Dream Scar.',
     soloLevel: '700+',
@@ -5169,7 +5169,7 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     attackStyle: [
       'ataki dystansowe death',
       'death beam i chain',
-      'czesty retarget',
+      'częsty retarget',
       'mechanika curse z Dream Catcherami',
     ],
     resistances: {
@@ -5222,17 +5222,17 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/paleworm.gif',
     boss: true,
     shortDescription:
-      'Koncowy boss Feaster of Souls, dzielacy pule zycia z A Weak Spot. Jest bardzo odporny na praktycznie kazdy zywiol i odpowiada poteznym melee, poison, death oraz holy.',
-    accessQuest: 'Final boss Feaster of Souls Quest, ze wspolna pula zycia z A Weak Spot.',
+      'Koncowy boss Feaster of Souls, dzielący pulę życia z A Weak Spot. Jest bardzo odporny na praktycznie każdy żywioł i odpowiada potężnym melee, poison, death oraz holy.',
+    accessQuest: 'Final boss Feaster of Souls Quest, ze wspólną pulą życia z A Weak Spot.',
     location: 'Zarganash.',
     soloLevel: '1000+',
     groupLevel: '600+',
     attackStyle: [
-      'bardzo mocne uderzenia wrecz',
+      'bardzo mocne uderzenia wręcz',
       'poison gfb',
       'death wave',
       'holy beam',
-      'wspolna pula zycia z A Weak Spot',
+      'wspólna pula życia z A Weak Spot',
     ],
     resistances: {
       physical: -75,
@@ -5284,12 +5284,12 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/rootkraken.gif',
     boss: true,
     shortDescription:
-      'Finalowy boss Podzilla Quest, ktory miesza root, earth, death i holy. Najwiekszym zagrozeniem sa strefy kontroli i utrudnianie ruchu, a nie sam prosty burst z jednego zywiolu.',
+      'Finalowy boss Podzilla Quest, który miesza root, earth, death i holy. Największym zagrożeniem sa strefy kontroli i utrudnianie ruchu, a nie sam prosty burst z jednego żywiołu.',
     accessQuest: 'Final boss Podzilla Quest.',
     location: 'Podzilla.',
     soloLevel: '600+',
     groupLevel: '350+',
-    attackStyle: ['root', 'strefy earth i death', 'holy obszarowki', 'death strike'],
+    attackStyle: ['root', 'strefy earth i death', 'holy obszarówki', 'death strike'],
     resistances: {
       physical: 0,
       earth: 25,
@@ -5340,16 +5340,16 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/sandkingfinal.gif',
     boss: true,
     shortDescription:
-      'Pustynny boss z Cults of Tibia, ktory miesza melee, chainy i obszarowe trucizny. Kluczowe jest niedopuszczenie, by wchodzil na zwloki Sand Broodow, bo wtedy mocno sie leczy.',
-    accessQuest: 'Czesc Cults of Tibia Quest.',
+      'Pustynny boss z Cults of Tibia, który miesza melee, chainy i obszarowe trucizny. Kluczowe jest niedopuszczenie, by wchodził na zwłoki Sand Broodow, bo wtedy mocno się leczy.',
+    accessQuest: 'Część Cults of Tibia Quest.',
     location: 'Pod Dark Pyramid.',
     soloLevel: '350+',
     groupLevel: '220+',
     attackStyle: [
-      'mocne uderzenia wrecz',
+      'mocne uderzenia wręcz',
       'fala poison/energy',
       'death chain',
-      'leczenie na zwlokach Sand Brood',
+      'leczenie na zwłokach Sand Brood',
     ],
     resistances: {
       physical: 0,
@@ -5401,17 +5401,17 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/scourgeofoblivion00.gif',
     boss: true,
     shortDescription:
-      'Finalowy boss Secret Library z wielofazowa walka i okresami niewrazliwosci. Podczas invul faz trzeba czyscic summony i przetrwac mieszanke fire, physical oraz death.',
+      'Finalowy boss Secret Library z wielofazową walką i okresami niewrażliwości. Podczas invul faz trzeba czyścić summony i przetrwać mieszankę fire, physical oraz death.',
     accessQuest: 'Final battle The Secret Library Quest.',
     location: 'Secret Library.',
     soloLevel: '1200+',
     groupLevel: '700+',
     attackStyle: [
-      'fazy niewrazliwosci',
+      'fazy niewrażliwości',
       'great wave fire',
       'beam fizyczny',
       'death ball i chain',
-      'przywolania podczas walki',
+      'przywołania podczas walki',
     ],
     resistances: {
       physical: 0,
@@ -5463,13 +5463,13 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/souldespoiler.gif',
     boss: true,
     shortDescription:
-      'Cults of Tibia boss, ktory realnie traci zycie glownie dzieki Freed Soulom. Sam zadaje glownie physical i death, ale walka jest bardziej o obsluge mechaniki summonow niz o czysty dps.',
-    accessQuest: 'Czesc Cults of Tibia Quest.',
-    location: 'Kryjowka Humans Cult pod Outlaw Camp.',
+      'Cults of Tibia boss, który realnie traci życie głównie dzięki Freed Soulom. Sam zadaje głównie physical i death, ale walka jest bardziej o obsługę mechaniki summonów niż o czysty dps.',
+    accessQuest: 'Część Cults of Tibia Quest.',
+    location: 'Kryjówka Humans Cult pod Outlaw Camp.',
     soloLevel: '350+',
     groupLevel: '220+',
     attackStyle: [
-      'uderzenia wrecz',
+      'uderzenia wręcz',
       'death bomb i death strike',
       'spawn Freed Souls',
       'mechanika zabijania przez summony',
@@ -5524,16 +5524,16 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/sourceofcorruption.gif',
     boss: true,
     shortDescription:
-      'Elektro-elementalny final boss Cults of Tibia. Walczy w zwarciu, rzuca energy beam, przywoluje Soul Reapery i odbija czesc otrzymanych obrazen, wiec shooterzy musza pilnowac hp.',
+      'Elektro-elementalny final boss Cults of Tibia. Walczy w zwarciu, rzuca energy beam, przywołuje Soul Reapery i odbija część otrzymanych obrażeń, więc shooterzy muszą pilnować hp.',
     accessQuest: 'Final boss Cults of Tibia Quest.',
     location: 'Feyrist, za teleportem obok Gerimor.',
     soloLevel: '450+',
     groupLevel: '280+',
     attackStyle: [
-      'uderzenia wrecz',
+      'uderzenia wręcz',
       'energy beam',
-      'odbicie czesci obrazen',
-      'przywolania Soul Reaperow',
+      'odbicie części obrażeń',
+      'przywołania Soul Reaperów',
     ],
     resistances: {
       physical: 0,
@@ -5585,17 +5585,17 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/timeguardian.gif',
     boss: true,
     shortDescription:
-      'Maszynowy miniboss z Forgotten Knowledge Quest, walczacy w kilku formach ze wspolnym paskiem zycia. W podstawowej postaci najlepiej przyjmuje obrazenia fizyczne, a zywiolami bije wyraznie slabiej.',
+      'Maszynowy miniboss z Forgotten Knowledge Quest, walczący w kilku formach ze wspólnym paskiem życia. W podstawowej postaci najlepiej przyjmuje obrażenia fizyczne, a żywiołami bije wyraźnie słabiej.',
     accessQuest:
-      'Wymagany dostep do Forgotten Knowledge Quest oraz wejscie przez Holy Portal za Astral Shaper Dungeon.',
-    location: 'Gleboko pod polnocno-zachodnim Edron, arena The Time Guardian.',
+      'Wymagany dostęp do Forgotten Knowledge Quest oraz wejście przez Holy Portal za Astral Shaper Dungeon.',
+    location: 'Gleboko pod północno-zachodnim Edron, arena The Time Guardian.',
     soloLevel: '500+',
     groupLevel: '300+',
     attackStyle: [
-      'mocne uderzenia wrecz',
+      'mocne uderzenia wręcz',
       'fire strike',
       'energy wave',
-      'zmiana form ze wspolnym hp',
+      'zmiana form ze wspólnym hp',
     ],
     resistances: {
       physical: 0,
@@ -5639,16 +5639,16 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/voidbornvulnerable.gif',
     boss: true,
     shortDescription:
-      'Druga forma voidborna z Cults of Tibia Quest, skrajnie podatna na praktycznie kazdy typ obrazen. Mimo olbrzymiej slabej odpornosci ma duzo hp, wiec walka nadal trwa chwile.',
-    accessQuest: 'Pojawia sie po zabiciu The Armored Voidborn w Cults of Tibia Quest.',
-    location: 'Kryjowka orkowego kultu w Edron Orc Cave.',
+      'Druga forma voidborna z Cults of Tibia Quest, skrajnie podatna na praktycznie każdy typ obrażeń. Mimo olbrzymiej słabej odporności ma dużo hp, więc walka nadal trwa chwilę.',
+    accessQuest: 'Pojawia się po zabiciu The Armored Voidborn w Cults of Tibia Quest.',
+    location: 'Kryjówka orkowego kultu w Edron Orc Cave.',
     soloLevel: '220+',
     groupLevel: '140+',
     attackStyle: [
-      'mocne uderzenia wrecz',
+      'mocne uderzenia wręcz',
       'death wave',
       'energy chain attack',
-      'walka bez zlozonej mechaniki',
+      'walka bez złożonej mechaniki',
     ],
     resistances: {
       physical: 50,
@@ -5692,12 +5692,12 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/theunwelcome.gif',
     boss: true,
     shortDescription:
-      'Archfoe z Feaster of Souls Quest o bardzo wysokich odpornosciach na wszystkie podstawowe zrodla obrazen. To prostsza mechanicznie walka, ale wymaga solidnego sustainu i cierpliwego bicia.',
-    accessQuest: 'Czesc Feaster of Souls Quest.',
+      'Archfoe z Feaster of Souls Quest o bardzo wysokich odpornościach na wszystkie podstawowe źródła obrażeń. To prostsza mechanicznie walka, ale wymaga solidnego sustainu i cierpliwego bicia.',
+    accessQuest: 'Część Feaster of Souls Quest.',
     location: 'Zarganash.',
     soloLevel: '450+',
     groupLevel: '250+',
-    attackStyle: ['uderzenia wrecz', 'duza wytrzymalosc', 'presja przez dlugi czas walki'],
+    attackStyle: ['uderzenia wręcz', 'duża wytrzymałość', 'presja przez długi czas walki'],
     resistances: {
       physical: -75,
       earth: -75,
@@ -5740,17 +5740,17 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/winterbloom.gif',
     boss: true,
     shortDescription:
-      'Asura boss laczacy ice i death z niewidzialnoscia, paraliem oraz mana drainem. Najlatwiej wejsc przygotowanym na lod i szybko skrocic walke, bo potrafi tez sie podleczac.',
+      'Asura boss łączący ice i death z niewidzialnością, paraliżem oraz mana drainem. Najlatwiej wejść przygotowanym na lód i szybko skrócić walkę, bo potrafi też się podleczać.',
     accessQuest:
-      'Dostep z Asura Palace Quest, co 20 godzin po pokonaniu Solitary Frost Dragon i 2 Greater Energy Elementali.',
+      'Dostęp z Asura Palace Quest, co 20 godzin po pokonaniu Solitary Frost Dragon i 2 Greater Energy Elementali.',
     location: 'Asura Palace.',
     soloLevel: '250+',
     groupLevel: '150+',
     attackStyle: [
-      'uderzenia wrecz',
+      'uderzenia wręcz',
       'ice missile i ice bomb',
       'death bomb',
-      'paralyze, niewidzialnosc i mana drain',
+      'paralyze, niewidzialność i mana drain',
     ],
     resistances: {
       physical: 0,
@@ -5794,13 +5794,13 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/timira.gif',
     boss: true,
     shortDescription:
-      'Finalna naga z Within the Tides Quest, walczaca glownie z bliska, ale rozlewajaca obrazenia po calej sali lancuchami i polami ognia. Wiekszosc zywiolow dziala na nia dobrze, a sorcererzy zwykle lepiej wypadaja na single target.',
-    accessQuest: 'Czesc Within the Tides Quest.',
+      'Finalna naga z Within the Tides Quest, walcząca głównie z bliska, ale rozlewająca obrażenia po całej sali łańcuchami i polami ognia. Większość żywiołów działa na nią dobrze, a sorcererzy zwykłe lepiej wypadają na single target.',
+    accessQuest: 'Część Within the Tides Quest.',
     location: 'Emerald Gardens na wyspie Marapur.',
     soloLevel: '700+',
     groupLevel: '400+',
     attackStyle: [
-      'uderzenia wrecz',
+      'uderzenia wręcz',
       'fire bomby i ringi',
       'death chain',
       'energy strike i mana drain chain',
@@ -5847,15 +5847,15 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/tropicaldesolator.gif',
     boss: true,
     shortDescription:
-      'Iksowy boss z Between the Lines Quest, wspierany przez egzotyczne owoce z losowymi efektami. Najwieksze ryzyko daje heal dla bossa i fear, wiec trzeba stale kontrolowac pozycje.',
-    accessQuest: 'Czesc Between the Lines Quest.',
+      'Iksowy boss z Between the Lines Quest, wspierany przez egzotyczne owoce z losowymi efektami. Największe ryzyko daje heal dla bossa i fear, więc trzeba stale kontrolować pozycję.',
+    accessQuest: 'Część Between the Lines Quest.',
     location: 'Liberty Bay.',
     soloLevel: '250+',
     groupLevel: '180+',
     attackStyle: [
-      'uderzenia wrecz',
-      'przywolania',
-      'wybuchajace owoce z earth damage',
+      'uderzenia wręcz',
+      'przywołania',
+      'wybuchające owoce z earth damage',
       'fear i leczenie bossa',
     ],
     resistances: {
@@ -5900,12 +5900,12 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/unaz.gif',
     boss: true,
     shortDescription:
-      'Upiorny boss z Feaster of Souls Quest, odporny na physical i energy, a calkowicie niewrazliwy na death. Walczy kontaktowo, ale potrafi dorzucic mocne komba zywiolowe, wiec warto podejsc z dobra ochrona.',
-    accessQuest: 'Czesc Feaster of Souls Quest.',
+      'Upiorny boss z Feaster of Souls Quest, odporny na physical i energy, a całkowicie niewrażliwy na death. Walczy kontaktowo, ale potrafi dorzucić mocne komba żywiołowe, więc warto podejść z dobrą ochroną.',
+    accessQuest: 'Część Feaster of Souls Quest.',
     location: 'Netherworld.',
     soloLevel: '400+',
     groupLevel: '250+',
-    attackStyle: ['uderzenia wrecz', 'mocne komba energy i physical', 'life drain', 'death damage'],
+    attackStyle: ['uderzenia wręcz', 'mocne komba energy i physical', 'life drain', 'death damage'],
     resistances: {
       physical: -30,
       earth: 0,
@@ -5948,12 +5948,12 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/urmahlulluweakest.gif',
     boss: true,
     shortDescription:
-      'Oslabiona forma urmahlullu z Kilmaresh, ktora mimo nazwy nadal ma duzo zycia i nagradza mocnym burstem fire. To raczej statyczny boss do ustawienia i szybkiego fokusowania.',
-    accessQuest: 'Czesc Kilmaresh Quest.',
+      'Osłabiona forma urmahlullu z Kilmaresh, która mimo nazwy nadal ma dużo życia i nagradza mocnym burstem fire. To raczej statyczny boss do ustawienia i szybkiego fokusowania.',
+    accessQuest: 'Część Kilmaresh Quest.',
     location: 'Issavi, Green Belt.',
     soloLevel: '400+',
     groupLevel: '250+',
-    attackStyle: ['uderzenia wrecz', 'walka w zwarciu', 'prosta mechanika bez wielu faz'],
+    attackStyle: ['uderzenia wręcz', 'walka w zwarciu', 'prosta mechanika bez wielu faz'],
     resistances: {
       physical: 0,
       earth: 0,
@@ -5996,12 +5996,12 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/utua.gif',
     boss: true,
     shortDescription:
-      'Pajeczy boss z watku An Ancient Feud, oparty na poisonie i physicalu. Jest wolny, wiec dystans ma sporo kontroli nad walka, a knight moze ograniczyc zagrozenie ustawieniem po skosie.',
-    accessQuest: 'Czesc Grimvale Quest, etap An Ancient Feud.',
+      'Pajęczy boss z wątku An Ancient Feud, oparty na poisonie i physicalu. Jest wolny, więc dystans ma sporo kontroli nad walka, a knight może ograniczyć zagrożenie ustawieniem po skosie.',
+    accessQuest: 'Część Grimvale Quest, etap An Ancient Feud.',
     location: 'Lion Sanctum.',
     soloLevel: '180+',
     groupLevel: '120+',
-    attackStyle: ['uderzenia wrecz', 'blood wave', 'poison hit', 'poison ball'],
+    attackStyle: ['uderzenia wręcz', 'blood wave', 'poison hit', 'poison ball'],
     resistances: {
       physical: 0,
       earth: -30,
@@ -6044,16 +6044,16 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/vemiath.gif',
     boss: true,
     shortDescription:
-      'Rotten Blood boss z bardzo ciezka mechanika agony, pol darklight i eksplodujacego Rotten Charge. Sama odpornosc jest neutralna, ale walka wymaga perfekcyjnego ruchu i podzialu rol.',
-    accessQuest: 'Jeden z bossow Rotten Blood Quest.',
+      'Rotten Blood boss z bardzo ciężka mechanika agony, pól darklight i eksplodującego Rotten Charge. Sama odporność jest neutralna, ale walka wymaga perfekcyjnego ruchu i podziału rol.',
+    accessQuest: 'Jeden z bossów Rotten Blood Quest.',
     location: 'Darklight Core.',
     soloLevel: '1200+',
     groupLevel: '600+',
     attackStyle: [
-      'mocne uderzenia wrecz',
+      'mocne uderzenia wręcz',
       'death beam',
       'great energy ring',
-      'mana drain, agony i przywolania',
+      'mana drain, agony i przywołania',
     ],
     resistances: {
       physical: 0,
@@ -6097,8 +6097,8 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/vladrukh.gif',
     boss: true,
     shortDescription:
-      'Boss z Bloody Tusks Quest, o ktorym wiki podaje niewiele szczegolow bojowych. Traktuj go jako pozniejszy questowy cel z nastawieniem na wytrzymanie i loot endgame.',
-    accessQuest: 'Czesc Bloody Tusks Quest.',
+      'Boss z Bloody Tusks Quest, o którym wiki podaje niewiele szczegółów bojowych. Traktuj go jako późniejszy questowy cel z nastawieniem na wytrzymanie i loot endgame.',
+    accessQuest: 'Część Bloody Tusks Quest.',
     soloLevel: '500+',
     groupLevel: '300+',
     resistances: {
@@ -6143,12 +6143,12 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/vok.gif',
     boss: true,
     shortDescription:
-      'Duchowy boss z Feaster of Souls Quest, bardzo twardy na death i energy, ale slabszy na ice. Sama strona nie opisuje wielu mechanik, dlatego walka zwykle sprowadza sie do ostroznego focusu i trzymania ochron.',
-    accessQuest: 'Czesc Feaster of Souls Quest.',
+      'Duchowy boss z Feaster of Souls Quest, bardzo twardy na death i energy, ale słabszy na ice. Sama strona nie opisuje wielu mechanik, dlatego walka zwykłe sprowadza się do ostrożnego focusu i trzymania ochron.',
+    accessQuest: 'Część Feaster of Souls Quest.',
     location: 'Netherworld.',
     soloLevel: '450+',
     groupLevel: '250+',
-    attackStyle: ['uderzenia wrecz', 'presja w zwarciu', 'wysoka odpornosc na death i energy'],
+    attackStyle: ['uderzenia wręcz', 'presja w zwarciu', 'wysoka odporność na death i energy'],
     resistances: {
       physical: -30,
       earth: 0,
@@ -6191,16 +6191,16 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/wrathfularchivist.gif',
     boss: true,
     shortDescription:
-      'Biblioteczny boss z Between the Lines Quest, odpornosci ma neutralne, ale cala trudnosc bierze sie z mechanik aktywowanych przez niebieskie ksiazki. Bez szybkiego ogarniania run, duchow i zwierzat pozostaje niesmiertelny.',
-    accessQuest: 'Jeden z bossow Between the Lines Quest.',
-    location: 'Yalahar, na dachu domu Soilance po uzyciu levitate.',
+      'Biblioteczny boss z Between the Lines Quest, odporności ma neutralne, ale cała trudność bierze się z mechanik aktywowanych przez niebieskie książki. Bez szybkiego ogarniania run, duchów i zwierząt pozostaje nieśmiertelny.',
+    accessQuest: 'Jeden z bossów Between the Lines Quest.',
+    location: 'Yalahar, na dachu domu Soilance po użyciu levitate.',
     soloLevel: '250+',
     groupLevel: '180+',
     attackStyle: [
       'death damage',
       'energy damage',
       'mana drain',
-      'okna podatnosci od mechanik z ksiazkami',
+      'okna podatności od mechanik z książkami',
     ],
     resistances: {
       physical: 0,
@@ -6244,12 +6244,12 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/yirkass.gif',
     boss: true,
     shortDescription:
-      'Jaszczurzy boss z An Ancient Feud, bazujacy glownie na energy i earth. Dystans ma tu przewage, bo mozna ograniczac jego fale i wykorzystywac filary do bezpieczniejszego kitingu.',
-    accessQuest: 'Czesc Grimvale Quest, etap An Ancient Feud.',
+      'Jaszczurzy boss z An Ancient Feud, bazujący głównie na energy i earth. Dystans ma tu przewagę, bo można ograniczać jego fale i wykorzystywać filary do bezpieczniejszego kitingu.',
+    accessQuest: 'Część Grimvale Quest, etap An Ancient Feud.',
     location: 'Lion Sanctum.',
     soloLevel: '180+',
     groupLevel: '120+',
-    attackStyle: ['uderzenia wrecz', 'energy strike i energy ball', 'energy bomb', 'earth wave'],
+    attackStyle: ['uderzenia wręcz', 'energy strike i energy ball', 'energy bomb', 'earth wave'],
     resistances: {
       physical: 0,
       earth: -30,
@@ -6292,16 +6292,16 @@ export const BOOSTED_BOSSES: BoostedBossDetailEntry[] = [
     imageUrl: 'https://static.tibia.com/images/library/zamulosh.gif',
     boss: true,
     shortDescription:
-      "Demoniczny slug Ferumbras' Ascension, walczacy z klonami, niewidzialnoscia i teleportami do centrum sali. Najwygodniej ubijac go obszarowo, bo skupienie tylko prawdziwej kopii zwykle spowalnia walke.",
-    accessQuest: "Czesc Ferumbras' Ascension Quest jako slug Bazira.",
+      "Demoniczny slug Ferumbras' Ascension, walczący z klonami, niewidzialnością i teleportami do centrum sali. Najwygodniej ubijać go obszarowo, bo skupienie tylko prawdziwej kopii zwykłe spowalnia walkę.",
+    accessQuest: "Część Ferumbras' Ascension Quest jako slug Bazira.",
     location: 'Grounds of Deceit.',
     soloLevel: '500+',
     groupLevel: '300+',
     attackStyle: [
-      'uderzenia wrecz',
+      'uderzenia wręcz',
       'death wave',
       'life drain i poison',
-      'niewidzialnosc oraz przywolania klonow',
+      'niewidzialność oraz przywołania klonów',
     ],
     resistances: {
       physical: 0,

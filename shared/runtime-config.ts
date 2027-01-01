@@ -2,13 +2,14 @@ export const APP_NAME = "OmniFrame";
 export const APP_DISPLAY_NAME = APP_NAME;
 export const APP_BASE_URL = "https://omniframe.vercel.app";
 
+/** `pub-…` z panelu AdSense. Puste: bez ads.txt i znacznika konta. */
+export const ADSENSE_PUBLISHER_ID: string = "";
+
 export const DEFAULT_GOOGLE_CLIENT_ID =
   "181921852616-kqff26dgukqpg5o46ulkik3ir2hcri4r.apps.googleusercontent.com";
 
 export const DEFAULT_API_BASE_URL_DEV = "/api";
-// Proxied to the backend by the rewrite in frontend/vercel.json, so the session
-// cookies are first-party. Browsers block or drop them on a separate API domain.
-export const DEFAULT_API_BASE_URL_PROD = "/api";
+export const DEFAULT_API_BASE_URL_PROD = "https://apiomniframe.vercel.app/api";
 
 export function resolveApiBaseUrl(
   configuredValue: string | undefined,

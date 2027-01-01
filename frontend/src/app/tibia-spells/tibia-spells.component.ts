@@ -2,20 +2,28 @@ import { ChangeDetectionStrategy, Component, computed, inject, signal } from '@a
 import { FormsModule } from '@angular/forms';
 import { RouterLink } from '@angular/router';
 import { rxResource } from '@angular/core/rxjs-interop';
+import type { TibiaSpellDto } from '@shared/api-contract';
 import { PaginationComponent } from '../components/pagination/pagination.component';
+import { SortHeaderComponent } from '../components/sort-header/sort-header.component';
 import { createPagedList } from '../core/paged-list';
 import { resourceValueOr } from '../core/resource-value';
+import { createSort } from '../core/sort';
 import { LocalizationService } from '../services/localization.service';
 import { TibiaSpellsService } from './tibia-spells.service';
 import { buildSpellsLabels } from './tibia-spells.labels';
 
-const SPELLS_PAGE_SIZE = 24;
+type SortField = 'name' | 'level' | 'mana';
+
+const COMPARATORS: Record<SortField, (a: TibiaSpellDto, b: TibiaSpellDto) => number> = {
+  name: (a, b) => a.name.localeCompare(b.name),
+  level: (a, b) => (a.level ?? 0) - (b.level ?? 0),
+  mana: (a, b) => (a.mana ?? 0) - (b.mana ?? 0),
+};
 
 @Component({
   selector: 'app-tibia-spells',
-  imports: [FormsModule, RouterLink, PaginationComponent],
+  imports: [FormsModule, RouterLink, PaginationComponent, SortHeaderComponent],
   templateUrl: './tibia-spells.component.html',
-  styleUrl: './tibia-spells.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class TibiaSpellsComponent {
@@ -39,12 +47,25 @@ export class TibiaSpellsComponent {
         spell.name.toLowerCase().includes(query) || spell.spellId.toLowerCase().includes(query),
     );
   });
-  protected readonly paged = createPagedList(this.spells, SPELLS_PAGE_SIZE);
+  protected readonly sort = createSort<SortField>('name');
+  protected readonly sortedSpells = computed(() => {
+    const compare = COMPARATORS[this.sort.field()];
+    const multiplier = this.sort.multiplier();
+    return [...this.spells()].sort((a, b) => compare(a, b) * multiplier);
+  });
+  protected readonly paged = createPagedList(this.sortedSpells);
 
   private readonly tibiaSpellsService = inject(TibiaSpellsService);
   private readonly localization = inject(LocalizationService);
+
   protected setSearch(value: string): void {
     this.search.set(value);
     this.paged.resetPage();
+  }
+
+  protected typeLabel(spell: TibiaSpellDto): string {
+    return [spell.typeInstant && this.labels().instant, spell.typeRune && this.labels().rune]
+      .filter(Boolean)
+      .join(' / ');
   }
 }

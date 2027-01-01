@@ -29,7 +29,6 @@ const MAIN_CHARACTER_LINK_ERROR = 'Nie udało się powiązać postaci. Spróbuj 
   selector: 'app-tibia-character',
   imports: [FormsModule, AppDateTimePipe, AppNumberPipe, RouterLink],
   templateUrl: './tibia-character.component.html',
-  styleUrl: './tibia-character.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class TibiaCharacterComponent {

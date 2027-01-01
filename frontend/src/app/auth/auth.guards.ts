@@ -3,6 +3,7 @@ import {
   Router,
   type ActivatedRouteSnapshot,
   type CanActivateFn,
+  type CanMatchFn,
   type UrlTree,
 } from '@angular/router';
 import { AuthService } from './auth.service';
@@ -32,3 +33,5 @@ export const adminGuard: CanActivateFn = () => {
   const router = inject(Router);
   return authService.isAdmin() ? true : router.createUrlTree([NON_ADMIN_HOME_PATH]);
 };
+
+export const adminMatch: CanMatchFn = () => inject(AuthService).isAdmin();

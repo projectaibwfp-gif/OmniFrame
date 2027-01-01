@@ -2,11 +2,12 @@ import { ChangeDetectionStrategy, Component, computed, inject, signal } from '@a
 import { FormsModule } from '@angular/forms';
 import { RouterLink } from '@angular/router';
 import { PaginationComponent } from '../components/pagination/pagination.component';
+import { SortHeaderComponent } from '../components/sort-header/sort-header.component';
 import { createPagedList } from '../core/paged-list';
 import { createSort } from '../core/sort';
 import { LocalizationService } from '../services/localization.service';
 import { CITIES, QUESTS, type Quest } from './quests.data';
-import { QUEST_CATEGORIES, questCategoryClass, type QuestCategory } from './quest-category';
+import { QUEST_CATEGORIES, type QuestCategory } from './quest-category';
 import { buildQuestLabels } from './quests.labels';
 
 type SortField = 'name' | 'city' | 'minLevel' | 'category';
@@ -32,9 +33,8 @@ function matchesFilters(quest: Quest, filters: QuestFilters): boolean {
 
 @Component({
   selector: 'app-quests',
-  imports: [FormsModule, RouterLink, PaginationComponent],
+  imports: [FormsModule, RouterLink, PaginationComponent, SortHeaderComponent],
   templateUrl: './quests.component.html',
-  styleUrl: './quests.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class QuestsComponent {
@@ -48,7 +48,6 @@ export class QuestsComponent {
   protected readonly searchName = signal('');
   protected readonly selectedCity = signal<string>('');
   protected readonly selectedCategory = signal<QuestCategory | ''>('');
-  protected readonly categoryClass = questCategoryClass;
 
   protected readonly sort = createSort<SortField>(INITIAL_SORT_FIELD, 'asc');
 
@@ -95,11 +94,6 @@ export class QuestsComponent {
 
   protected setCategory(value: QuestCategory | ''): void {
     this.selectedCategory.set(value);
-    this.paged.resetPage();
-  }
-
-  protected toggleSort(field: SortField): void {
-    this.sort.toggle(field);
     this.paged.resetPage();
   }
 

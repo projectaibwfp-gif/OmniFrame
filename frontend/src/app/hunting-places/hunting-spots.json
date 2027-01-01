@@ -1,0 +1,6639 @@
+[
+  {
+    "group": "Knight",
+    "level": 8,
+    "name": "Targuna Lizards",
+    "rawExp": "45k",
+    "loot": "45k",
+    "setup": "Physical"
+  },
+  {
+    "group": "Knight",
+    "level": 10,
+    "name": "Targuna Pirates",
+    "rawExp": "55k",
+    "loot": "30k",
+    "setup": "Physical"
+  },
+  {
+    "group": "Knight",
+    "level": 12,
+    "name": "Targuna Infernoids",
+    "rawExp": "70k",
+    "loot": "30k",
+    "setup": "Physical"
+  },
+  {
+    "group": "Knight",
+    "level": 8,
+    "name": "Swamp Trolls Port Hope/Venore",
+    "rawExp": "30k",
+    "loot": "50k",
+    "setup": "Physical",
+    "placeId": "Port-Hope-Swamp-Trolls"
+  },
+  {
+    "group": "Knight",
+    "level": 20,
+    "name": "Elves Yalahar",
+    "rawExp": "80k",
+    "loot": "200k",
+    "setup": "Physical",
+    "placeId": "Elves-Yalahar"
+  },
+  {
+    "group": "Knight",
+    "level": 20,
+    "name": "Minotaurs Darashia (Stealth Ring)",
+    "rawExp": "115k",
+    "loot": "5k",
+    "setup": "Physical"
+  },
+  {
+    "group": "Knight",
+    "level": 20,
+    "name": "Stonerefiners (Stealth Ring)",
+    "rawExp": "160k",
+    "loot": "100k",
+    "setup": "Physical",
+    "placeId": "Stonerefiner-Cave-EDMSRPEK"
+  },
+  {
+    "group": "Knight",
+    "level": 20,
+    "name": "Mutated Humans Yalahar",
+    "rawExp": "140k",
+    "loot": "100k",
+    "setup": "Physical",
+    "placeId": "Mutated-Human-Yalahar-RPEDMS"
+  },
+  {
+    "group": "Knight",
+    "level": 30,
+    "name": "Coryms Port Hope",
+    "rawExp": "190k",
+    "loot": "200k",
+    "setup": "Physical",
+    "placeId": "Coryms-Port-Hope"
+  },
+  {
+    "group": "Knight",
+    "level": 30,
+    "name": "Mother of Scarabs Lair -3",
+    "rawExp": "170k",
+    "loot": "250k",
+    "setup": "Physical",
+    "placeId": "Mother-of-Scarabs-Lair-EKEDRPMS"
+  },
+  {
+    "group": "Knight",
+    "level": 30,
+    "name": "Meriana Gargoyle Cave",
+    "rawExp": "140k",
+    "loot": "300k",
+    "setup": "Physical",
+    "placeId": "Meriana-Gargoyle-Cave-EDMSRP"
+  },
+  {
+    "group": "Knight",
+    "level": 35,
+    "name": "Vengoth Haunted Treelings",
+    "rawExp": "350k",
+    "loot": "20k",
+    "setup": "Physical"
+  },
+  {
+    "group": "Knight",
+    "level": 40,
+    "name": "Old Fortress Bonebeasts -1",
+    "rawExp": "350k",
+    "loot": "-50k",
+    "setup": "Physical",
+    "placeId": "Hero-Cave-Bonebeast"
+  },
+  {
+    "group": "Knight",
+    "level": 30,
+    "name": "Blood Crabs Laguna Islands",
+    "rawExp": "150k",
+    "loot": "400k",
+    "setup": "Physical",
+    "placeId": "Laguna-Blood-Crabs-EK"
+  },
+  {
+    "group": "Knight",
+    "level": 50,
+    "name": "Kha'Zeel Ancient Scarabs",
+    "rawExp": "375k",
+    "loot": "50k",
+    "setup": "Physical",
+    "placeId": "Khazeel-Scarab-Lair"
+  },
+  {
+    "group": "Knight",
+    "level": 50,
+    "name": "Lion's Rock",
+    "rawExp": "450k",
+    "loot": "25k",
+    "setup": "Physical",
+    "placeId": "Lions-Rock-EK"
+  },
+  {
+    "group": "Knight",
+    "level": 50,
+    "name": "Nibelor Crystal Spiders",
+    "rawExp": "375k",
+    "loot": "-25k",
+    "setup": "Physical"
+  },
+  {
+    "group": "Knight",
+    "level": 50,
+    "name": "Yalahar Dragons",
+    "rawExp": "275k",
+    "loot": "100k",
+    "setup": "Physical"
+  },
+  {
+    "group": "Knight",
+    "level": 50,
+    "name": "Wyrms Liberty Bay -1",
+    "rawExp": "550k",
+    "loot": "-10k",
+    "setup": "Physical",
+    "placeId": "Wyrms-Liberty-Bay-EDMSRPEK"
+  },
+  {
+    "group": "Knight",
+    "level": 60,
+    "name": "Middle Spike",
+    "rawExp": "600k",
+    "loot": "300k",
+    "setup": "Physical"
+  },
+  {
+    "group": "Knight",
+    "level": 70,
+    "name": "Ancient Scarabs Mother of Scarabs Lair -5",
+    "rawExp": "650k",
+    "loot": "50k",
+    "setup": "Physical",
+    "placeId": "Mother-of-Scarabs-Lair-EKEDRPMS"
+  },
+  {
+    "group": "Knight",
+    "level": 70,
+    "name": "Yalahar Alchemist Center",
+    "rawExp": "700k",
+    "loot": "300k",
+    "setup": "Physical"
+  },
+  {
+    "group": "Knight",
+    "level": 70,
+    "name": "Edron Vampire Crypt",
+    "rawExp": "750k",
+    "loot": "500k",
+    "setup": "Physical",
+    "placeId": "Edron-Vampires"
+  },
+  {
+    "group": "Knight",
+    "level": 70,
+    "name": "Krailos Bug Cave",
+    "rawExp": "600k",
+    "loot": "400k",
+    "setup": "Physical",
+    "placeId": "Krailos-Spiders-Cave"
+  },
+  {
+    "group": "Knight",
+    "level": 70,
+    "name": "Yielothax",
+    "rawExp": "850k",
+    "loot": "100k",
+    "setup": "Physical",
+    "placeId": "Yielothax-Dimension"
+  },
+  {
+    "group": "Knight",
+    "level": 70,
+    "name": "Carlin Cults",
+    "rawExp": "1.05kk",
+    "loot": "50k",
+    "setup": "Physical",
+    "placeId": "Cults-Carlin-ED-EK"
+  },
+  {
+    "group": "Knight",
+    "level": 70,
+    "name": "Nightmare Scions Krailos",
+    "rawExp": "1.1kk",
+    "loot": "100k",
+    "setup": "Physical"
+  },
+  {
+    "group": "Knight",
+    "level": 90,
+    "name": "Carlin Cults",
+    "rawExp": "1.55kk",
+    "loot": "50k",
+    "setup": "Physical",
+    "placeId": "Cults-Carlin-ED-EK"
+  },
+  {
+    "group": "Knight",
+    "level": 90,
+    "name": "Nightmare Scions Krailos",
+    "rawExp": "1.5kk",
+    "loot": "100k",
+    "setup": "Physical"
+  },
+  {
+    "group": "Knight",
+    "level": 90,
+    "name": "Exotic Cave",
+    "rawExp": "1.5kk",
+    "loot": "400k",
+    "setup": "Physical",
+    "placeId": "Exotic-Cave-EDEKRPMS"
+  },
+  {
+    "group": "Knight",
+    "level": 90,
+    "name": "Edron Heroes -2 & -3",
+    "rawExp": "1.75kk",
+    "loot": "300k",
+    "setup": "Physical",
+    "placeId": "Old-Fortress-Hero-Cave-EDMSRP"
+  },
+  {
+    "group": "Knight",
+    "level": 130,
+    "name": "Oramond West (No Quara Raid)",
+    "rawExp": "1.65kk",
+    "loot": "200k",
+    "setup": "Physical"
+  },
+  {
+    "group": "Knight",
+    "level": 130,
+    "name": "Oramond West (Quara Raid)",
+    "rawExp": "1.9kk",
+    "loot": "400k",
+    "setup": "Physical"
+  },
+  {
+    "group": "Knight",
+    "level": 90,
+    "name": "Liberty Bay Quaras",
+    "rawExp": "1.3kk",
+    "loot": "300k",
+    "setup": "Physical"
+  },
+  {
+    "group": "Knight",
+    "level": 90,
+    "name": "Yalahar Sunken Quaras",
+    "rawExp": "1.6kk",
+    "loot": "200k",
+    "setup": "Physical",
+    "placeId": "Yalahar-Sunken-Quarter-MSEDEK"
+  },
+  {
+    "group": "Knight",
+    "level": 90,
+    "name": "Okolnir",
+    "rawExp": "1.5kk",
+    "loot": "-100k",
+    "setup": "Physical"
+  },
+  {
+    "group": "Knight",
+    "level": 90,
+    "name": "Edron Orc Cults",
+    "rawExp": "1.15kk",
+    "loot": "400k",
+    "setup": "Physical"
+  },
+  {
+    "group": "Knight",
+    "level": 100,
+    "name": "Ravenous Lava Lurkers",
+    "rawExp": "2.1kk",
+    "loot": "-200k",
+    "setup": "Physical",
+    "placeId": "Lava-Lurkers-MSEDRP"
+  },
+  {
+    "group": "Knight",
+    "level": 90,
+    "name": "Grimvale -4",
+    "rawExp": "1.55kk",
+    "loot": "400k",
+    "setup": "Physical"
+  },
+  {
+    "group": "Knight",
+    "level": 130,
+    "name": "Mini Roshamuul",
+    "rawExp": "1.15kk",
+    "loot": "400k",
+    "setup": "Physical"
+  },
+  {
+    "group": "Knight",
+    "level": 130,
+    "name": "Elder Wyrms Drefia",
+    "rawExp": "1.8kk",
+    "loot": "100k",
+    "setup": "Physical",
+    "placeId": "Drefia-Wyrms-Lair"
+  },
+  {
+    "group": "Knight",
+    "level": 90,
+    "name": "Dark Faun Cave",
+    "rawExp": "1.1kk",
+    "loot": "500k",
+    "setup": "Physical"
+  },
+  {
+    "group": "Knight",
+    "level": 130,
+    "name": "Barkless",
+    "rawExp": "2.3kk",
+    "loot": "0k",
+    "setup": "Physical",
+    "placeId": "Barkless-ED-EK"
+  },
+  {
+    "group": "Knight",
+    "level": 130,
+    "name": "Yalahar Grim Reapers (Advanced)",
+    "rawExp": "2.9kk",
+    "loot": "-100k",
+    "setup": "Fire, Energy",
+    "placeId": "Yalahar-Grim-Reapers-EDMSRP"
+  },
+  {
+    "group": "Knight",
+    "level": 150,
+    "name": "Edron South Werecreatures",
+    "rawExp": "1.65kk",
+    "loot": "600k",
+    "setup": "Physical",
+    "placeId": "Edron-Were-Mobs-MSEDRP"
+  },
+  {
+    "group": "Knight",
+    "level": 150,
+    "name": "Oramond Minotaurs",
+    "rawExp": "1.5kk",
+    "loot": "250k",
+    "setup": "Physical"
+  },
+  {
+    "group": "Knight",
+    "level": 150,
+    "name": "Otherworld (Kazordoon)",
+    "rawExp": "1.2kk",
+    "loot": "200k",
+    "setup": "Physical",
+    "placeId": "Kazordoon-Mini-Otherworld"
+  },
+  {
+    "group": "Knight",
+    "level": 130,
+    "name": "Deeplings Library",
+    "rawExp": "1.6kk",
+    "loot": "800k",
+    "setup": "Physical"
+  },
+  {
+    "group": "Knight",
+    "level": 150,
+    "name": "Glooth Tower",
+    "rawExp": "2.1kk",
+    "loot": "500k",
+    "setup": "Physical, Energy",
+    "placeId": "Glooth-Tower"
+  },
+  {
+    "group": "Knight",
+    "level": 200,
+    "name": "Rattica -3",
+    "rawExp": "3.0kk",
+    "loot": "500k",
+    "setup": "Earth, Physical"
+  },
+  {
+    "group": "Knight",
+    "level": 300,
+    "name": "Rattica -7",
+    "rawExp": "4.4kk",
+    "loot": "1.0kk",
+    "setup": "Earth, Physical"
+  },
+  {
+    "group": "Knight",
+    "level": 300,
+    "name": "Greed Dimension",
+    "rawExp": "4.9kk",
+    "loot": "1.0kk",
+    "setup": "Energy, Ice, Death"
+  },
+  {
+    "group": "Knight",
+    "level": 200,
+    "name": "Lower Spike -8",
+    "rawExp": "2.5kk",
+    "loot": "1.0kk",
+    "setup": "Ice",
+    "placeId": "Spike-8-EDMSRP"
+  },
+  {
+    "group": "Knight",
+    "level": 200,
+    "name": "Yalahar Grim Reapers",
+    "rawExp": "3.8kk",
+    "loot": "200k",
+    "setup": "Fire, Energy",
+    "placeId": "Yalahar-Grim-Reapers-EDMSRP"
+  },
+  {
+    "group": "Knight",
+    "level": 200,
+    "name": "Werehyaenas South",
+    "rawExp": "2.7kk",
+    "loot": "600k",
+    "setup": "Ice"
+  },
+  {
+    "group": "Knight",
+    "level": 200,
+    "name": "Werehyaenas North",
+    "rawExp": "2.3kk",
+    "loot": "500k",
+    "setup": "Ice",
+    "placeId": "Werehyenna-North-RP"
+  },
+  {
+    "group": "Knight",
+    "level": 200,
+    "name": "Seacrest Serpents",
+    "rawExp": "2.3kk",
+    "loot": "600k",
+    "setup": "Physical, Energy"
+  },
+  {
+    "group": "Knight",
+    "level": 200,
+    "name": "Draken Walls",
+    "rawExp": "2.5kk",
+    "loot": "500k",
+    "setup": "Ice, Physical, Energy",
+    "placeId": "Zaoan-Draken-Walls-EK-ED"
+  },
+  {
+    "group": "Knight",
+    "level": 200,
+    "name": "Hive Stage 3",
+    "rawExp": "2.0kk",
+    "loot": "1.0kk",
+    "setup": "Ice"
+  },
+  {
+    "group": "Knight",
+    "level": 200,
+    "name": "Otherworld (Edron)",
+    "rawExp": "2.0kk",
+    "loot": "400k",
+    "setup": "Physical, Earth",
+    "placeId": "Edron-Mini-Otherworld"
+  },
+  {
+    "group": "Knight",
+    "level": 130,
+    "name": "Glooth Bandits",
+    "rawExp": "1.7kk",
+    "loot": "500k",
+    "setup": "Physical, Fire",
+    "placeId": "Glooth-Bandits-East-EDMSRP"
+  },
+  {
+    "group": "Knight",
+    "level": 200,
+    "name": "Pirats",
+    "rawExp": "2.1kk",
+    "loot": "600k",
+    "setup": "Earth, Physical"
+  },
+  {
+    "group": "Knight",
+    "level": 200,
+    "name": "Minotaur Cults",
+    "rawExp": "1.4kk",
+    "loot": "600k",
+    "setup": "Ice"
+  },
+  {
+    "group": "Knight",
+    "level": 200,
+    "name": "Medusa Tower",
+    "rawExp": "3.0kk",
+    "loot": "600k",
+    "setup": "Energy, Physical",
+    "placeId": "Medusa-Tower-RP"
+  },
+  {
+    "group": "Knight",
+    "level": 250,
+    "name": "Carnivora's Rock",
+    "rawExp": "2.1kk",
+    "loot": "750k",
+    "setup": "Fire, Ice",
+    "placeId": "Carnivoras"
+  },
+  {
+    "group": "Knight",
+    "level": 250,
+    "name": "Crumbling Caverns",
+    "rawExp": "3.1kk",
+    "loot": "650k",
+    "setup": "Ice, Earth"
+  },
+  {
+    "group": "Knight",
+    "level": 300,
+    "name": "Warzone 4",
+    "rawExp": "4.2kk",
+    "loot": "1.5kk",
+    "setup": "Fire",
+    "placeId": "Warzone-4"
+  },
+  {
+    "group": "Knight",
+    "level": 200,
+    "name": "Asura Palace",
+    "rawExp": "3.3kk",
+    "loot": "500k",
+    "setup": "Energy, Physical",
+    "placeId": "Asura-Palace-RPEK"
+  },
+  {
+    "group": "Knight",
+    "level": 200,
+    "name": "Deeper Banuta -6",
+    "rawExp": "2.3kk",
+    "loot": "450k",
+    "setup": "Physical, Energy",
+    "placeId": "Deeper-Banuta-6"
+  },
+  {
+    "group": "Knight",
+    "level": 250,
+    "name": "Deeper Banuta -8",
+    "rawExp": "3.1kk",
+    "loot": "800k",
+    "setup": "Energy",
+    "placeId": "Deeper-Banuta-8-EKRP"
+  },
+  {
+    "group": "Knight",
+    "level": 250,
+    "name": "Werelions -1",
+    "rawExp": "3.4kk",
+    "loot": "800k",
+    "setup": "Ice",
+    "placeId": "Werelions-1-RPEK"
+  },
+  {
+    "group": "Knight",
+    "level": 250,
+    "name": "Candia Nibblemaws (Chocolate Mines)",
+    "rawExp": "3.2kk",
+    "loot": "600k",
+    "setup": "Energy",
+    "placeId": "Candia-Mines-2-RP"
+  },
+  {
+    "group": "Knight",
+    "level": 250,
+    "name": "Werelions -2",
+    "rawExp": "2.7kk",
+    "loot": "500k",
+    "setup": "Ice"
+  },
+  {
+    "group": "Knight",
+    "level": 250,
+    "name": "Oramond Fury Dungeon",
+    "rawExp": "3.7kk",
+    "loot": "800k",
+    "setup": "Energy",
+    "placeId": "Oramond-Fury-EDMS"
+  },
+  {
+    "group": "Knight",
+    "level": 230,
+    "name": "Diremaw Task Area",
+    "rawExp": "2.3kk",
+    "loot": "400k",
+    "setup": "Ice",
+    "placeId": "Diremaw-Task-Area-EKRP"
+  },
+  {
+    "group": "Knight",
+    "level": 250,
+    "name": "Book World: Chapter II",
+    "rawExp": "2.8kk",
+    "loot": "600k",
+    "setup": "Fire, Death"
+  },
+  {
+    "group": "Knight",
+    "level": 250,
+    "name": "Book World: Chapter III",
+    "rawExp": "3.6kk",
+    "loot": "600k",
+    "setup": "Earth, Fire, Energy, Ice"
+  },
+  {
+    "group": "Knight",
+    "level": 250,
+    "name": "Book World: Chapter IV",
+    "rawExp": "3.6kk",
+    "loot": "600k",
+    "setup": "Ice, Earth, Death"
+  },
+  {
+    "group": "Knight",
+    "level": 250,
+    "name": "Asura Mirror -1",
+    "rawExp": "4.8kk",
+    "loot": "500k",
+    "setup": "Energy, Ice",
+    "placeId": "Asura-Mirror-RPEK"
+  },
+  {
+    "group": "Knight",
+    "level": 250,
+    "name": "Oramond Wildlife Raid",
+    "rawExp": "3.4kk",
+    "loot": "1.5kk",
+    "setup": "Ice, Physical",
+    "placeId": "Wild-Life-Oramond-EDMSRP"
+  },
+  {
+    "group": "Knight",
+    "level": 300,
+    "name": "WOTE 8 Drakens",
+    "rawExp": "3.0kk",
+    "loot": "1.2kk",
+    "setup": "Ice"
+  },
+  {
+    "group": "Knight",
+    "level": 300,
+    "name": "Warzone 5",
+    "rawExp": "4.2kk",
+    "loot": "1.5kk",
+    "setup": "Fire, Ice, Earth",
+    "placeId": "Warzone-5-EKRP"
+  },
+  {
+    "group": "Knight",
+    "level": 300,
+    "name": "Gazer Spectre",
+    "rawExp": "3.5kk",
+    "loot": "700k",
+    "setup": "Ice"
+  },
+  {
+    "group": "Knight",
+    "level": 250,
+    "name": "Lower Roshamuul",
+    "rawExp": "3.5kk",
+    "loot": "800k",
+    "setup": "Physical, Ice",
+    "placeId": "Lower-Roshamuul-RP"
+  },
+  {
+    "group": "Knight",
+    "level": 400,
+    "name": "Buried Cathedral -1",
+    "rawExp": "5.0kk",
+    "loot": "1.2kk",
+    "setup": "Ice + Fire",
+    "placeId": "Buried-Cathedral-EDMS"
+  },
+  {
+    "group": "Knight",
+    "level": 300,
+    "name": "Burster Spectre",
+    "rawExp": "4.3kk",
+    "loot": "600k",
+    "setup": "Fire",
+    "placeId": "Burster-Spectres"
+  },
+  {
+    "group": "Knight",
+    "level": 300,
+    "name": "Ripper Spectres",
+    "rawExp": "4.2kk",
+    "loot": "1.0kk",
+    "setup": "Fire"
+  },
+  {
+    "group": "Knight",
+    "level": 300,
+    "name": "Roshamuul Mines",
+    "rawExp": "4.5kk",
+    "loot": "1.0kk",
+    "setup": "Energy",
+    "placeId": "Roshamuul-Mines"
+  },
+  {
+    "group": "Knight",
+    "level": 300,
+    "name": "Roshamuul West",
+    "rawExp": "4.8kk",
+    "loot": "1.4kk",
+    "setup": "Physical, Ice",
+    "placeId": "West-Roshamuul-RP"
+  },
+  {
+    "group": "Knight",
+    "level": 300,
+    "name": "Winter Court",
+    "rawExp": "5.2kk",
+    "loot": "1.5kk",
+    "setup": "Fire",
+    "placeId": "Winter-Dream-Court-MS"
+  },
+  {
+    "group": "Knight",
+    "level": 300,
+    "name": "Warzone 6",
+    "rawExp": "3.2kk",
+    "loot": "1.2kk",
+    "setup": "Ice",
+    "placeId": "Warzone-6-EDMSRP"
+  },
+  {
+    "group": "Knight",
+    "level": 450,
+    "name": "Prison -1",
+    "setup": "Physical, Energy"
+  },
+  {
+    "group": "Knight",
+    "level": 400,
+    "name": "Marapur Turtles and Foam Stalkers",
+    "rawExp": "3.1kk",
+    "loot": "1.8kk",
+    "setup": "Earth, Energy, Death",
+    "placeId": "Marapur-Turtles-EKRP"
+  },
+  {
+    "group": "Knight",
+    "level": 400,
+    "name": "Nagas",
+    "rawExp": "5.6kk",
+    "loot": "800k",
+    "setup": "Earth, Energy",
+    "placeId": "Marapur-Nagas-4VOC"
+  },
+  {
+    "group": "Knight",
+    "level": 450,
+    "name": "Roshamuul Shockheads",
+    "setup": "Physical"
+  },
+  {
+    "group": "Knight",
+    "level": 450,
+    "name": "Prison -2",
+    "setup": "Physical, Energy",
+    "placeId": "Prison-2"
+  },
+  {
+    "group": "Knight",
+    "level": 450,
+    "name": "Prison -3",
+    "setup": "Physical, Energy",
+    "placeId": "Prison-3-4VOC"
+  },
+  {
+    "group": "Knight",
+    "level": 400,
+    "name": "Issavi Crypt Wardens",
+    "setup": "Death"
+  },
+  {
+    "group": "Knight",
+    "level": 300,
+    "name": "Summer Court",
+    "rawExp": "5.4kk",
+    "loot": "1.3kk",
+    "setup": "Ice",
+    "placeId": "Summer-Court-ED"
+  },
+  {
+    "group": "Knight",
+    "level": 400,
+    "name": "Cobra Bastion",
+    "setup": "Ice, Fire, Energy, Death",
+    "placeId": "Cobra-Bastion-4VOC"
+  },
+  {
+    "group": "Knight",
+    "level": 350,
+    "name": "Oskayaat Weretigers",
+    "rawExp": "4.5kk",
+    "loot": "1.2kk",
+    "setup": "Earth, Fire",
+    "placeId": "Oskayaat-Weretigers"
+  },
+  {
+    "group": "Knight",
+    "level": 350,
+    "name": "Oskayaat Werecrocodiles",
+    "rawExp": "3.9kk",
+    "loot": "1.0kk",
+    "setup": "Ice",
+    "placeId": "Werecrocodiles-EK"
+  },
+  {
+    "group": "Knight",
+    "level": 400,
+    "name": "Deathlings",
+    "rawExp": "5.0kk",
+    "loot": "1.3kk",
+    "setup": "Earth, Energy",
+    "placeId": "Deathlings-ED-EK"
+  },
+  {
+    "group": "Knight",
+    "level": 400,
+    "name": "Iksupan Last Stand",
+    "rawExp": "5.0kk",
+    "loot": "1.5kk",
+    "setup": "Energy",
+    "placeId": "Iksupan-Last-Stand"
+  },
+  {
+    "group": "Knight",
+    "level": 350,
+    "name": "Iksupan Occupied Sanctuary",
+    "rawExp": "5.5kk",
+    "loot": "800k",
+    "setup": "Energy",
+    "placeId": "Iskupan-Occupied-Sanctuary-EDMS"
+  },
+  {
+    "group": "Knight",
+    "level": 300,
+    "name": "Oramond Catacombs",
+    "rawExp": "4.3kk",
+    "loot": "600k",
+    "setup": "Physical",
+    "placeId": "Golems-Catacombs-EDMSRP"
+  },
+  {
+    "group": "Knight",
+    "level": 500,
+    "name": "Warzone 2",
+    "setup": "Ice",
+    "placeId": "Warzone-2"
+  },
+  {
+    "group": "Knight",
+    "level": 300,
+    "name": "INQ Dark Torturer Seal",
+    "rawExp": "4.1",
+    "loot": "1.2kk",
+    "setup": "Physical",
+    "placeId": "DT-Seal-INQ-EK"
+  },
+  {
+    "group": "Knight",
+    "level": 400,
+    "name": "Floating Savants MOTA",
+    "rawExp": "4.5kk",
+    "loot": "1.2kk",
+    "setup": "Ice"
+  },
+  {
+    "group": "Knight",
+    "level": 500,
+    "name": "Warzone 8",
+    "setup": "Ice",
+    "placeId": "Warzone-8-EK"
+  },
+  {
+    "group": "Knight",
+    "level": 500,
+    "name": "Warzone 1",
+    "setup": "Fire"
+  },
+  {
+    "group": "Knight",
+    "level": 400,
+    "name": "Carnisylvans",
+    "rawExp": "3.7kk",
+    "loot": "1.6kk",
+    "setup": "Fire",
+    "placeId": "Carnisylvans-EK"
+  },
+  {
+    "group": "Knight",
+    "level": 350,
+    "name": "Otherworld",
+    "rawExp": "3.6kk",
+    "loot": "1.6kk",
+    "setup": "Earth"
+  },
+  {
+    "group": "Knight",
+    "level": 500,
+    "name": "Warzone 7",
+    "setup": "Fire",
+    "placeId": "Antrum-of-the-Fallen-WZ7"
+  },
+  {
+    "group": "Knight",
+    "level": 400,
+    "name": "Cobra Bastion -1",
+    "setup": "Ice, Fire, Energy, Death",
+    "placeId": "Cobra-Bastion-1"
+  },
+  {
+    "group": "Knight",
+    "level": 400,
+    "name": "Flimsy Venore -1",
+    "setup": "Fire",
+    "placeId": "Flimsy-Lost-Souls-Venore"
+  },
+  {
+    "group": "Knight",
+    "level": 400,
+    "name": "Flimsy Port Hope",
+    "setup": "Fire",
+    "placeId": "Flimsy-Mean-Lost-Souls-Port-Hope"
+  },
+  {
+    "group": "Knight",
+    "level": 500,
+    "name": "Bashmu",
+    "setup": "Ice",
+    "placeId": "Bashmu-EDMS"
+  },
+  {
+    "group": "Knight",
+    "level": 600,
+    "name": "Azzilon Walls",
+    "setup": "Ice, Energy",
+    "placeId": "Azzilon-Walls"
+  },
+  {
+    "group": "Knight",
+    "level": 600,
+    "name": "Issavi Surface (East)",
+    "setup": "Ice"
+  },
+  {
+    "group": "Knight",
+    "level": 600,
+    "name": "Warzone 3",
+    "setup": "Energy",
+    "placeId": "Warzone-3-EK"
+  },
+  {
+    "group": "Knight",
+    "level": 600,
+    "name": "Issavi Sewers",
+    "setup": "Ice",
+    "placeId": "Issavi-Sewers"
+  },
+  {
+    "group": "Knight",
+    "level": 600,
+    "name": "Temple of the Sun and Sea",
+    "setup": "Ice",
+    "placeId": "Temple-of-the-Sun-and-Sea"
+  },
+  {
+    "group": "Knight",
+    "level": 600,
+    "name": "Oramond Mountain Hideout -1/-2",
+    "setup": "Energy",
+    "placeId": "Oramond-Mountain-Hideout"
+  },
+  {
+    "group": "Knight",
+    "level": 600,
+    "name": "Girtablilus",
+    "setup": "Energy"
+  },
+  {
+    "group": "Knight",
+    "level": 600,
+    "name": "Norcferatu Fortress",
+    "setup": "Ice, Earth"
+  },
+  {
+    "group": "Knight",
+    "level": 700,
+    "name": "Onyx Massif",
+    "setup": "Death, Energy, Ice"
+  },
+  {
+    "group": "Knight",
+    "level": 700,
+    "name": "Darkfire Gorge",
+    "setup": "Death, Energy, Ice"
+  },
+  {
+    "group": "Knight",
+    "level": 800,
+    "name": "Bulltaurs",
+    "setup": "Earth"
+  },
+  {
+    "group": "Knight",
+    "level": 700,
+    "name": "Azzilon Castle",
+    "setup": "Ice, Energy"
+  },
+  {
+    "group": "Knight",
+    "level": 700,
+    "name": "Nimmersatt's Breeding Grounds",
+    "setup": "Earth",
+    "placeId": "Nimmersatts-Breeding-Ground-4VOC"
+  },
+  {
+    "group": "Knight",
+    "level": 700,
+    "name": "Feru Plague Seal",
+    "setup": "Energy"
+  },
+  {
+    "group": "Knight",
+    "level": 800,
+    "name": "Cobra Bastion",
+    "setup": "Ice, Fire, Energy, Death",
+    "placeId": "Cobra-Bastion-4VOC"
+  },
+  {
+    "group": "Knight",
+    "level": 800,
+    "name": "Feru Pumin Seal",
+    "setup": "Energy"
+  },
+  {
+    "group": "Knight",
+    "level": 800,
+    "name": "Feru Infernatil Seal",
+    "setup": "Ice",
+    "placeId": "Infernatil-Seal-RP"
+  },
+  {
+    "group": "Knight",
+    "level": 800,
+    "name": "Feru Way",
+    "setup": "Ice",
+    "placeId": "Feru-Way"
+  },
+  {
+    "group": "Knight",
+    "level": 800,
+    "name": "Feru DT Seal",
+    "setup": "Ice"
+  },
+  {
+    "group": "Knight",
+    "level": 800,
+    "name": "Norcferatu Dungeons West",
+    "setup": "Ice, Earth, Fire"
+  },
+  {
+    "group": "Knight",
+    "level": 800,
+    "name": "Norcferatu Dungeons East",
+    "setup": "Ice, Earth, Fire",
+    "placeId": "Norcferatu-East"
+  },
+  {
+    "group": "Knight",
+    "level": 800,
+    "name": "Raubritters Castle",
+    "setup": "Physical"
+  },
+  {
+    "group": "Knight",
+    "level": 800,
+    "name": "Bloodfire Gorge",
+    "setup": "Physical"
+  },
+  {
+    "group": "Knight",
+    "level": 1000,
+    "name": "True Asuras",
+    "setup": "Energy"
+  },
+  {
+    "group": "Knight",
+    "level": 1000,
+    "name": "Asura Citadel",
+    "setup": "Earth"
+  },
+  {
+    "group": "Paladin",
+    "level": 8,
+    "name": "Targuna Lizards",
+    "rawExp": "60k",
+    "loot": "55k",
+    "setup": "Arrows/Simple Arrows"
+  },
+  {
+    "group": "Paladin",
+    "level": 10,
+    "name": "Targuna Pirates",
+    "rawExp": "75k",
+    "loot": "40k",
+    "setup": "Arrows/Simple Arrows"
+  },
+  {
+    "group": "Paladin",
+    "level": 12,
+    "name": "Targuna Infernoids",
+    "rawExp": "85k",
+    "loot": "40k",
+    "setup": "Arrows/Simple Arrows"
+  },
+  {
+    "group": "Paladin",
+    "level": 8,
+    "name": "Swamp Trolls Port Hope/Venore",
+    "rawExp": "30k",
+    "loot": "55k",
+    "setup": "Spears",
+    "placeId": "Port-Hope-Swamp-Trolls"
+  },
+  {
+    "group": "Paladin",
+    "level": 15,
+    "name": "Edron Tomb",
+    "rawExp": "55k",
+    "loot": "30k",
+    "setup": "Arrows"
+  },
+  {
+    "group": "Paladin",
+    "level": 15,
+    "name": "Amazon Camp",
+    "rawExp": "35k",
+    "loot": "60k",
+    "setup": "Spears",
+    "placeId": "Amazon-Camp"
+  },
+  {
+    "group": "Paladin",
+    "level": 20,
+    "name": "Elves Yalahar",
+    "rawExp": "50k",
+    "loot": "40k",
+    "setup": "Sniper Arrows",
+    "placeId": "Elves-Yalahar"
+  },
+  {
+    "group": "Paladin",
+    "level": 23,
+    "name": "Stonerefiners (Stealth Ring)",
+    "rawExp": "210k",
+    "loot": "140k",
+    "setup": "Sniper Arrows",
+    "placeId": "Stonerefiner-Cave-EDMSRPEK"
+  },
+  {
+    "group": "Paladin",
+    "level": 23,
+    "name": "Mutated Humans Yalahar",
+    "rawExp": "150k",
+    "loot": "70k",
+    "setup": "Sniper Arrows",
+    "placeId": "Mutated-Human-Yalahar-RPEDMS"
+  },
+  {
+    "group": "Paladin",
+    "level": 23,
+    "name": "Coryms Port Hope (Stealth Ring)",
+    "rawExp": "160k",
+    "loot": "120k",
+    "setup": "Sniper Arrows",
+    "placeId": "Coryms-Port-Hope"
+  },
+  {
+    "group": "Paladin",
+    "level": 25,
+    "name": "Mammoths/Badgers Svargrond",
+    "rawExp": "60k",
+    "loot": "70k",
+    "setup": "Royal Spears"
+  },
+  {
+    "group": "Paladin",
+    "level": 40,
+    "name": "Zombies Cemetery Yalahar",
+    "rawExp": "215k",
+    "loot": "150k",
+    "setup": "Onyx Arrows",
+    "placeId": "Cemetery-Quarter-"
+  },
+  {
+    "group": "Paladin",
+    "level": 40,
+    "name": "Chor",
+    "rawExp": "200k",
+    "loot": "-10k",
+    "setup": "Onyx Arrows"
+  },
+  {
+    "group": "Paladin",
+    "level": 40,
+    "name": "Banuta Apes",
+    "rawExp": "120k",
+    "loot": "300k",
+    "setup": "Onyx Arrows",
+    "placeId": "Banuta-Apes-1"
+  },
+  {
+    "group": "Paladin",
+    "level": 40,
+    "name": "Mother of Scarabs Lair -3 (Mummy/Bonebeasts)",
+    "rawExp": "190k",
+    "loot": "200k",
+    "setup": "Onyx Arrows",
+    "placeId": "Mother-of-Scarabs-Lair-EKEDRPMS"
+  },
+  {
+    "group": "Paladin",
+    "level": 40,
+    "name": "Pirates Yalahar",
+    "rawExp": "150k",
+    "loot": "150k",
+    "setup": "Onyx Arrows"
+  },
+  {
+    "group": "Paladin",
+    "level": 40,
+    "name": "Darashia Dragon Lair",
+    "rawExp": "220k",
+    "loot": "0k",
+    "setup": "Onyx Arrows",
+    "placeId": "Darashia-Dragon-Lair-EDMSRP"
+  },
+  {
+    "group": "Paladin",
+    "level": 40,
+    "name": "Yalahar Dragons",
+    "rawExp": "250k",
+    "loot": "10k",
+    "setup": "Onyx Arrows"
+  },
+  {
+    "group": "Paladin",
+    "level": 40,
+    "name": "Edron Old Fortress -1 (Bonebeasts)",
+    "rawExp": "330k",
+    "loot": "30k",
+    "setup": "Onyx Arrows",
+    "placeId": "Hero-Cave-Bonebeast"
+  },
+  {
+    "group": "Paladin",
+    "level": 50,
+    "name": "Krailos Surface",
+    "rawExp": "230k",
+    "loot": "250k",
+    "setup": "Onyx Arrows"
+  },
+  {
+    "group": "Paladin",
+    "level": 50,
+    "name": "Edron Vampire Crypt -3",
+    "rawExp": "280k",
+    "loot": "100k",
+    "setup": "Onyx Arrows",
+    "placeId": "Edron-Vampires"
+  },
+  {
+    "group": "Paladin",
+    "level": 50,
+    "name": "Laguna Islands (Profit)",
+    "rawExp": "170k",
+    "loot": "500k",
+    "setup": "Shatterstorm Arrows",
+    "placeId": "Laguna-Blood-Crabs-EK"
+  },
+  {
+    "group": "Paladin",
+    "level": 50,
+    "name": "Wyrms Liberty Bay -1",
+    "rawExp": "350k",
+    "loot": "0k",
+    "setup": "Onyx Arrows",
+    "placeId": "Wyrms-Liberty-Bay-EDMSRPEK"
+  },
+  {
+    "group": "Paladin",
+    "level": 60,
+    "name": "Forbidden Temple (Ankrahmun Cults)",
+    "rawExp": "400k",
+    "loot": "400k",
+    "setup": "Shatterstorm Arrows, Ethereal",
+    "placeId": "Ankrahmun-Forbidden-Temple"
+  },
+  {
+    "group": "Paladin",
+    "level": 60,
+    "name": "Ramoa Bonebeast Island",
+    "rawExp": "500k",
+    "loot": "-10k",
+    "setup": "Shatterstorm Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 60,
+    "name": "Peninsula Tomb",
+    "rawExp": "400k",
+    "loot": "20k",
+    "setup": "Shatterstorm Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 60,
+    "name": "Nibelor Crystal Spiders",
+    "rawExp": "400k",
+    "loot": "30k",
+    "setup": "Onyx Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 60,
+    "name": "Cults Yalahar",
+    "rawExp": "350k",
+    "loot": "350k",
+    "setup": "Shatterstorm Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 60,
+    "name": "Lion's Rock",
+    "rawExp": "480k",
+    "loot": "30k",
+    "setup": "Onyx Arrows, Ethereal",
+    "placeId": "Lions-Rock-EK"
+  },
+  {
+    "group": "Paladin",
+    "level": 70,
+    "name": "Werebadgers Grimvale -1",
+    "rawExp": "675k",
+    "loot": "250k",
+    "setup": "Drill Bolts, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 80,
+    "name": "Hive Surface",
+    "rawExp": "550k",
+    "loot": "350k",
+    "setup": "Drill Bolts, Ethereal",
+    "placeId": "Hive-Surface-EK"
+  },
+  {
+    "group": "Paladin",
+    "level": 70,
+    "name": "Iksupan",
+    "rawExp": "950k",
+    "loot": "200k",
+    "setup": "Drill Bolts, Ethereal, Divine"
+  },
+  {
+    "group": "Paladin",
+    "level": 70,
+    "name": "Liberty Bay Bonelord Cave (Full Lap)",
+    "rawExp": "320k",
+    "loot": "400k",
+    "setup": "Drill Bolts, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 80,
+    "name": "Mother of Scarabs Lair -5 (Ancient Scarabs)",
+    "rawExp": "700k",
+    "loot": "10k",
+    "setup": "Shatterstorm Arrows, Ethereal, Divine",
+    "placeId": "Mother-of-Scarabs-Lair-EKEDRPMS"
+  },
+  {
+    "group": "Paladin",
+    "level": 80,
+    "name": "Demonwar Crypt (Both Spawns)",
+    "rawExp": "1.0kk",
+    "loot": "-200k",
+    "setup": "Shatterstorm Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 90,
+    "name": "Nightmare Scions Krailos",
+    "rawExp": "1.2kk",
+    "loot": "100k",
+    "setup": "Crystalline Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 90,
+    "name": "Holy Portal",
+    "rawExp": "1.1kk",
+    "loot": "400k",
+    "setup": "Crystalline Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 90,
+    "name": "Dragon Lords Fenrock",
+    "rawExp": "900k",
+    "loot": "0k",
+    "setup": "Crystalline Arrows, Ethereal",
+    "placeId": "Fenrock-Dragon-Lords-EKRP"
+  },
+  {
+    "group": "Paladin",
+    "level": 90,
+    "name": "Dragon Lords Darashia",
+    "rawExp": "750k",
+    "loot": "0k",
+    "setup": "Crystalline Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 90,
+    "name": "Edron South Were",
+    "rawExp": "1.55kk",
+    "loot": "400k",
+    "setup": "Crystalline Arrows, Ethereal, Divine",
+    "placeId": "Edron-Were-Mobs-MSEDRP"
+  },
+  {
+    "group": "Paladin",
+    "level": 90,
+    "name": "Grimvale -4",
+    "rawExp": "1.3kk",
+    "loot": "200k",
+    "setup": "Crystalline Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 90,
+    "name": "Werehyaenas -1",
+    "rawExp": "850k",
+    "loot": "10k",
+    "setup": "Crystalline Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 90,
+    "name": "Oramond Minotaurs South",
+    "rawExp": "1.3kk",
+    "loot": "100k",
+    "setup": "Crystalline Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 90,
+    "name": "Exotic Cave",
+    "rawExp": "1.5kk",
+    "loot": "300k",
+    "setup": "Crystalline Arrows, Ethereal",
+    "placeId": "Exotic-Cave-EDEKRPMS"
+  },
+  {
+    "group": "Paladin",
+    "level": 90,
+    "name": "Mini Roshamuul",
+    "rawExp": "1.15kk",
+    "loot": "400k",
+    "setup": "Crystalline Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 90,
+    "name": "Yielothax",
+    "rawExp": "950k",
+    "loot": "150k",
+    "setup": "Crystalline Arrows, Ethereal",
+    "placeId": "Yielothax-Dimension"
+  },
+  {
+    "group": "Paladin",
+    "level": 90,
+    "name": "Old Masonry (Death portal)",
+    "rawExp": "1.05kk",
+    "loot": "100k",
+    "setup": "Crystalline Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 90,
+    "name": "Quaras Liberty Bay",
+    "rawExp": "1.2kk",
+    "loot": "150k",
+    "setup": "Crystalline Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 90,
+    "name": "Putrid Mummy",
+    "rawExp": "700k",
+    "loot": "700k",
+    "setup": "Crystalline Arrows, Ethereal",
+    "placeId": "Putrid-Mummies-EDMSRP"
+  },
+  {
+    "group": "Paladin",
+    "level": 90,
+    "name": "Muggy Plains",
+    "rawExp": "1.05kk",
+    "loot": "400k",
+    "setup": "Crystalline Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 90,
+    "name": "Lizard Chosens",
+    "rawExp": "1.4kk",
+    "loot": "250k",
+    "setup": "Crystalline Arrows, Ethereal, Divine"
+  },
+  {
+    "group": "Paladin",
+    "level": 90,
+    "name": "Orc Cults",
+    "rawExp": "1.15kk",
+    "loot": "300k",
+    "setup": "Crystalline Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 90,
+    "name": "Dark Faun Cave",
+    "rawExp": "950k",
+    "loot": "400k",
+    "setup": "Crystalline Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 90,
+    "name": "Yalahar Sunken Quarter",
+    "rawExp": "1.4kk",
+    "loot": "150k",
+    "setup": "Crystalline Arrows, Ethereal",
+    "placeId": "Yalahar-Sunken-Quarter-MSEDEK"
+  },
+  {
+    "group": "Paladin",
+    "level": 90,
+    "name": "Okolnir Frost Dragons",
+    "rawExp": "1.3kk",
+    "loot": "-100k",
+    "setup": "Crystalline Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 90,
+    "name": "Edron Vampire Crypt -4",
+    "rawExp": "950k",
+    "loot": "400k",
+    "setup": "Crystalline Arrows, Ethereal",
+    "placeId": "Edron-Vampires"
+  },
+  {
+    "group": "Paladin",
+    "level": 100,
+    "name": "Ravenous Lava Lurkers",
+    "rawExp": "2.1kk",
+    "loot": "-50k",
+    "setup": "Crystalline Arrows, Ethereal",
+    "placeId": "Lava-Lurkers-MSEDRP"
+  },
+  {
+    "group": "Paladin",
+    "level": 90,
+    "name": "Edron Heroes -2 & -3",
+    "rawExp": "1.75kk",
+    "loot": "50k",
+    "setup": "Shatterstorm Arrows, Ethereal",
+    "placeId": "Old-Fortress-Hero-Cave-EDMSRP"
+  },
+  {
+    "group": "Paladin",
+    "level": 90,
+    "name": "Carlin Cults",
+    "rawExp": "1.45kk",
+    "loot": "50k",
+    "setup": "Crystalline Arrows, Ethereal",
+    "placeId": "Cults-Carlin-ED-EK"
+  },
+  {
+    "group": "Paladin",
+    "level": 120,
+    "name": "Lizard City",
+    "rawExp": "1.6kk",
+    "loot": "700k",
+    "setup": "Crystalline Arrows, Ethereal, Divine"
+  },
+  {
+    "group": "Paladin",
+    "level": 120,
+    "name": "Misguided",
+    "rawExp": "1.4kk",
+    "loot": "-100k",
+    "setup": "Crystalline Arrows, Divine"
+  },
+  {
+    "group": "Paladin",
+    "level": 125,
+    "name": "Souleater Mountain",
+    "rawExp": "1.25kk",
+    "loot": "200k",
+    "setup": "Firestorm Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 120,
+    "name": "Deeplings Library",
+    "rawExp": "1.6kk",
+    "loot": "800k",
+    "setup": "Shatterstorm Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 120,
+    "name": "Oramond West (Quara Raid)",
+    "rawExp": "2.3kk",
+    "loot": "200k",
+    "setup": "Shatterstorm Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 120,
+    "name": "Oramond West (No Quara Raid)",
+    "rawExp": "1.8kk",
+    "loot": "150k",
+    "setup": "Shatterstorm Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 90,
+    "name": "Glooth Bandits",
+    "rawExp": "1.7kk",
+    "loot": "350k",
+    "setup": "Shatterstorm Arrows, Ethereal",
+    "placeId": "Glooth-Bandits-East-EDMSRP"
+  },
+  {
+    "group": "Paladin",
+    "level": 150,
+    "name": "Otherworld Kazordoon (Dwarf Bridge)",
+    "rawExp": "1.4kk",
+    "loot": "250k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Kazordoon-Mini-Otherworld"
+  },
+  {
+    "group": "Paladin",
+    "level": 150,
+    "name": "Elder Wyrms Drefia",
+    "rawExp": "1.8kk",
+    "loot": "200k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Drefia-Wyrms-Lair"
+  },
+  {
+    "group": "Paladin",
+    "level": 150,
+    "name": "Pirats Wreckoning",
+    "rawExp": "1.9kk",
+    "loot": "600k",
+    "setup": "Diamond Arrows, Ethereal, Divine",
+    "placeId": "Pirats-The-Wreconing"
+  },
+  {
+    "group": "Paladin",
+    "level": 150,
+    "name": "Brimstone Bugs WOTE",
+    "rawExp": "1.3kk",
+    "loot": "1.0kk",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 150,
+    "name": "Yalahar Grim Reapers",
+    "rawExp": "2.75kk",
+    "loot": "-400k",
+    "setup": "Firestorm Arrows, Divine",
+    "placeId": "Yalahar-Grim-Reapers-EDMSRP"
+  },
+  {
+    "group": "Paladin",
+    "level": 150,
+    "name": "Glooth Tower",
+    "rawExp": "2.1kk",
+    "loot": "400k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Glooth-Tower"
+  },
+  {
+    "group": "Paladin",
+    "level": 200,
+    "name": "Rattica -3",
+    "rawExp": "3.0kk",
+    "loot": "500k",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 300,
+    "name": "Rattica -7",
+    "rawExp": "4.4kk",
+    "loot": "1.0kk",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 300,
+    "name": "Greed Dimension",
+    "rawExp": "4.9kk",
+    "loot": "1.0kk",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 200,
+    "name": "Yalahar Grim Reapers",
+    "rawExp": "3.4kk",
+    "loot": "-200k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Yalahar-Grim-Reapers-EDMSRP"
+  },
+  {
+    "group": "Paladin",
+    "level": 200,
+    "name": "Werehyaenas North",
+    "rawExp": "2.5kk",
+    "loot": "250k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Werehyenna-North-RP"
+  },
+  {
+    "group": "Paladin",
+    "level": 275,
+    "name": "Lower Spike",
+    "rawExp": "3.2kk",
+    "loot": "1.5kk",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Spike-8-EDMSRP"
+  },
+  {
+    "group": "Paladin",
+    "level": 200,
+    "name": "Crumbling Caverns",
+    "rawExp": "2.9kk",
+    "loot": "300k",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 200,
+    "name": "Barkless Elves",
+    "rawExp": "2.4kk",
+    "loot": "-300k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Barkless-ED-EK"
+  },
+  {
+    "group": "Paladin",
+    "level": 200,
+    "name": "Otherworld Edron",
+    "rawExp": "2.3kk",
+    "loot": "200k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Edron-Mini-Otherworld"
+  },
+  {
+    "group": "Paladin",
+    "level": 200,
+    "name": "Werehyaenas South",
+    "rawExp": "3.1kk",
+    "loot": "300k",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 250,
+    "name": "Carnivora's Rocks",
+    "rawExp": "2.0kk",
+    "loot": "600k",
+    "setup": "Firestorm Arrows, Divine",
+    "placeId": "Carnivoras"
+  },
+  {
+    "group": "Paladin",
+    "level": 200,
+    "name": "Medusa Tower",
+    "rawExp": "2.6kk",
+    "loot": "100k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Medusa-Tower-RP"
+  },
+  {
+    "group": "Paladin",
+    "level": 200,
+    "name": "Deeper Banuta -8",
+    "rawExp": "2.6kk",
+    "loot": "300k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Deeper-Banuta-8-EKRP"
+  },
+  {
+    "group": "Paladin",
+    "level": 200,
+    "name": "Diremaw Task Area",
+    "rawExp": "2.7kk",
+    "loot": "600k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Diremaw-Task-Area-EKRP"
+  },
+  {
+    "group": "Paladin",
+    "level": 200,
+    "name": "Deeper Banuta -6",
+    "rawExp": "2.3kk",
+    "loot": "250k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Deeper-Banuta-6"
+  },
+  {
+    "group": "Paladin",
+    "level": 200,
+    "name": "Seacrest Serpents Birthing Grounds",
+    "rawExp": "2.2kk",
+    "loot": "350k",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 150,
+    "name": "Oramond Wildlife Raid (Inactive)",
+    "rawExp": "2.6kk",
+    "loot": "300k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Wild-Life-Oramond-EDMSRP"
+  },
+  {
+    "group": "Paladin",
+    "level": 180,
+    "name": "Oramond Wildlife Raid (Active)",
+    "rawExp": "4.5kk",
+    "loot": "1.0kk",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Wild-Life-Oramond-EDMSRP"
+  },
+  {
+    "group": "Paladin",
+    "level": 180,
+    "name": "Oramond Golem Raid (Active)",
+    "rawExp": "3.3kk",
+    "loot": "1.0kk",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 200,
+    "name": "Asura Palace",
+    "rawExp": "3.1kk",
+    "loot": "100k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Asura-Palace-RPEK"
+  },
+  {
+    "group": "Paladin",
+    "level": 200,
+    "name": "Werelions -1",
+    "rawExp": "3.2kk",
+    "loot": "300k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Werelions-1-RPEK"
+  },
+  {
+    "group": "Paladin",
+    "level": 200,
+    "name": "Drefia Grim Reapers",
+    "rawExp": "2.2kk",
+    "loot": "-250k",
+    "setup": "Diamond Arrows, Divine"
+  },
+  {
+    "group": "Paladin",
+    "level": 200,
+    "name": "Werelions -2",
+    "rawExp": "2.8kk",
+    "loot": "300k",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 230,
+    "name": "Warzone 6",
+    "rawExp": "3.5kk",
+    "loot": "1.2kk",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Warzone-6-EDMSRP"
+  },
+  {
+    "group": "Paladin",
+    "level": 200,
+    "name": "Draken Walls",
+    "rawExp": "2.8kk",
+    "loot": "700k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Zaoan-Draken-Walls-EK-ED"
+  },
+  {
+    "group": "Paladin",
+    "level": 200,
+    "name": "Candia Nibblemaws",
+    "rawExp": "3.2kk",
+    "loot": "250k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Candia-Mines-2-RP"
+  },
+  {
+    "group": "Paladin",
+    "level": 200,
+    "name": "Book World: Chapter II",
+    "rawExp": "2.6kk",
+    "loot": "200k",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 200,
+    "name": "Book World: Chapter III",
+    "rawExp": "3.9kk",
+    "loot": "400k",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 230,
+    "name": "Book World: Chapter IV",
+    "rawExp": "4.2kk",
+    "loot": "400k",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 250,
+    "name": "Asura Mirror",
+    "rawExp": "5.3kk",
+    "loot": "600k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Asura-Mirror-RPEK"
+  },
+  {
+    "group": "Paladin",
+    "level": 230,
+    "name": "Warzone 5",
+    "rawExp": "4.3kk",
+    "loot": "800k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Warzone-5-EKRP"
+  },
+  {
+    "group": "Paladin",
+    "level": 300,
+    "name": "Oramond Fury Dungeon",
+    "rawExp": "3.9kk",
+    "loot": "300k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Oramond-Fury-EDMS"
+  },
+  {
+    "group": "Paladin",
+    "level": 230,
+    "name": "Warzone 4",
+    "rawExp": "3.5kk",
+    "loot": "1.2kk",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Warzone-4"
+  },
+  {
+    "group": "Paladin",
+    "level": 230,
+    "name": "Lower Roshamuul",
+    "rawExp": "3.4kk",
+    "loot": "400k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Lower-Roshamuul-RP"
+  },
+  {
+    "group": "Paladin",
+    "level": 250,
+    "name": "Oramond Catacombs (No Fatal Hold)",
+    "rawExp": "4.1kk",
+    "loot": "300k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Golems-Catacombs-EDMSRP"
+  },
+  {
+    "group": "Paladin",
+    "level": 250,
+    "name": "Oramond Catacombs",
+    "rawExp": "5.0kk",
+    "loot": "400k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Golems-Catacombs-EDMSRP"
+  },
+  {
+    "group": "Paladin",
+    "level": 300,
+    "name": "Iksupan Occupied Sanctuary",
+    "rawExp": "4.7kk",
+    "loot": "300k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Iskupan-Occupied-Sanctuary-EDMS"
+  },
+  {
+    "group": "Paladin",
+    "level": 400,
+    "name": "Port Hope Flimsies -1 only",
+    "rawExp": "6.4kk",
+    "loot": "400k",
+    "setup": "Firestorm Arrows, Divine",
+    "placeId": "Flimsy-Mean-Lost-Souls-Port-Hope"
+  },
+  {
+    "group": "Paladin",
+    "level": 300,
+    "name": "Venore Flimsies -1",
+    "rawExp": "6.0kk",
+    "loot": "300k",
+    "setup": "Firestorm Arrows, Divine",
+    "placeId": "Flimsy-Lost-Souls-Venore"
+  },
+  {
+    "group": "Paladin",
+    "level": 300,
+    "name": "Iksupan Last Stand",
+    "rawExp": "4.4kk",
+    "loot": "900k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Iksupan-Last-Stand"
+  },
+  {
+    "group": "Paladin",
+    "level": 300,
+    "name": "Winter Court",
+    "rawExp": "4.4kk",
+    "loot": "500k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Winter-Dream-Court-MS"
+  },
+  {
+    "group": "Paladin",
+    "level": 300,
+    "name": "Weretigers -2",
+    "rawExp": "4.3kk",
+    "loot": "800k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Oskayaat-Weretigers"
+  },
+  {
+    "group": "Paladin",
+    "level": 300,
+    "name": "Werecrocodiles -1",
+    "rawExp": "3.9kk",
+    "loot": "600k",
+    "setup": "Diamond Arrows, Divine",
+    "placeId": "Werecrocodiles-EK"
+  },
+  {
+    "group": "Paladin",
+    "level": 250,
+    "name": "WOTE 8 Drakens",
+    "rawExp": "3.0kk",
+    "loot": "1.2kk",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 300,
+    "name": "Burster Spectres",
+    "rawExp": "3.3kk",
+    "loot": "100k",
+    "setup": "Firestorm Arrows, Divine",
+    "placeId": "Burster-Spectres"
+  },
+  {
+    "group": "Paladin",
+    "level": 300,
+    "name": "Ripper Spectres Haunted House",
+    "rawExp": "4.1kk",
+    "loot": "500k",
+    "setup": "Firestorm Arrows, Divine"
+  },
+  {
+    "group": "Paladin",
+    "level": 400,
+    "name": "Buried Cathedral -8",
+    "rawExp": "5.1kk",
+    "loot": "600k",
+    "setup": "Firestorm Arrows, Divine",
+    "placeId": "Buried-Cathedral-EDMS"
+  },
+  {
+    "group": "Paladin",
+    "level": 250,
+    "name": "Gazer Spectres",
+    "rawExp": "3.0kk",
+    "loot": "300k",
+    "setup": "Froststorm Arrows, Divine"
+  },
+  {
+    "group": "Paladin",
+    "level": 250,
+    "name": "Oramond Abandoned Sewers",
+    "rawExp": "3.1kk",
+    "loot": "300k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Abandoned-Sewers"
+  },
+  {
+    "group": "Paladin",
+    "level": 300,
+    "name": "Marapur Turtles",
+    "rawExp": "2.6kk",
+    "loot": "1.2kk",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Marapur-Turtles-EKRP"
+  },
+  {
+    "group": "Paladin",
+    "level": 250,
+    "name": "Roshamuul West",
+    "rawExp": "5.2kk",
+    "loot": "600k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "West-Roshamuul-RP"
+  },
+  {
+    "group": "Paladin",
+    "level": 300,
+    "name": "Roshamuul Mines (Terrorsleeps)",
+    "rawExp": "4.0kk",
+    "loot": "400k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Roshamuul-Mines"
+  },
+  {
+    "group": "Paladin",
+    "level": 400,
+    "name": "Roshamuul Shockheads & Bones",
+    "rawExp": "5.5kk",
+    "loot": "1.0kk",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Roshamuul-Bones-RP"
+  },
+  {
+    "group": "Paladin",
+    "level": 400,
+    "name": "Otherworld",
+    "rawExp": "4.3kk",
+    "loot": "1.6kk",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 300,
+    "name": "Nightmare Isles",
+    "rawExp": "3.3kk",
+    "loot": "300k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Nightmare-Isles-DUO"
+  },
+  {
+    "group": "Paladin",
+    "level": 400,
+    "name": "Crypt Warriors",
+    "rawExp": "6.0kk",
+    "loot": "200k",
+    "setup": "Diamond Arrows, Divine",
+    "placeId": "Crypt-Warriors-Yselda-EDMSRP"
+  },
+  {
+    "group": "Paladin",
+    "level": 300,
+    "name": "Summer Court",
+    "rawExp": "5.0kk",
+    "loot": "800k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Summer-Court-ED"
+  },
+  {
+    "group": "Paladin",
+    "level": 350,
+    "name": "Nagas",
+    "rawExp": "5.0kk",
+    "loot": "400k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Marapur-Nagas-4VOC"
+  },
+  {
+    "group": "Paladin",
+    "level": 400,
+    "name": "Deathlings",
+    "rawExp": "4.9kk",
+    "loot": "500k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Deathlings-ED-EK"
+  },
+  {
+    "group": "Paladin",
+    "level": 500,
+    "name": "Carnisylvans",
+    "rawExp": "3.8kk",
+    "loot": "1.8kk",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Carnisylvans-EK"
+  },
+  {
+    "group": "Paladin",
+    "level": 500,
+    "name": "Bashmu",
+    "rawExp": "4.1kk",
+    "loot": "1.7kk",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Bashmu-EDMS"
+  },
+  {
+    "group": "Paladin",
+    "level": 500,
+    "name": "Venore Flimsies -1 and -2",
+    "rawExp": "8.5kk",
+    "loot": "1.5kk",
+    "setup": "Firestorm Arrows, Divine",
+    "placeId": "Flimsy-Lost-Souls-Venore"
+  },
+  {
+    "group": "Paladin",
+    "level": 500,
+    "name": "Port Hope Flimsies -1 and -2",
+    "rawExp": "8.0kk",
+    "loot": "1.0kk",
+    "setup": "Firestorm Arrows, Divine",
+    "placeId": "Flimsy-Mean-Lost-Souls-Port-Hope"
+  },
+  {
+    "group": "Paladin",
+    "level": 500,
+    "name": "Upper Roshamuul (South only)",
+    "rawExp": "7.5kk",
+    "loot": "1.5kk",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Upper-Roshamuul-RP"
+  },
+  {
+    "group": "Paladin",
+    "level": 500,
+    "name": "Falcon's Eagle",
+    "rawExp": "7.0kk",
+    "loot": "1.8kk",
+    "setup": "Diamond Arrows, Divine"
+  },
+  {
+    "group": "Paladin",
+    "level": 500,
+    "name": "Girtablilu",
+    "rawExp": "4.4kk",
+    "loot": "1.5kk",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 500,
+    "name": "Warzone 1",
+    "rawExp": "4.3kk",
+    "loot": "1.2kk",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 500,
+    "name": "Warzone 2",
+    "rawExp": "5.2kk",
+    "loot": "1.3kk",
+    "setup": "Diamond Arrows, Divine",
+    "placeId": "Warzone-2"
+  },
+  {
+    "group": "Paladin",
+    "level": 500,
+    "name": "Warzone 3",
+    "rawExp": "5.0kk",
+    "loot": "1.5kk",
+    "setup": "Diamond Arrows, Divine",
+    "placeId": "WARZONE-3-RP"
+  },
+  {
+    "group": "Paladin",
+    "level": 600,
+    "name": "Norcferatu Fortress",
+    "rawExp": "8.6kk",
+    "loot": "1.1kk",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 600,
+    "name": "Azzilon Walls",
+    "rawExp": "5.5kk",
+    "loot": "700k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Azzilon-Walls"
+  },
+  {
+    "group": "Paladin",
+    "level": 600,
+    "name": "Azzilon Castle",
+    "rawExp": "8.6kk",
+    "loot": "800k",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 500,
+    "name": "Issavi Ogres",
+    "rawExp": "4.6kk",
+    "loot": "1.2kk",
+    "setup": "Diamond Arrows, Divine"
+  },
+  {
+    "group": "Paladin",
+    "level": 600,
+    "name": "Usurpers",
+    "rawExp": "5.5kk",
+    "loot": "800k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "East-Bounac"
+  },
+  {
+    "group": "Paladin",
+    "level": 600,
+    "name": "Floating Savants MOTA",
+    "rawExp": "4.6kk",
+    "loot": "1.2kk",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 600,
+    "name": "Nimmersatt's Bottom Floor (-7)",
+    "rawExp": "8.5kk",
+    "loot": "1.0kk",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Nimmersatts-Breeding-Ground-4VOC"
+  },
+  {
+    "group": "Paladin",
+    "level": 500,
+    "name": "Oramond Mountain Hideout -1/-2",
+    "rawExp": "5.8kk",
+    "loot": "1.2kk",
+    "setup": "Diamond Arrows, Divine",
+    "placeId": "Oramond-Mountain-Hideout"
+  },
+  {
+    "group": "Paladin",
+    "level": 700,
+    "name": "Nimmersatt's Boss Floor (-6)",
+    "rawExp": "8.4kk",
+    "loot": "800k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Nimmersatts-Breeding-Ground-4VOC"
+  },
+  {
+    "group": "Paladin",
+    "level": 600,
+    "name": "Deep Desert",
+    "rawExp": "5.1kk",
+    "loot": "1.8kk",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 600,
+    "name": "Issavi Sewers",
+    "rawExp": "5.5kk",
+    "loot": "350k",
+    "setup": "Froststorm Arrows, Divine",
+    "placeId": "Issavi-Sewers"
+  },
+  {
+    "group": "Paladin",
+    "level": 600,
+    "name": "Issavi Puzzle",
+    "rawExp": "6.5kk",
+    "loot": "1.0kk",
+    "setup": "Froststorm Arrows, Divine",
+    "placeId": "Issavi-Puzzle-Chambers-EKED"
+  },
+  {
+    "group": "Paladin",
+    "level": 600,
+    "name": "Cobras -1",
+    "rawExp": "7.0kk",
+    "loot": "700k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Cobra-Bastion-1"
+  },
+  {
+    "group": "Paladin",
+    "level": 600,
+    "name": "Cobra Bastion",
+    "rawExp": "8.0kk",
+    "loot": "1.0kk",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Cobra-Bastion-4VOC"
+  },
+  {
+    "group": "Paladin",
+    "level": 600,
+    "name": "Issavi Sphinx & Crypt Wardens",
+    "rawExp": "6.8kk",
+    "loot": "800k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Sphinx-Issavi-ED-EK"
+  },
+  {
+    "group": "Paladin",
+    "level": 600,
+    "name": "Upper Roshamuul (North + South)",
+    "rawExp": "9.0kk",
+    "loot": "1.8kk",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Upper-Roshamuul-RP"
+  },
+  {
+    "group": "Paladin",
+    "level": 700,
+    "name": "Onyx Massif",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 700,
+    "name": "Darkfire Gorge",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 800,
+    "name": "Feru Pumin",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 800,
+    "name": "Venore Flimsies -1, -2 and -3",
+    "rawExp": "10.5kk",
+    "loot": "2.0kk",
+    "setup": "Firestorm Arrows, Divine",
+    "placeId": "Flimsy-Lost-Souls-Venore"
+  },
+  {
+    "group": "Paladin",
+    "level": 600,
+    "name": "Issavi Surface Goannas",
+    "rawExp": "8.4kk",
+    "loot": "1.2kk",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 600,
+    "name": "Norcferatu Dungeons West",
+    "rawExp": "8.5kk",
+    "loot": "800k",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 700,
+    "name": "Norcferatu Dungeons East",
+    "rawExp": "8.5kk",
+    "loot": "800k",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Norcferatu-East"
+  },
+  {
+    "group": "Paladin",
+    "level": 600,
+    "name": "Feru Undead Dragons",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 800,
+    "name": "Bulltaur Lair",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 600,
+    "name": "Ferumbras Way",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Feru-Way"
+  },
+  {
+    "group": "Paladin",
+    "level": 800,
+    "name": "Warzone 7",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Antrum-of-the-Fallen-WZ7"
+  },
+  {
+    "group": "Paladin",
+    "level": 800,
+    "name": "Warzone 8",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Warzone-8-EK"
+  },
+  {
+    "group": "Paladin",
+    "level": 800,
+    "name": "Warzone 9",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 800,
+    "name": "Bloodfire Gorge",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 800,
+    "name": "True Asuras",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 800,
+    "name": "Asura Citadel",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 800,
+    "name": "Ingol Surface",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 800,
+    "name": "Ingol -3",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 1000,
+    "name": "Azzilon Catacombs",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 800,
+    "name": "Feru DT -1",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 800,
+    "name": "Feru DT -2",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 1000,
+    "name": "Podzilla Quaras",
+    "setup": "Diamond Arrows, Ethereal",
+    "placeId": "Podzilla-Quara-EDMSRP"
+  },
+  {
+    "group": "Paladin",
+    "level": 800,
+    "name": "Feru Juggernauts",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 800,
+    "name": "Feru Mazoran",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Paladin",
+    "level": 1000,
+    "name": "Forsaken Crypt",
+    "setup": "Diamond Arrows, Ethereal"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 8,
+    "name": "Targuna Lizards",
+    "rawExp": "55k",
+    "loot": "50k"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 10,
+    "name": "Targuna Pirates",
+    "rawExp": "70k",
+    "loot": "50k"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 12,
+    "name": "Targuna Infernoids",
+    "rawExp": "90k",
+    "loot": "35k"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 8,
+    "name": "Rotworms Liberty Bay/Darashia",
+    "rawExp": "40k",
+    "loot": "0k",
+    "placeId": "Darashia-Rotworm-Caves-EDEKRPMS"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 8,
+    "name": "Swamp Trolls Port Hope/Venore",
+    "rawExp": "30k",
+    "loot": "50k",
+    "placeId": "Port-Hope-Swamp-Trolls"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 8,
+    "name": "Crocodiles Port Hope",
+    "rawExp": "40k",
+    "loot": "-4k"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 8,
+    "name": "Terramites Darashia",
+    "rawExp": "60k",
+    "loot": "120k",
+    "placeId": "Khalabal-Terramites-Cave"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 8,
+    "name": "Larvas",
+    "rawExp": "35k",
+    "loot": "-4k",
+    "placeId": "Ankrahmun-North-Larvas-EDEKRPMS"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 8,
+    "name": "Edron Forgotten Tomb",
+    "rawExp": "75k",
+    "loot": "50k"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 8,
+    "name": "Amazon Camp",
+    "rawExp": "45k",
+    "loot": "125k",
+    "placeId": "Amazon-Camp"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 8,
+    "name": "Cormaya Dwarf Mines",
+    "rawExp": "55k",
+    "loot": "-5k"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 8,
+    "name": "Coryms Port Hope (Stealth Ring)",
+    "rawExp": "100k",
+    "loot": "0k",
+    "placeId": "Coryms-Port-Hope"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 8,
+    "name": "Tarantulas Port Hope",
+    "rawExp": "60k",
+    "loot": "-10k"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 8,
+    "name": "Stonerefiners (Stealth Ring)",
+    "rawExp": "135k",
+    "loot": "40k",
+    "placeId": "Stonerefiner-Cave-EDMSRPEK"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 8,
+    "name": "Minotaurs Darashia (Stealth Ring)",
+    "rawExp": "95k",
+    "loot": "-10k"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 13,
+    "name": "Cyclops Mistrock",
+    "rawExp": "75k",
+    "loot": "15k",
+    "placeId": "Mistrock-Cyclops-EK"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 15,
+    "name": "Elves Yalahar",
+    "rawExp": "80k",
+    "loot": "150k",
+    "placeId": "Elves-Yalahar"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 20,
+    "name": "Edron Earth Elementals",
+    "rawExp": "150k",
+    "loot": "10k",
+    "setup": "Fire"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 20,
+    "name": "Mutated Humans Yalahar",
+    "rawExp": "120k",
+    "loot": "-5k",
+    "setup": "Fire",
+    "placeId": "Mutated-Human-Yalahar-RPEDMS"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 28,
+    "name": "Gargoyle Cave Meriana",
+    "rawExp": "210k",
+    "loot": "300k",
+    "setup": "Fire",
+    "placeId": "Meriana-Gargoyle-Cave-EDMSRP"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 30,
+    "name": "Upper Spike",
+    "rawExp": "290k",
+    "loot": "250k",
+    "setup": "Energy"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 30,
+    "name": "Chor",
+    "rawExp": "325k",
+    "loot": "-10k",
+    "setup": "Fire"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 30,
+    "name": "Coryms Port Hope",
+    "rawExp": "300k",
+    "loot": "200k",
+    "setup": "Fire",
+    "placeId": "Coryms-Port-Hope"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 30,
+    "name": "Stonerefiners",
+    "rawExp": "270k",
+    "loot": "240k",
+    "setup": "Fire",
+    "placeId": "Stonerefiner-Cave-EDMSRPEK"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 30,
+    "name": "Mother of Scarabs Lair -3 (Mummy/Bonebeasts)",
+    "rawExp": "270k",
+    "loot": "300k",
+    "setup": "Fire",
+    "placeId": "Mother-of-Scarabs-Lair-EKEDRPMS"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 30,
+    "name": "Dryad Gardens",
+    "rawExp": "220k",
+    "loot": "400k",
+    "setup": "Fire"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 30,
+    "name": "Apes Banuta",
+    "rawExp": "200k",
+    "loot": "350k",
+    "setup": "Energy",
+    "placeId": "Banuta-Apes-1"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 30,
+    "name": "Laguna Islands",
+    "rawExp": "210k",
+    "loot": "500k",
+    "setup": "Fire",
+    "placeId": "Laguna-Blood-Crabs-EK"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 31,
+    "name": "Zombies Treasure Island",
+    "rawExp": "200k",
+    "loot": "300k",
+    "setup": "Fire"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 50,
+    "name": "Mother of Scarabs Lair -5 (Ancient Scarabs)",
+    "rawExp": "650k",
+    "loot": "200k",
+    "setup": "Fire",
+    "placeId": "Mother-of-Scarabs-Lair-EKEDRPMS"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 55,
+    "name": "Nibelor Crystal Spiders",
+    "rawExp": "450k",
+    "loot": "20k",
+    "setup": "Energy"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 55,
+    "name": "Peninsula Tomb",
+    "rawExp": "420k",
+    "loot": "20k",
+    "setup": "Energy"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 55,
+    "name": "Lion's Rock",
+    "rawExp": "470k",
+    "loot": "-15k",
+    "setup": "Energy",
+    "placeId": "Lions-Rock-EK"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 55,
+    "name": "Water Elementals Port Hope",
+    "rawExp": "670k",
+    "loot": "100k",
+    "setup": "Energy",
+    "placeId": "Water-Elementals-Port-Hope-EDMS"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 55,
+    "name": "Ice Witch Temple (Zushuka)",
+    "rawExp": "550k",
+    "loot": "30k",
+    "setup": "Energy"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 50,
+    "name": "Yalahar Cults",
+    "rawExp": "380k",
+    "loot": "400k",
+    "setup": "Energy"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 50,
+    "name": "Middle Spike",
+    "rawExp": "750k",
+    "loot": "150k",
+    "setup": "Fire"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 66,
+    "name": "Liberty Bay Wyrms",
+    "rawExp": "550k",
+    "loot": "-125k",
+    "setup": "Death",
+    "placeId": "Wyrms-Liberty-Bay-EDMSRPEK"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 70,
+    "name": "Krailos Ogres Surface",
+    "rawExp": "420k",
+    "loot": "450k",
+    "setup": "Energy"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 80,
+    "name": "Issavi Sphinxes Surface (SD)",
+    "rawExp": "830k",
+    "loot": "20k",
+    "setup": "Death"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 80,
+    "name": "Muggy Plains",
+    "rawExp": "750k",
+    "loot": "500k",
+    "setup": "Energy"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 80,
+    "name": "Yielothaxes",
+    "rawExp": "850k",
+    "loot": "40k",
+    "setup": "Energy",
+    "placeId": "Yielothax-Dimension"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 80,
+    "name": "Feyrist Surface",
+    "rawExp": "625k",
+    "loot": "600k",
+    "setup": "Fire"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 80,
+    "name": "Giant Spiders Port Hope",
+    "rawExp": "600k",
+    "loot": "20k",
+    "setup": "Fire"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 80,
+    "name": "Hive Surface",
+    "rawExp": "550k",
+    "loot": "500k",
+    "setup": "Fire",
+    "placeId": "Hive-Surface-EK"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 80,
+    "name": "Krailos Bug Cave",
+    "rawExp": "600k",
+    "loot": "300k",
+    "setup": "Fire",
+    "placeId": "Krailos-Spiders-Cave"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 80,
+    "name": "Quaras Liberty Bay",
+    "rawExp": "975k",
+    "loot": "300k",
+    "setup": "Energy"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 80,
+    "name": "Old Masonry (Death portal)",
+    "rawExp": "825k",
+    "loot": "80k",
+    "setup": "Fire"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 80,
+    "name": "Edron Vampire Crypt",
+    "rawExp": "825k",
+    "loot": "300k",
+    "setup": "Fire",
+    "placeId": "Edron-Vampires"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 80,
+    "name": "Iksupan",
+    "rawExp": "1.05kk",
+    "loot": "400k",
+    "setup": "Energy"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 100,
+    "name": "Askarak Demons",
+    "rawExp": "750k",
+    "loot": "50k",
+    "setup": "Fire"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 100,
+    "name": "Grimvale -4",
+    "rawExp": "1.0kk",
+    "loot": "500k",
+    "setup": "Fire"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 100,
+    "name": "Desecrated Glade",
+    "rawExp": "850k",
+    "loot": "100k",
+    "setup": "Energy"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 100,
+    "name": "Souleater Mountain",
+    "rawExp": "1.15kk",
+    "loot": "350k",
+    "setup": "Fire"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 100,
+    "name": "Calassa",
+    "rawExp": "850k",
+    "loot": "200k",
+    "setup": "Energy"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 100,
+    "name": "Ravenous Lava Lurkers",
+    "rawExp": "1.6kk",
+    "loot": "-200k",
+    "setup": "Energy",
+    "placeId": "Lava-Lurkers-MSEDRP"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 100,
+    "name": "Sunken Quarter",
+    "rawExp": "1.25kk",
+    "loot": "300k",
+    "setup": "Energy",
+    "placeId": "Yalahar-Sunken-Quarter-MSEDEK"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 100,
+    "name": "Putrid Mummy",
+    "rawExp": "700k",
+    "loot": "500k",
+    "setup": "Fire",
+    "placeId": "Putrid-Mummies-EDMSRP"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 100,
+    "name": "Edron Were South",
+    "rawExp": "1.4kk",
+    "loot": "550k",
+    "setup": "Fire",
+    "placeId": "Edron-Were-Mobs-MSEDRP"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 100,
+    "name": "Exotic Cave",
+    "rawExp": "1.5kk",
+    "loot": "200k",
+    "setup": "Fire",
+    "placeId": "Exotic-Cave-EDEKRPMS"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 120,
+    "name": "Lizard Chosens",
+    "rawExp": "1.2kk",
+    "loot": "200k",
+    "setup": "Death"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 120,
+    "name": "Misguided",
+    "rawExp": "1.1kk",
+    "loot": "-50k",
+    "setup": "Death"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 120,
+    "name": "Orc Cults",
+    "rawExp": "1.05kk",
+    "loot": "150k",
+    "setup": "Death"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 120,
+    "name": "Brimstone Bugs WOTE",
+    "rawExp": "1.2kk",
+    "loot": "400k",
+    "setup": "Energy"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 120,
+    "name": "Carlin Cults",
+    "rawExp": "1.6kk",
+    "loot": "50k",
+    "setup": "Death",
+    "placeId": "Cults-Carlin-ED-EK"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 120,
+    "name": "Edron Old Fortress Heroes -2/-3",
+    "rawExp": "1.7kk",
+    "loot": "100k",
+    "setup": "Death",
+    "placeId": "Old-Fortress-Hero-Cave-EDMSRP"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 120,
+    "name": "Elder Wyrms Drefia",
+    "rawExp": "1.4kk",
+    "loot": "-50k",
+    "setup": "Death",
+    "placeId": "Drefia-Wyrms-Lair"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 120,
+    "name": "Lizard City",
+    "rawExp": "1.35kk",
+    "loot": "1.0kk",
+    "setup": "Energy"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 120,
+    "name": "Holy Portal",
+    "rawExp": "1.3kk",
+    "loot": "900k",
+    "setup": "Fire"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 120,
+    "name": "Glooth Bandits",
+    "rawExp": "1.75kk",
+    "loot": "400k",
+    "setup": "Fire",
+    "placeId": "Glooth-Bandits-East-EDMSRP"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 130,
+    "name": "Behemoths Cyclopolis",
+    "rawExp": "900k",
+    "loot": "150k",
+    "setup": "Death"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 130,
+    "name": "Okolnir",
+    "rawExp": "1.3kk",
+    "loot": "10k",
+    "setup": "Energy"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 130,
+    "name": "Dark Faun Cave Feyrist",
+    "rawExp": "1.1kk",
+    "loot": "400k",
+    "setup": "Energy/Fire"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 150,
+    "name": "Otherworld (Kazordoon)",
+    "rawExp": "1.1kk",
+    "loot": "400k",
+    "setup": "Death",
+    "placeId": "Kazordoon-Mini-Otherworld"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 150,
+    "name": "Oramond West (No Quara Raid)",
+    "rawExp": "1.9kk",
+    "loot": "200k",
+    "setup": "Fire"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 150,
+    "name": "Oramond West (Quara Raid)",
+    "rawExp": "2.2kk",
+    "loot": "300k",
+    "setup": "Energy"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 150,
+    "name": "Deeplings Library",
+    "rawExp": "1.5kk",
+    "loot": "800k",
+    "setup": "Energy"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 150,
+    "name": "Pirats Ship (The Wreckoning)",
+    "rawExp": "2.0kk",
+    "loot": "500k",
+    "setup": "Fire/Death",
+    "placeId": "Pirats-The-Wreconing"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 200,
+    "name": "Rattica -3",
+    "rawExp": "3.0kk",
+    "loot": "500k",
+    "setup": "Energy"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 300,
+    "name": "Rattica -7",
+    "rawExp": "4.0kk",
+    "loot": "1.0kk",
+    "setup": "Energy"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 300,
+    "name": "Greed Dimension",
+    "rawExp": "4.5kk",
+    "loot": "1.0kk",
+    "setup": "Death"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 200,
+    "name": "Mini Roshamuul Feyrist",
+    "rawExp": "1.3kk",
+    "loot": "300k",
+    "setup": "Energy"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 200,
+    "name": "Barkless",
+    "rawExp": "2.3kk",
+    "loot": "-150k",
+    "setup": "Fire",
+    "placeId": "Barkless-ED-EK"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 200,
+    "name": "Yalahar Grim Reapers",
+    "rawExp": "3.2kk",
+    "loot": "-50k",
+    "setup": "Fire",
+    "placeId": "Yalahar-Grim-Reapers-EDMSRP"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 200,
+    "name": "Werehyaenas North",
+    "rawExp": "2.25kk",
+    "loot": "400k",
+    "setup": "Death",
+    "placeId": "Werehyenna-North-RP"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 200,
+    "name": "Werehyaenas South",
+    "rawExp": "2.6kk",
+    "loot": "400k",
+    "setup": "Death"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 200,
+    "name": "Seacrest Serpents",
+    "rawExp": "2.1kk",
+    "loot": "300k",
+    "setup": "Energy"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 200,
+    "name": "Book World: Chapter II",
+    "rawExp": "2.5kk",
+    "loot": "600k",
+    "setup": "Fire/Death"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 250,
+    "name": "Weretigers -1",
+    "rawExp": "3.6kk",
+    "loot": "800k",
+    "setup": "Fire",
+    "placeId": "Oskayaat-Weretigers"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 275,
+    "name": "Crumbling Caverns",
+    "rawExp": "3.2kk",
+    "loot": "1.0kk",
+    "setup": "Death"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 275,
+    "name": "Otherworld (Edron)",
+    "rawExp": "1.5kk",
+    "loot": "200k",
+    "setup": "Fire",
+    "placeId": "Edron-Mini-Otherworld"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 250,
+    "name": "Book World: Chapter III",
+    "rawExp": "3.2kk",
+    "loot": "600k",
+    "setup": "Death"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 275,
+    "name": "Medusa Tower",
+    "rawExp": "2.7kk",
+    "loot": "250k",
+    "setup": "Death/Fire",
+    "placeId": "Medusa-Tower-RP"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 275,
+    "name": "Carnivora's Rocks",
+    "rawExp": "2.3kk",
+    "loot": "750k",
+    "setup": "Fire",
+    "placeId": "Carnivoras"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 275,
+    "name": "Lower Spike",
+    "rawExp": "3.0kk",
+    "loot": "1.2kk",
+    "setup": "Death",
+    "placeId": "Spike-8-EDMSRP"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 300,
+    "name": "Draken Walls",
+    "rawExp": "2.1kk",
+    "loot": "800k",
+    "setup": "Energy",
+    "placeId": "Zaoan-Draken-Walls-EK-ED"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 275,
+    "name": "Winter Court (Castle Only)",
+    "rawExp": "4.4kk",
+    "loot": "1.0kk",
+    "setup": "Fire",
+    "placeId": "Winter-Dream-Court-MS"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 275,
+    "name": "Book World: Chapter IV",
+    "rawExp": "3.7kk",
+    "loot": "800k",
+    "setup": "Death"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 300,
+    "name": "Deeper Banuta -8",
+    "rawExp": "2.7kk",
+    "loot": "250k",
+    "setup": "Energy",
+    "placeId": "Deeper-Banuta-8-EKRP"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 275,
+    "name": "Diremaw Task Area",
+    "rawExp": "2.8kk",
+    "loot": "800k",
+    "setup": "Fire",
+    "placeId": "Diremaw-Task-Area-EKRP"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 275,
+    "name": "Asura Palace",
+    "rawExp": "3.1kk",
+    "loot": "500k",
+    "setup": "Energy",
+    "placeId": "Asura-Palace-RPEK"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 300,
+    "name": "Asura Mirror",
+    "rawExp": "4.4kk",
+    "loot": "400k",
+    "setup": "Energy",
+    "placeId": "Asura-Mirror-RPEK"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 300,
+    "name": "Candia Nibblemaws",
+    "rawExp": "3.0kk",
+    "loot": "300k",
+    "setup": "Energy",
+    "placeId": "Candia-Mines-2-RP"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 275,
+    "name": "Burster Spectres",
+    "rawExp": "4.0kk",
+    "loot": "300k",
+    "setup": "Fire",
+    "placeId": "Burster-Spectres"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 275,
+    "name": "Oramond Wildlife Raid",
+    "rawExp": "4.1kk",
+    "loot": "800k",
+    "setup": "Fire",
+    "placeId": "Wild-Life-Oramond-EDMSRP"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 275,
+    "name": "Gazer Spectre",
+    "rawExp": "3.2kk",
+    "loot": "600k",
+    "setup": "Death"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 275,
+    "name": "Marapur Turtles",
+    "rawExp": "2.8kk",
+    "loot": "1.5kk",
+    "setup": "Death",
+    "placeId": "Marapur-Turtles-EKRP"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 275,
+    "name": "Warzone 4",
+    "rawExp": "3.7kk",
+    "loot": "1.4kk",
+    "setup": "Fire",
+    "placeId": "Warzone-4"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 275,
+    "name": "Warzone 5",
+    "rawExp": "4.3kk",
+    "loot": "900k",
+    "setup": "Fire",
+    "placeId": "Warzone-5-EKRP"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 275,
+    "name": "Warzone 6",
+    "rawExp": "3.3kk",
+    "loot": "1.0kk",
+    "setup": "Fire",
+    "placeId": "Warzone-6-EDMSRP"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 300,
+    "name": "Werelions",
+    "rawExp": "3.2kk",
+    "loot": "600k",
+    "setup": "Energy",
+    "placeId": "Werelions-1-RPEK"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 400,
+    "name": "Summer Court",
+    "rawExp": "5.2kk",
+    "loot": "800k",
+    "setup": "Death",
+    "placeId": "Summer-Court-ED"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 300,
+    "name": "Oramond Fury",
+    "rawExp": "3.5kk",
+    "loot": "500k",
+    "setup": "Energy",
+    "placeId": "Oramond-Fury-EDMS"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 275,
+    "name": "Weretigers -2",
+    "rawExp": "4.4kk",
+    "loot": "1.0kk",
+    "setup": "Fire",
+    "placeId": "Oskayaat-Weretigers"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 300,
+    "name": "Werecrocodiles -1",
+    "rawExp": "3.7kk",
+    "loot": "800k",
+    "setup": "Energy",
+    "placeId": "Werecrocodiles-EK"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 275,
+    "name": "Iksupan Last Stand",
+    "rawExp": "4.5kk",
+    "loot": "1.0kk",
+    "setup": "Energy",
+    "placeId": "Iksupan-Last-Stand"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 400,
+    "name": "Marapur Nagas",
+    "rawExp": "5.5kk",
+    "loot": "1.0kk",
+    "setup": "Energy",
+    "placeId": "Marapur-Nagas-4VOC"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 400,
+    "name": "Deathlings",
+    "rawExp": "4.8kk",
+    "loot": "700k",
+    "setup": "Energy",
+    "placeId": "Deathlings-ED-EK"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 400,
+    "name": "Ripper Spectres",
+    "rawExp": "5.0kk",
+    "loot": "1.0kk",
+    "setup": "Fire"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 400,
+    "name": "Iksupan Occupied Sanctuary",
+    "rawExp": "5.6kk",
+    "loot": "800k",
+    "setup": "Energy",
+    "placeId": "Iskupan-Occupied-Sanctuary-EDMS"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 400,
+    "name": "Winter Court (Full Lap)",
+    "rawExp": "5.6kk",
+    "loot": "1.0kk",
+    "setup": "Fire",
+    "placeId": "Winter-Dream-Court-MS"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 400,
+    "name": "Crypt Warriors",
+    "rawExp": "5.4kk",
+    "loot": "600k",
+    "setup": "Fire/Energy",
+    "placeId": "Crypt-Warriors-Yselda-EDMSRP"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 400,
+    "name": "Falcons",
+    "rawExp": "5.9kk",
+    "loot": "1.5kk",
+    "setup": "Fire/Energy",
+    "placeId": "Falcon-EK-ED"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 400,
+    "name": "Flimsy Port Hope (-1 only)",
+    "rawExp": "6.8kk",
+    "loot": "800k",
+    "setup": "Fire",
+    "placeId": "Flimsy-Mean-Lost-Souls-Port-Hope"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 400,
+    "name": "Roshamuul Terrorsleep Mines",
+    "rawExp": "4.3kk",
+    "loot": "1.0kk",
+    "setup": "Energy",
+    "placeId": "Roshamuul-Mines"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 400,
+    "name": "Warzone 1",
+    "rawExp": "4.0kk",
+    "loot": "1.6kk",
+    "setup": "Fire"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 500,
+    "name": "Otherworld",
+    "rawExp": "3.4kk",
+    "loot": "1.6kk",
+    "setup": "Fire"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 500,
+    "name": "Issavi Sphinxes & Crypt Wardens",
+    "rawExp": "7.0kk",
+    "loot": "1.2kk",
+    "setup": "Death",
+    "placeId": "Sphinx-Issavi-ED-EK"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 500,
+    "name": "Cobra Bastion",
+    "rawExp": "7.2kk",
+    "loot": "1.2kk",
+    "setup": "Death",
+    "placeId": "Cobra-Bastion-4VOC"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 500,
+    "name": "Cobra Basement -1",
+    "rawExp": "7.1kk",
+    "loot": "1.2kk",
+    "setup": "Death",
+    "placeId": "Cobra-Bastion-1"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 500,
+    "name": "Upper Roshamuul",
+    "rawExp": "6.3kk",
+    "loot": "1.3kk",
+    "setup": "Energy",
+    "placeId": "Upper-Roshamuul-RP"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 500,
+    "name": "Warzone 2",
+    "rawExp": "5.0kk",
+    "loot": "2.0kk",
+    "setup": "Energy",
+    "placeId": "Warzone-2"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 500,
+    "name": "Warzone 3",
+    "rawExp": "6.6kk",
+    "loot": "2.0kk",
+    "setup": "Energy",
+    "placeId": "Warzone-3-EK"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 500,
+    "name": "Girtablilu",
+    "rawExp": "4.5kk",
+    "loot": "1.7kk",
+    "setup": "Energy"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 500,
+    "name": "Carnisylvans",
+    "rawExp": "3.4kk",
+    "loot": "1.8kk",
+    "setup": "Fire",
+    "placeId": "Carnisylvans-EK"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 500,
+    "name": "Bashmu",
+    "rawExp": "3.5kk",
+    "loot": "2.4kk",
+    "setup": "Death",
+    "placeId": "Bashmu-EDMS"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 600,
+    "name": "Azzilon Castle",
+    "setup": "Energy"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 600,
+    "name": "Deep Desert",
+    "setup": "Energy"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 500,
+    "name": "Issavi Goannas",
+    "rawExp": "6.3kk",
+    "loot": "1.3kk",
+    "setup": "Energy"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 500,
+    "name": "Issavi Ogre Mountain",
+    "rawExp": "4.6kk",
+    "loot": "1.5kk",
+    "setup": "Energy"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 500,
+    "name": "Flimsy Port Hope (-1/-2)",
+    "rawExp": "7.9kk",
+    "loot": "1.1kk",
+    "setup": "Fire",
+    "placeId": "Flimsy-Mean-Lost-Souls-Port-Hope"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 500,
+    "name": "Flimsy Venore (-1/-2)",
+    "rawExp": "8.1kk",
+    "loot": "1.0kk",
+    "setup": "Fire",
+    "placeId": "Flimsy-Lost-Souls-Venore"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 500,
+    "name": "Usurpers",
+    "rawExp": "5.6kk",
+    "loot": "2.0kk",
+    "setup": "Death",
+    "placeId": "East-Bounac"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 600,
+    "name": "Nimmersatt's Bottom Floor (-7)",
+    "setup": "Energy",
+    "placeId": "Nimmersatts-Breeding-Ground-4VOC"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 600,
+    "name": "Nimmersatt's Boss Floor (-6)",
+    "setup": "Energy",
+    "placeId": "Nimmersatts-Breeding-Ground-4VOC"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 600,
+    "name": "Norcferatu Fortress",
+    "setup": "Fire"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 600,
+    "name": "Norcferatu Dungeons West",
+    "setup": "Fire"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 600,
+    "name": "Norcferatu Dungeons East",
+    "setup": "Fire",
+    "placeId": "Norcferatu-East"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 600,
+    "name": "Oramond Mountain Hideout -1/-2",
+    "setup": "Energy",
+    "placeId": "Oramond-Mountain-Hideout"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 600,
+    "name": "Warzone 7",
+    "setup": "Fire",
+    "placeId": "Antrum-of-the-Fallen-WZ7"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 600,
+    "name": "Warzone 8",
+    "setup": "Energy",
+    "placeId": "Warzone-8-EK"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 700,
+    "name": "Onyx Massif",
+    "setup": "Energy/Death"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 700,
+    "name": "Darkfire Gorge",
+    "setup": "Death"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 800,
+    "name": "Bulltaur Lair",
+    "setup": "Death"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 800,
+    "name": "Azzilon Catacombs",
+    "setup": "Death"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 800,
+    "name": "Warzone 9",
+    "setup": "Death"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 800,
+    "name": "Ingol Surface",
+    "setup": "Death"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 800,
+    "name": "Ingol -1",
+    "setup": "Death"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 800,
+    "name": "Ingol -2",
+    "setup": "Death"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 800,
+    "name": "Feru Pumin Boss Floor",
+    "setup": "Energy"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 800,
+    "name": "Feru Undead Dragons",
+    "setup": "Energy"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 800,
+    "name": "Feru Mazoran",
+    "setup": "Energy"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 800,
+    "name": "Feru Juggernauts",
+    "setup": "Energy"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 800,
+    "name": "Ingol -3",
+    "setup": "Fire"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 800,
+    "name": "Bloodfire Gorge",
+    "setup": "Fire"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 800,
+    "name": "Podzilla Quaras",
+    "setup": "Energy",
+    "placeId": "Podzilla-Quara-EDMSRP"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 800,
+    "name": "True Asuras",
+    "setup": "Energy"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 800,
+    "name": "Asura Citadel",
+    "setup": "Energy"
+  },
+  {
+    "group": "Sorcerer",
+    "level": 1000,
+    "name": "Forsaken Crypt",
+    "setup": "Death"
+  },
+  {
+    "group": "Druid",
+    "level": 8,
+    "name": "Targuna Lizards",
+    "rawExp": "55k",
+    "loot": "50k",
+    "setup": "Single Target Strike Spells"
+  },
+  {
+    "group": "Druid",
+    "level": 10,
+    "name": "Targuna Pirates",
+    "rawExp": "70k",
+    "loot": "50k",
+    "setup": "Single Target Strike Spells"
+  },
+  {
+    "group": "Druid",
+    "level": 12,
+    "name": "Targuna Infernoids",
+    "rawExp": "90k",
+    "loot": "35k",
+    "setup": "Single Target Strike Spells"
+  },
+  {
+    "group": "Druid",
+    "level": 8,
+    "name": "Rotworms Liberty Bay/Darashia",
+    "rawExp": "40k",
+    "loot": "0k",
+    "setup": "Single Target Strike Spells",
+    "placeId": "Darashia-Rotworm-Caves-EDEKRPMS"
+  },
+  {
+    "group": "Druid",
+    "level": 13,
+    "name": "Swamp Trolls Port Hope/Venore",
+    "rawExp": "30k",
+    "loot": "50k",
+    "setup": "Single Target Strike Spells",
+    "placeId": "Port-Hope-Swamp-Trolls"
+  },
+  {
+    "group": "Druid",
+    "level": 8,
+    "name": "Crocodiles Port Hope",
+    "rawExp": "40k",
+    "loot": "-4k",
+    "setup": "Single Target Strike Spells"
+  },
+  {
+    "group": "Druid",
+    "level": 8,
+    "name": "Terramites Darashia",
+    "rawExp": "60k",
+    "loot": "120k",
+    "setup": "Single Target Strike Spells",
+    "placeId": "Khalabal-Terramites-Cave"
+  },
+  {
+    "group": "Druid",
+    "level": 8,
+    "name": "Edron Forgotten Tomb",
+    "rawExp": "75k",
+    "loot": "50k",
+    "setup": "Single Target Strike Spells"
+  },
+  {
+    "group": "Druid",
+    "level": 8,
+    "name": "Amazon Camp",
+    "rawExp": "45k",
+    "loot": "125k",
+    "setup": "Single Target Strike Spells",
+    "placeId": "Amazon-Camp"
+  },
+  {
+    "group": "Druid",
+    "level": 8,
+    "name": "Cormaya Dwarf Mines",
+    "rawExp": "55k",
+    "loot": "-5k",
+    "setup": "Single Target Strike Spells"
+  },
+  {
+    "group": "Druid",
+    "level": 8,
+    "name": "Coryms Port Hope (Stealth Ring)",
+    "rawExp": "100k",
+    "loot": "0k",
+    "setup": "Single Target Strike Spells",
+    "placeId": "Coryms-Port-Hope"
+  },
+  {
+    "group": "Druid",
+    "level": 13,
+    "name": "Tarantulas Port Hope",
+    "rawExp": "60k",
+    "loot": "-10k",
+    "setup": "Single Target Strike Spells"
+  },
+  {
+    "group": "Druid",
+    "level": 8,
+    "name": "Stonerefiners (Stealth Ring)",
+    "rawExp": "135k",
+    "loot": "40k",
+    "setup": "Single Target Strike Spells",
+    "placeId": "Stonerefiner-Cave-EDMSRPEK"
+  },
+  {
+    "group": "Druid",
+    "level": 8,
+    "name": "Minotaurs Darashia (Stealth Ring)",
+    "rawExp": "95k",
+    "loot": "-10k",
+    "setup": "Single Target Strike Spells"
+  },
+  {
+    "group": "Druid",
+    "level": 13,
+    "name": "Cyclops Mistrock",
+    "rawExp": "75k",
+    "loot": "15k",
+    "setup": "Single Target Strike Spells",
+    "placeId": "Mistrock-Cyclops-EK"
+  },
+  {
+    "group": "Druid",
+    "level": 15,
+    "name": "Elves Yalahar",
+    "rawExp": "80k",
+    "loot": "150k",
+    "setup": "Single Target Strike Spells",
+    "placeId": "Elves-Yalahar"
+  },
+  {
+    "group": "Druid",
+    "level": 20,
+    "name": "Mutated Humans Yalahar",
+    "rawExp": "120k",
+    "loot": "-5k",
+    "setup": "Single Target Strike Spells",
+    "placeId": "Mutated-Human-Yalahar-RPEDMS"
+  },
+  {
+    "group": "Druid",
+    "level": 28,
+    "name": "Upper Spike",
+    "rawExp": "300k",
+    "loot": "250k",
+    "setup": "Thunderstorm, GFB, Avalanche"
+  },
+  {
+    "group": "Druid",
+    "level": 28,
+    "name": "Gargoyle Cave Meriana",
+    "rawExp": "220k",
+    "loot": "300k",
+    "setup": "Thunderstorm, GFB",
+    "placeId": "Meriana-Gargoyle-Cave-EDMSRP"
+  },
+  {
+    "group": "Druid",
+    "level": 30,
+    "name": "Chor",
+    "rawExp": "290k",
+    "loot": "-20k",
+    "setup": "GFB"
+  },
+  {
+    "group": "Druid",
+    "level": 30,
+    "name": "Coryms Port Hope (AOE)",
+    "rawExp": "260k",
+    "loot": "200k",
+    "setup": "GFB",
+    "placeId": "Coryms-Port-Hope"
+  },
+  {
+    "group": "Druid",
+    "level": 30,
+    "name": "Stonerefiners (AOE)",
+    "rawExp": "270k",
+    "loot": "240k",
+    "setup": "Avalanche",
+    "placeId": "Stonerefiner-Cave-EDMSRPEK"
+  },
+  {
+    "group": "Druid",
+    "level": 30,
+    "name": "Mother of Scarabs Lair -3 (Mummy/Bonebeasts)",
+    "rawExp": "270k",
+    "loot": "300k",
+    "setup": "Avalanche",
+    "placeId": "Mother-of-Scarabs-Lair-EKEDRPMS"
+  },
+  {
+    "group": "Druid",
+    "level": 30,
+    "name": "Dryad Gardens",
+    "rawExp": "220k",
+    "loot": "400k",
+    "setup": "GFB"
+  },
+  {
+    "group": "Druid",
+    "level": 30,
+    "name": "Apes Banuta",
+    "rawExp": "210k",
+    "loot": "250k",
+    "setup": "Avalanche",
+    "placeId": "Banuta-Apes-1"
+  },
+  {
+    "group": "Druid",
+    "level": 30,
+    "name": "Laguna Islands",
+    "rawExp": "200k",
+    "loot": "400k",
+    "setup": "GFB",
+    "placeId": "Laguna-Blood-Crabs-EK"
+  },
+  {
+    "group": "Druid",
+    "level": 50,
+    "name": "Mother of Scarabs Lair -5 (Ancient Scarabs)",
+    "rawExp": "650k",
+    "loot": "200k",
+    "setup": "Strong Ice Wave + GFB",
+    "placeId": "Mother-of-Scarabs-Lair-EKEDRPMS"
+  },
+  {
+    "group": "Druid",
+    "level": 50,
+    "name": "Nibelor Crystal Spiders",
+    "rawExp": "450k",
+    "loot": "-10k",
+    "setup": "Thunderstorm"
+  },
+  {
+    "group": "Druid",
+    "level": 50,
+    "name": "Peninsula Tomb",
+    "rawExp": "400k",
+    "loot": "30k",
+    "setup": "Strong Ice Wave + Avalanche"
+  },
+  {
+    "group": "Druid",
+    "level": 50,
+    "name": "Lion's Rock",
+    "rawExp": "550k",
+    "loot": "0k",
+    "setup": "Strong Ice Wave + Avalanche + GFB",
+    "placeId": "Lions-Rock-EK"
+  },
+  {
+    "group": "Druid",
+    "level": 50,
+    "name": "Water Elementals Port Hope",
+    "rawExp": "400k",
+    "loot": "-50k",
+    "setup": "Thunderstorm",
+    "placeId": "Water-Elementals-Port-Hope-EDMS"
+  },
+  {
+    "group": "Druid",
+    "level": 50,
+    "name": "Haunted Treelings Vengoth",
+    "rawExp": "400k",
+    "loot": "50k",
+    "setup": "Strong Ice Wave + Avalanche"
+  },
+  {
+    "group": "Druid",
+    "level": 50,
+    "name": "Yalahar Cults",
+    "rawExp": "290k",
+    "loot": "400k",
+    "setup": "Thunderstorm"
+  },
+  {
+    "group": "Druid",
+    "level": 50,
+    "name": "Middle Spike (Hard!)",
+    "rawExp": "750k",
+    "loot": "150k",
+    "setup": "Strong Ice Wave + GFB"
+  },
+  {
+    "group": "Druid",
+    "level": 50,
+    "name": "Liberty Bay Wyrms",
+    "rawExp": "550k",
+    "loot": "-125k",
+    "setup": "Strong Ice Wave + SD",
+    "placeId": "Wyrms-Liberty-Bay-EDMSRPEK"
+  },
+  {
+    "group": "Druid",
+    "level": 70,
+    "name": "Krailos Ogres Surface",
+    "rawExp": "530k",
+    "loot": "300k",
+    "setup": "Thunderstorm"
+  },
+  {
+    "group": "Druid",
+    "level": 80,
+    "name": "Issavi Surface (SD)",
+    "rawExp": "830k",
+    "loot": "-200k",
+    "setup": "SD"
+  },
+  {
+    "group": "Druid",
+    "level": 100,
+    "name": "Muggy Plains",
+    "setup": "Strong Ice Wave + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 100,
+    "name": "Feyrist Surface",
+    "setup": "Strong Ice Wave + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 80,
+    "name": "Giant Spiders Port Hope",
+    "rawExp": "600k",
+    "loot": "20k",
+    "setup": "Strong Ice Wave + GFB"
+  },
+  {
+    "group": "Druid",
+    "level": 80,
+    "name": "Hive Surface",
+    "rawExp": "550k",
+    "loot": "500k",
+    "setup": "Strong Ice Wave + GFB",
+    "placeId": "Hive-Surface-EK"
+  },
+  {
+    "group": "Druid",
+    "level": 100,
+    "name": "Ravenous Lava Lurkers",
+    "setup": "Forked Thorns + Forked Glacier",
+    "placeId": "Lava-Lurkers-MSEDRP"
+  },
+  {
+    "group": "Druid",
+    "level": 100,
+    "name": "Sunken Quarter",
+    "setup": "Forked Thorns + Stoneshower",
+    "placeId": "Yalahar-Sunken-Quarter-MSEDEK"
+  },
+  {
+    "group": "Druid",
+    "level": 100,
+    "name": "Quaras Liberty Bay",
+    "setup": "Forked Thorns + Stoneshower"
+  },
+  {
+    "group": "Druid",
+    "level": 100,
+    "name": "Grimvale -4",
+    "setup": "Strong Ice Wave + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 100,
+    "name": "Souleater Mountain",
+    "rawExp": "1.0kk",
+    "loot": "100k",
+    "setup": "GFB"
+  },
+  {
+    "group": "Druid",
+    "level": 100,
+    "name": "Old Masonry (Death portal)",
+    "setup": "Strong Ice Wave + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 100,
+    "name": "Dragon Lords Fenrock",
+    "setup": "Strong Ice Wave + Forked Glacier",
+    "placeId": "Fenrock-Dragon-Lords-EKRP"
+  },
+  {
+    "group": "Druid",
+    "level": 100,
+    "name": "Edron Vampire Crypt",
+    "setup": "Strong Ice Wave + Forked Glacier",
+    "placeId": "Edron-Vampires"
+  },
+  {
+    "group": "Druid",
+    "level": 100,
+    "name": "Dragon Lords POI",
+    "setup": "Strong Ice Wave + Forked Glacier",
+    "placeId": "POI-Dragon-Lords-RP"
+  },
+  {
+    "group": "Druid",
+    "level": 100,
+    "name": "Putrid Mummy",
+    "setup": "Strong Ice Wave + Forked Glacier",
+    "placeId": "Putrid-Mummies-EDMSRP"
+  },
+  {
+    "group": "Druid",
+    "level": 80,
+    "name": "Krailos Bug Cave",
+    "rawExp": "600k",
+    "loot": "300k",
+    "setup": "GFB",
+    "placeId": "Krailos-Spiders-Cave"
+  },
+  {
+    "group": "Druid",
+    "level": 100,
+    "name": "Edron Were South",
+    "setup": "Forked Glacier + GFB",
+    "placeId": "Edron-Were-Mobs-MSEDRP"
+  },
+  {
+    "group": "Druid",
+    "level": 100,
+    "name": "Exotic Cave",
+    "setup": "Forked Glacier + GFB",
+    "placeId": "Exotic-Cave-EDEKRPMS"
+  },
+  {
+    "group": "Druid",
+    "level": 100,
+    "name": "Iksupan",
+    "setup": "Forked Thorns + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 100,
+    "name": "Holy Portal",
+    "setup": "Forked Thorns + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 100,
+    "name": "Lizard City",
+    "setup": "Strong Ice Wave + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 100,
+    "name": "Lizard Chosens",
+    "setup": "Strong Ice Wave + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 100,
+    "name": "Misguided",
+    "setup": "Strong Ice Wave + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 100,
+    "name": "Orc Cults",
+    "setup": "Forked Thorns + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 130,
+    "name": "Brimstone Bugs WOTE",
+    "setup": "Forked Glacier + GFB"
+  },
+  {
+    "group": "Druid",
+    "level": 100,
+    "name": "Carlin Cults",
+    "setup": "Forked Thorns + Forked Glacier",
+    "placeId": "Cults-Carlin-ED-EK"
+  },
+  {
+    "group": "Druid",
+    "level": 100,
+    "name": "Edron Old Fortress -2 & -3 (Hero)",
+    "setup": "Forked Thorns + Forked Glacier",
+    "placeId": "Old-Fortress-Hero-Cave-EDMSRP"
+  },
+  {
+    "group": "Druid",
+    "level": 130,
+    "name": "Elder Wyrms Drefia",
+    "setup": "Strong Ice Wave + Forked Glacier",
+    "placeId": "Drefia-Wyrms-Lair"
+  },
+  {
+    "group": "Druid",
+    "level": 130,
+    "name": "Behemoths Forbidden Lands",
+    "setup": "Strong Ice Wave + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 130,
+    "name": "Behemoths Cyclopolis",
+    "setup": "Strong Ice Wave + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 130,
+    "name": "Glooth Bandits",
+    "setup": "Strong Ice Wave + Forked Glacier",
+    "placeId": "Glooth-Bandits-East-EDMSRP"
+  },
+  {
+    "group": "Druid",
+    "level": 130,
+    "name": "Barkless",
+    "setup": "Forked Thorns + Forked Glacier",
+    "placeId": "Barkless-ED-EK"
+  },
+  {
+    "group": "Druid",
+    "level": 130,
+    "name": "Otherworld (Kazordoon)",
+    "setup": "Forked Thorns + Stoneshower",
+    "placeId": "Kazordoon-Mini-Otherworld"
+  },
+  {
+    "group": "Druid",
+    "level": 130,
+    "name": "Okolnir",
+    "setup": "Forked Thorns + Stoneshower"
+  },
+  {
+    "group": "Druid",
+    "level": 150,
+    "name": "Otherworld (Edron)",
+    "setup": "Forked Thorns + Forked Glacier",
+    "placeId": "Edron-Mini-Otherworld"
+  },
+  {
+    "group": "Druid",
+    "level": 150,
+    "name": "Oramond West (No Quara Raid)",
+    "setup": "Strong Ice Wave + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 150,
+    "name": "Oramond West (Quara Raid)",
+    "rawExp": "2.0kk",
+    "loot": "-100k",
+    "setup": "Thunderstorm"
+  },
+  {
+    "group": "Druid",
+    "level": 150,
+    "name": "Deeplings Library",
+    "setup": "Forked Thorns + Thunderstorm"
+  },
+  {
+    "group": "Druid",
+    "level": 150,
+    "name": "Oramond Minotaur South Plains",
+    "setup": "Forked Glacier + Avalanche"
+  },
+  {
+    "group": "Druid",
+    "level": 150,
+    "name": "Dark Faun Cave Feyrist",
+    "setup": "Forked Glacier + Thunderstorm"
+  },
+  {
+    "group": "Druid",
+    "level": 150,
+    "name": "Mini Roshamuul",
+    "setup": "Strong Ice Wave + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 150,
+    "name": "Pirats",
+    "setup": "Forked Thorns + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 200,
+    "name": "Rattica -3",
+    "setup": "Forked Thorns + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 300,
+    "name": "Rattica -7",
+    "setup": "Forked Thorns + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 300,
+    "name": "Greed Dimension",
+    "setup": "Strong Ice Wave + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 250,
+    "name": "Yalahar Grim Reapers",
+    "setup": "Thunderstorm",
+    "placeId": "Yalahar-Grim-Reapers-EDMSRP"
+  },
+  {
+    "group": "Druid",
+    "level": 200,
+    "name": "Werehyaenas North",
+    "setup": "Strong Ice Wave + Forked Glacier",
+    "placeId": "Werehyenna-North-RP"
+  },
+  {
+    "group": "Druid",
+    "level": 200,
+    "name": "Hive Stage 3",
+    "setup": "Strong Ice Wave + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 200,
+    "name": "Crumbling Caverns",
+    "setup": "Forked Thorns + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 200,
+    "name": "Seacrest Serpents",
+    "setup": "Forked Thorns + Thunderstorm"
+  },
+  {
+    "group": "Druid",
+    "level": 250,
+    "name": "Diremaw Task Area",
+    "setup": "Forked Thorns + Forked Glacier",
+    "placeId": "Diremaw-Task-Area-EKRP"
+  },
+  {
+    "group": "Druid",
+    "level": 200,
+    "name": "Book World: Chapter II",
+    "setup": "Forked Thorns + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 250,
+    "name": "Desert Dungeon",
+    "setup": "Forked Thorns + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 250,
+    "name": "Book World: Chapter III",
+    "setup": "Forked Thorns + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 250,
+    "name": "Book World: Chapter IV",
+    "setup": "Forked Thorns + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 250,
+    "name": "Carnivora's Rocks",
+    "setup": "Forked Thorns + Forked Glacier",
+    "placeId": "Carnivoras"
+  },
+  {
+    "group": "Druid",
+    "level": 250,
+    "name": "Lower Spike",
+    "setup": "Strong Ice Wave + Forked Glacier",
+    "placeId": "Spike-8-EDMSRP"
+  },
+  {
+    "group": "Druid",
+    "level": 250,
+    "name": "Draken Walls",
+    "setup": "Strong Ice Wave + Forked Glacier",
+    "placeId": "Zaoan-Draken-Walls-EK-ED"
+  },
+  {
+    "group": "Druid",
+    "level": 300,
+    "name": "Werehyaenas South",
+    "setup": "Strong Ice Wave + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 300,
+    "name": "Asura Palace",
+    "setup": "Forked Glacier + Thunderstorm",
+    "placeId": "Asura-Palace-RPEK"
+  },
+  {
+    "group": "Druid",
+    "level": 300,
+    "name": "Asura Mirror",
+    "setup": "Forked Glacier + Thunderstorm",
+    "placeId": "Asura-Mirror-RPEK"
+  },
+  {
+    "group": "Druid",
+    "level": 300,
+    "name": "Candia Nibblemaws",
+    "setup": "Forked Thorns + Forked Glacier",
+    "placeId": "Candia-Mines-2-RP"
+  },
+  {
+    "group": "Druid",
+    "level": 300,
+    "name": "Burster Spectres",
+    "setup": "Forked Thorns + GFB",
+    "placeId": "Burster-Spectres"
+  },
+  {
+    "group": "Druid",
+    "level": 300,
+    "name": "Oramond Wildlife Raid",
+    "setup": "Forked Glacier + GFB",
+    "placeId": "Wild-Life-Oramond-EDMSRP"
+  },
+  {
+    "group": "Druid",
+    "level": 300,
+    "name": "Gazer Spectre",
+    "setup": "Forked Thorns + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 300,
+    "name": "Werelions",
+    "setup": "Strong Ice Wave + Forked Glacier",
+    "placeId": "Werelions-1-RPEK"
+  },
+  {
+    "group": "Druid",
+    "level": 300,
+    "name": "Winter Court",
+    "setup": "Forked Thorns + GFB",
+    "placeId": "Winter-Dream-Court-MS"
+  },
+  {
+    "group": "Druid",
+    "level": 300,
+    "name": "Summer Court",
+    "setup": "Forked Thorns + Forked Glacier",
+    "placeId": "Summer-Court-ED"
+  },
+  {
+    "group": "Druid",
+    "level": 300,
+    "name": "Oramond Fury",
+    "setup": "Strong Ice Wave + Forked Glacier",
+    "placeId": "Oramond-Fury-EDMS"
+  },
+  {
+    "group": "Druid",
+    "level": 300,
+    "name": "Ripper Spectres",
+    "setup": "Strong Ice Wave + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 300,
+    "name": "Warzone 4",
+    "setup": "Forked Glacier + GFB",
+    "placeId": "Warzone-4"
+  },
+  {
+    "group": "Druid",
+    "level": 300,
+    "name": "Warzone 5",
+    "setup": "Forked Thorns + Forked Glacier",
+    "placeId": "Warzone-5-EKRP"
+  },
+  {
+    "group": "Druid",
+    "level": 300,
+    "name": "Warzone 6",
+    "setup": "Forked Thorns + Forked Glacier",
+    "placeId": "Warzone-6-EDMSRP"
+  },
+  {
+    "group": "Druid",
+    "level": 300,
+    "name": "Weretigers -1",
+    "setup": "Forked Thorns + Stoneshower",
+    "placeId": "Oskayaat-Weretigers"
+  },
+  {
+    "group": "Druid",
+    "level": 300,
+    "name": "Weretigers -2",
+    "setup": "Forked Thorns + Stoneshower",
+    "placeId": "Oskayaat-Weretigers"
+  },
+  {
+    "group": "Druid",
+    "level": 300,
+    "name": "Werecrocodiles -1",
+    "setup": "Forked Thorns + Forked Glacier",
+    "placeId": "Werecrocodiles-EK"
+  },
+  {
+    "group": "Druid",
+    "level": 300,
+    "name": "Iksupan Last Stand",
+    "setup": "Forked Thorns + Forked Glacier",
+    "placeId": "Iksupan-Last-Stand"
+  },
+  {
+    "group": "Druid",
+    "level": 300,
+    "name": "Iksupan Occupied Sanctuary",
+    "setup": "Forked Thorns + Forked Glacier",
+    "placeId": "Iskupan-Occupied-Sanctuary-EDMS"
+  },
+  {
+    "group": "Druid",
+    "level": 300,
+    "name": "Marapur Nagas",
+    "setup": "Forked Thorns + Forked Glacier",
+    "placeId": "Marapur-Nagas-4VOC"
+  },
+  {
+    "group": "Druid",
+    "level": 300,
+    "name": "Marapur Turtles",
+    "setup": "Forked Thorns + Stoneshower",
+    "placeId": "Marapur-Turtles-EKRP"
+  },
+  {
+    "group": "Druid",
+    "level": 300,
+    "name": "Crypt Warriors",
+    "setup": "Forked Thorns + Forked Glacier",
+    "placeId": "Crypt-Warriors-Yselda-EDMSRP"
+  },
+  {
+    "group": "Druid",
+    "level": 400,
+    "name": "Cobras",
+    "setup": "Forked Glacier + Avalanche",
+    "placeId": "Cobra-Bastion-4VOC"
+  },
+  {
+    "group": "Druid",
+    "level": 400,
+    "name": "Oramond Catacombs",
+    "setup": "Forked Glacier + GFB",
+    "placeId": "Golems-Catacombs-EDMSRP"
+  },
+  {
+    "group": "Druid",
+    "level": 400,
+    "name": "Falcons",
+    "setup": "Forked Thorns + Forked Glacier",
+    "placeId": "Falcon-EK-ED"
+  },
+  {
+    "group": "Druid",
+    "level": 400,
+    "name": "Deathlings",
+    "setup": "Forked Thorns + Stoneshower",
+    "placeId": "Deathlings-ED-EK"
+  },
+  {
+    "group": "Druid",
+    "level": 400,
+    "name": "Buried Cathedral -8",
+    "setup": "Forked Thorns + GFB",
+    "placeId": "Buried-Cathedral-EDMS"
+  },
+  {
+    "group": "Druid",
+    "level": 400,
+    "name": "Otherworld",
+    "setup": "Forked Thorns + Stoneshower"
+  },
+  {
+    "group": "Druid",
+    "level": 500,
+    "name": "Issavi Sphinx & Crypt Wardens",
+    "setup": "Forked Thorns + Forked Glacier",
+    "placeId": "Sphinx-Issavi-ED-EK"
+  },
+  {
+    "group": "Druid",
+    "level": 400,
+    "name": "Warzone 1",
+    "setup": "Forked Glacier + GFB"
+  },
+  {
+    "group": "Druid",
+    "level": 500,
+    "name": "Warzone 2",
+    "setup": "Forked Glacier + Avalanche",
+    "placeId": "Warzone-2"
+  },
+  {
+    "group": "Druid",
+    "level": 500,
+    "name": "Upper Roshamuul",
+    "setup": "Forked Glacier + Thunderstorm",
+    "placeId": "Upper-Roshamuul-RP"
+  },
+  {
+    "group": "Druid",
+    "level": 500,
+    "name": "Issavi Sewers",
+    "setup": "Forked Thorns + Forked Glacier",
+    "placeId": "Issavi-Sewers"
+  },
+  {
+    "group": "Druid",
+    "level": 500,
+    "name": "Issavi Puzzle",
+    "setup": "Forked Thorns + Forked Glacier",
+    "placeId": "Issavi-Puzzle-Chambers-EKED"
+  },
+  {
+    "group": "Druid",
+    "level": 500,
+    "name": "Warzone 3",
+    "setup": "Forked Glacier + Thunderstorm",
+    "placeId": "Warzone-3-EK"
+  },
+  {
+    "group": "Druid",
+    "level": 500,
+    "name": "Girtablilu",
+    "setup": "Forked Thorns + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 500,
+    "name": "Carnisylvans",
+    "setup": "Forked Thorns + Forked Glacier",
+    "placeId": "Carnisylvans-EK"
+  },
+  {
+    "group": "Druid",
+    "level": 500,
+    "name": "Bashmu",
+    "setup": "Forked Thorns + Forked Glacier",
+    "placeId": "Bashmu-EDMS"
+  },
+  {
+    "group": "Druid",
+    "level": 500,
+    "name": "Azzilon Castle",
+    "setup": "Forked Thorns + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 500,
+    "name": "Deep Desert",
+    "setup": "Forked Thorns + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 500,
+    "name": "Floating Savants MOTA",
+    "setup": "Forked Thorns + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 500,
+    "name": "Issavi Goannas",
+    "setup": "Forked Thorns + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 500,
+    "name": "Issavi Ogre Mountain",
+    "setup": "Strong Ice Wave + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 500,
+    "name": "Usurpers",
+    "setup": "Forked Thorns + Forked Glacier",
+    "placeId": "East-Bounac"
+  },
+  {
+    "group": "Druid",
+    "level": 500,
+    "name": "Nimmersatt's Bottom Floor (-7)",
+    "setup": "Forked Thorns + Forked Glacier",
+    "placeId": "Nimmersatts-Breeding-Ground-4VOC"
+  },
+  {
+    "group": "Druid",
+    "level": 500,
+    "name": "Nimmersatt's Boss Floor (-6)",
+    "setup": "Forked Thorns + Forked Glacier",
+    "placeId": "Nimmersatts-Breeding-Ground-4VOC"
+  },
+  {
+    "group": "Druid",
+    "level": 500,
+    "name": "Norcferatu Fortress",
+    "setup": "Forked Thorns + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 600,
+    "name": "Norcferatu Dungeons West",
+    "setup": "Forked Thorns + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 600,
+    "name": "Norcferatu Dungeons East",
+    "setup": "Forked Thorns + Forked Glacier",
+    "placeId": "Norcferatu-East"
+  },
+  {
+    "group": "Druid",
+    "level": 600,
+    "name": "Barren Drift",
+    "setup": "Forked Thorns + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 600,
+    "name": "Azzilon Catacombs",
+    "setup": "Forked Thorns + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 600,
+    "name": "Bulltaur Lair",
+    "setup": "Forked Thorns + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 600,
+    "name": "Ingol Surface",
+    "setup": "Forked Thorns + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 600,
+    "name": "Ingol -1",
+    "setup": "Forked Thorns + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 600,
+    "name": "Ingol -2",
+    "setup": "Forked Thorns + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 600,
+    "name": "Warzone 7",
+    "setup": "Forked Thorns + Forked Glacier",
+    "placeId": "Antrum-of-the-Fallen-WZ7"
+  },
+  {
+    "group": "Druid",
+    "level": 600,
+    "name": "Warzone 8",
+    "setup": "Forked Thorns + Forked Glacier",
+    "placeId": "Warzone-8-EK"
+  },
+  {
+    "group": "Druid",
+    "level": 600,
+    "name": "Warzone 9",
+    "setup": "Forked Thorns + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 600,
+    "name": "Feru Undead Dragons",
+    "setup": "Forked Glacier + Thunderstorm"
+  },
+  {
+    "group": "Druid",
+    "level": 600,
+    "name": "Feru Mazoran",
+    "setup": "Forked Glacier + Avalanche"
+  },
+  {
+    "group": "Druid",
+    "level": 600,
+    "name": "Feru Juggernauts",
+    "setup": "Forked Glacier + Thunderstorm"
+  },
+  {
+    "group": "Druid",
+    "level": 700,
+    "name": "Onyx Massif",
+    "setup": "Forked Thorns + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 700,
+    "name": "Darkfire Gorge",
+    "setup": "Forked Thorns + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 800,
+    "name": "Ingol -3",
+    "setup": "Forked Glacier + Avalanche"
+  },
+  {
+    "group": "Druid",
+    "level": 800,
+    "name": "Bloodfire Gorge",
+    "setup": "Forked Thorns + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 800,
+    "name": "Podzilla Quaras",
+    "setup": "Forked Thorns + Stoneshower",
+    "placeId": "Podzilla-Quara-EDMSRP"
+  },
+  {
+    "group": "Druid",
+    "level": 800,
+    "name": "True Asuras",
+    "setup": "Forked Thorns + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 500,
+    "name": "Asura Citadel",
+    "setup": "Forked Thorns + Forked Glacier"
+  },
+  {
+    "group": "Druid",
+    "level": 1000,
+    "name": "Forsaken Crypt",
+    "setup": "Forked Thorns + Forked Glacier"
+  },
+  {
+    "group": "Monk",
+    "level": 8,
+    "name": "Targuna Lizards",
+    "rawExp": "50k",
+    "loot": "50k",
+    "setup": "Energy"
+  },
+  {
+    "group": "Monk",
+    "level": 10,
+    "name": "Targuna Pirates",
+    "rawExp": "60k",
+    "loot": "35k",
+    "setup": "Energy"
+  },
+  {
+    "group": "Monk",
+    "level": 12,
+    "name": "Targuna Infernoids",
+    "rawExp": "80k",
+    "loot": "35k",
+    "setup": "Energy"
+  },
+  {
+    "group": "Monk",
+    "level": 8,
+    "name": "Swamp Trolls Port Hope/Venore",
+    "rawExp": "30k",
+    "loot": "50k",
+    "setup": "Energy",
+    "placeId": "Port-Hope-Swamp-Trolls"
+  },
+  {
+    "group": "Monk",
+    "level": 14,
+    "name": "Edron Forgotten Tomb",
+    "rawExp": "60k",
+    "loot": "100k",
+    "setup": "Energy"
+  },
+  {
+    "group": "Monk",
+    "level": 14,
+    "name": "Amazon Camp",
+    "rawExp": "30k",
+    "loot": "80k",
+    "setup": "Energy",
+    "placeId": "Amazon-Camp"
+  },
+  {
+    "group": "Monk",
+    "level": 15,
+    "name": "Minotaurs Darashia (Stealth Ring)",
+    "rawExp": "80k",
+    "loot": "-20k",
+    "setup": "Earth"
+  },
+  {
+    "group": "Monk",
+    "level": 15,
+    "name": "Elves Yalahar",
+    "rawExp": "50k",
+    "loot": "100k",
+    "setup": "Earth",
+    "placeId": "Elves-Yalahar"
+  },
+  {
+    "group": "Monk",
+    "level": 20,
+    "name": "Stonerefiners (Stealth Ring)",
+    "rawExp": "140k",
+    "loot": "50k",
+    "setup": "Energy",
+    "placeId": "Stonerefiner-Cave-EDMSRPEK"
+  },
+  {
+    "group": "Monk",
+    "level": 20,
+    "name": "Mutated Humans Alchemist",
+    "rawExp": "80k",
+    "loot": "20k",
+    "setup": "Energy"
+  },
+  {
+    "group": "Monk",
+    "level": 30,
+    "name": "Chor (Runes)",
+    "rawExp": "200k",
+    "loot": "-25k",
+    "setup": "Physical"
+  },
+  {
+    "group": "Monk",
+    "level": 30,
+    "name": "Coryms Port Hope (Runes)",
+    "rawExp": "180k",
+    "loot": "0k",
+    "setup": "Physical",
+    "placeId": "Coryms-Port-Hope"
+  },
+  {
+    "group": "Monk",
+    "level": 30,
+    "name": "Upper Spike (Runes)",
+    "rawExp": "220k",
+    "loot": "50k",
+    "setup": "Physical"
+  },
+  {
+    "group": "Monk",
+    "level": 35,
+    "name": "Mother of Scarabs Lair -3",
+    "rawExp": "190k",
+    "loot": "200k",
+    "setup": "Physical",
+    "placeId": "Mother-of-Scarabs-Lair-EKEDRPMS"
+  },
+  {
+    "group": "Monk",
+    "level": 35,
+    "name": "Meriana Gargoyle Cave",
+    "rawExp": "160k",
+    "loot": "300k",
+    "setup": "Physical",
+    "placeId": "Meriana-Gargoyle-Cave-EDMSRP"
+  },
+  {
+    "group": "Monk",
+    "level": 35,
+    "name": "Laguna Blood Crabs",
+    "rawExp": "160k",
+    "loot": "350k",
+    "setup": "Physical",
+    "placeId": "Laguna-Blood-Crabs-EK"
+  },
+  {
+    "group": "Monk",
+    "level": 50,
+    "name": "Wyrms Liberty Bay",
+    "rawExp": "420k",
+    "loot": "0k",
+    "setup": "Physical",
+    "placeId": "Wyrms-Liberty-Bay-EDMSRPEK"
+  },
+  {
+    "group": "Monk",
+    "level": 50,
+    "name": "Lion's Rock",
+    "rawExp": "375k",
+    "loot": "0k",
+    "setup": "Physical",
+    "placeId": "Lions-Rock-EK"
+  },
+  {
+    "group": "Monk",
+    "level": 50,
+    "name": "Edron Bonebeasts",
+    "rawExp": "375k",
+    "loot": "-50k",
+    "setup": "Physical",
+    "placeId": "Hero-Cave-Bonebeast"
+  },
+  {
+    "group": "Monk",
+    "level": 50,
+    "name": "Vengoth Haunted Treelings",
+    "rawExp": "320k",
+    "loot": "-80k",
+    "setup": "Physical"
+  },
+  {
+    "group": "Monk",
+    "level": 50,
+    "name": "Kha'Zeel Ancient Scarabs",
+    "rawExp": "300k",
+    "loot": "0k",
+    "setup": "Physical",
+    "placeId": "Khazeel-Scarab-Lair"
+  },
+  {
+    "group": "Monk",
+    "level": 60,
+    "name": "Water Elementals South Port Hope",
+    "rawExp": "650k",
+    "loot": "200k",
+    "setup": "Energy",
+    "placeId": "Water-Elementals-Port-Hope-EDMS"
+  },
+  {
+    "group": "Monk",
+    "level": 60,
+    "name": "Water Elementals West Port Hope",
+    "rawExp": "440k",
+    "loot": "20k",
+    "setup": "Energy",
+    "placeId": "Water-Elementals-Port-Hope-EDMS"
+  },
+  {
+    "group": "Monk",
+    "level": 60,
+    "name": "Nibelor Crystal Spiders",
+    "rawExp": "440k",
+    "loot": "-30k",
+    "setup": "Energy"
+  },
+  {
+    "group": "Monk",
+    "level": 70,
+    "name": "Nightmare Scions Krailos",
+    "setup": "Physical, Energy"
+  },
+  {
+    "group": "Monk",
+    "level": 70,
+    "name": "Quaras Liberty Bay",
+    "setup": "Energy"
+  },
+  {
+    "group": "Monk",
+    "level": 70,
+    "name": "Edron Vampire Crypts",
+    "setup": "Physical",
+    "placeId": "Edron-Vampires"
+  },
+  {
+    "group": "Monk",
+    "level": 70,
+    "name": "Iksupan Entrance",
+    "setup": "Energy"
+  },
+  {
+    "group": "Monk",
+    "level": 70,
+    "name": "Mother of Scarabs Lair",
+    "setup": "Physical",
+    "placeId": "Mother-of-Scarabs-Lair-EKEDRPMS"
+  },
+  {
+    "group": "Monk",
+    "level": 70,
+    "name": "Yalahar Bog Raiders Central",
+    "setup": "Energy",
+    "placeId": "Bog-Raiders"
+  },
+  {
+    "group": "Monk",
+    "level": 75,
+    "name": "Fenrock Dragon Lords",
+    "setup": "Physical",
+    "placeId": "Fenrock-Dragon-Lords-EKRP"
+  },
+  {
+    "group": "Monk",
+    "level": 75,
+    "name": "POI Dragon Lords",
+    "setup": "Physical",
+    "placeId": "POI-Dragon-Lords-RP"
+  },
+  {
+    "group": "Monk",
+    "level": 75,
+    "name": "Middle Spike",
+    "setup": "Physical"
+  },
+  {
+    "group": "Monk",
+    "level": 80,
+    "name": "Edron Old Fortress Heroes",
+    "setup": "Physical",
+    "placeId": "Old-Fortress-Hero-Cave-EDMSRP"
+  },
+  {
+    "group": "Monk",
+    "level": 80,
+    "name": "Carlin Cults",
+    "setup": "Physical",
+    "placeId": "Cults-Carlin-ED-EK"
+  },
+  {
+    "group": "Monk",
+    "level": 80,
+    "name": "Inner Hive Stage 2 (East)",
+    "setup": "Physical"
+  },
+  {
+    "group": "Monk",
+    "level": 80,
+    "name": "Yielothaxes",
+    "setup": "Physical",
+    "placeId": "Yielothax-Dimension"
+  },
+  {
+    "group": "Monk",
+    "level": 80,
+    "name": "Giant Spiders Task - Port Hope",
+    "setup": "Physical"
+  },
+  {
+    "group": "Monk",
+    "level": 90,
+    "name": "Oramond West",
+    "setup": "Energy"
+  },
+  {
+    "group": "Monk",
+    "level": 90,
+    "name": "Sunken Quarter",
+    "setup": "Energy",
+    "placeId": "Yalahar-Sunken-Quarter-MSEDEK"
+  },
+  {
+    "group": "Monk",
+    "level": 90,
+    "name": "Okolnir",
+    "setup": "Energy"
+  },
+  {
+    "group": "Monk",
+    "level": 90,
+    "name": "Souleater Mountain",
+    "setup": "Energy"
+  },
+  {
+    "group": "Monk",
+    "level": 90,
+    "name": "Orclops (Desecrated Glade)",
+    "setup": "Energy"
+  },
+  {
+    "group": "Monk",
+    "level": 90,
+    "name": "Dark Faun Cave",
+    "setup": "Energy"
+  },
+  {
+    "group": "Monk",
+    "level": 90,
+    "name": "Putrid Mummy",
+    "setup": "Energy",
+    "placeId": "Putrid-Mummies-EDMSRP"
+  },
+  {
+    "group": "Monk",
+    "level": 100,
+    "name": "Ravenous Lava Lurkers",
+    "setup": "Energy, Earth",
+    "placeId": "Lava-Lurkers-MSEDRP"
+  },
+  {
+    "group": "Monk",
+    "level": 100,
+    "name": "Exotic Cave",
+    "setup": "Physical",
+    "placeId": "Exotic-Cave-EDEKRPMS"
+  },
+  {
+    "group": "Monk",
+    "level": 100,
+    "name": "Edron Orc Cults",
+    "setup": "Earth"
+  },
+  {
+    "group": "Monk",
+    "level": 100,
+    "name": "Lizard Chosens",
+    "setup": "Physical, Energy"
+  },
+  {
+    "group": "Monk",
+    "level": 100,
+    "name": "Mini Roshamuul",
+    "setup": "Physical"
+  },
+  {
+    "group": "Monk",
+    "level": 100,
+    "name": "Replica Dungeon",
+    "setup": "Physical"
+  },
+  {
+    "group": "Monk",
+    "level": 130,
+    "name": "Barkless Elves Ab'Dendriel",
+    "setup": "Physical, Earth",
+    "placeId": "Barkless-ED-EK"
+  },
+  {
+    "group": "Monk",
+    "level": 130,
+    "name": "Deeplings Library",
+    "setup": "Energy"
+  },
+  {
+    "group": "Monk",
+    "level": 130,
+    "name": "Elder Wyrms Drefia",
+    "setup": "Physical",
+    "placeId": "Drefia-Wyrms-Lair"
+  },
+  {
+    "group": "Monk",
+    "level": 130,
+    "name": "Hydras Oramond",
+    "setup": "Energy",
+    "placeId": "Oramond-Hydras-EK"
+  },
+  {
+    "group": "Monk",
+    "level": 150,
+    "name": "Yalahar Grim Reapers",
+    "setup": "Energy",
+    "placeId": "Yalahar-Grim-Reapers-EDMSRP"
+  },
+  {
+    "group": "Monk",
+    "level": 150,
+    "name": "Glooth Tower",
+    "setup": "Energy",
+    "placeId": "Glooth-Tower"
+  },
+  {
+    "group": "Monk",
+    "level": 150,
+    "name": "Deeper Banuta -6",
+    "setup": "Energy",
+    "placeId": "Deeper-Banuta-6"
+  },
+  {
+    "group": "Monk",
+    "level": 150,
+    "name": "Otherworld (Kazordoon)",
+    "setup": "Earth",
+    "placeId": "Kazordoon-Mini-Otherworld"
+  },
+  {
+    "group": "Monk",
+    "level": 200,
+    "name": "Rattica -3",
+    "setup": "Physical, Earth"
+  },
+  {
+    "group": "Monk",
+    "level": 300,
+    "name": "Rattica -7",
+    "setup": "Physical, Earth"
+  },
+  {
+    "group": "Monk",
+    "level": 300,
+    "name": "Greed Dimension",
+    "setup": "Energy"
+  },
+  {
+    "group": "Monk",
+    "level": 175,
+    "name": "Brimstone Bugs WOTE",
+    "setup": "Energy"
+  },
+  {
+    "group": "Monk",
+    "level": 200,
+    "name": "Wildlife Raid (Active)",
+    "setup": "Physical",
+    "placeId": "Wild-Life-Oramond-EDMSRP"
+  },
+  {
+    "group": "Monk",
+    "level": 200,
+    "name": "Werehyaenas",
+    "setup": "Physical"
+  },
+  {
+    "group": "Monk",
+    "level": 200,
+    "name": "Medusa Tower",
+    "setup": "Physical, Energy",
+    "placeId": "Medusa-Tower-RP"
+  },
+  {
+    "group": "Monk",
+    "level": 200,
+    "name": "Seacrest Serpents",
+    "setup": "Physical, Energy"
+  },
+  {
+    "group": "Monk",
+    "level": 200,
+    "name": "Hive Stage 3",
+    "setup": "Physical"
+  },
+  {
+    "group": "Monk",
+    "level": 200,
+    "name": "Book World: Chapter II",
+    "setup": "Physical"
+  },
+  {
+    "group": "Monk",
+    "level": 200,
+    "name": "Draken Walls",
+    "setup": "Physical, Energy",
+    "placeId": "Zaoan-Draken-Walls-EK-ED"
+  },
+  {
+    "group": "Monk",
+    "level": 200,
+    "name": "Otherworld (Edron)",
+    "setup": "Earth",
+    "placeId": "Edron-Mini-Otherworld"
+  },
+  {
+    "group": "Monk",
+    "level": 220,
+    "name": "Book World: Chapter III",
+    "setup": "Physical, Earth, Energy"
+  },
+  {
+    "group": "Monk",
+    "level": 250,
+    "name": "Book World: Chapter IV",
+    "setup": "Earth"
+  },
+  {
+    "group": "Monk",
+    "level": 250,
+    "name": "Weretigers -1",
+    "setup": "Earth",
+    "placeId": "Oskayaat-Weretigers"
+  },
+  {
+    "group": "Monk",
+    "level": 250,
+    "name": "Candia Nibblemaws",
+    "setup": "Energy",
+    "placeId": "Candia-Mines-2-RP"
+  },
+  {
+    "group": "Monk",
+    "level": 250,
+    "name": "Asura Palace",
+    "setup": "Physical, Energy",
+    "placeId": "Asura-Palace-RPEK"
+  },
+  {
+    "group": "Monk",
+    "level": 250,
+    "name": "Lower Spike",
+    "setup": "Physical",
+    "placeId": "Spike-8-EDMSRP"
+  },
+  {
+    "group": "Monk",
+    "level": 250,
+    "name": "Deeper Banuta -8",
+    "setup": "Energy",
+    "placeId": "Deeper-Banuta-8-EKRP"
+  },
+  {
+    "group": "Monk",
+    "level": 250,
+    "name": "Carnivoras",
+    "setup": "Energy",
+    "placeId": "Carnivoras"
+  },
+  {
+    "group": "Monk",
+    "level": 250,
+    "name": "Pirats",
+    "setup": "Earth"
+  },
+  {
+    "group": "Monk",
+    "level": 270,
+    "name": "Asura Mirror",
+    "setup": "Energy",
+    "placeId": "Asura-Mirror-RPEK"
+  },
+  {
+    "group": "Monk",
+    "level": 270,
+    "name": "Warzone 5",
+    "setup": "Earth",
+    "placeId": "Warzone-5-EKRP"
+  },
+  {
+    "group": "Monk",
+    "level": 270,
+    "name": "Oramond Fury Dungeon",
+    "setup": "Energy",
+    "placeId": "Oramond-Fury-EDMS"
+  },
+  {
+    "group": "Monk",
+    "level": 270,
+    "name": "Werelions",
+    "setup": "Energy",
+    "placeId": "Werelions-1-RPEK"
+  },
+  {
+    "group": "Monk",
+    "level": 300,
+    "name": "Marapur Nagas",
+    "setup": "Earth",
+    "placeId": "Marapur-Nagas-4VOC"
+  },
+  {
+    "group": "Monk",
+    "level": 300,
+    "name": "Roshamuul Mines",
+    "setup": "Energy",
+    "placeId": "Roshamuul-Mines"
+  },
+  {
+    "group": "Monk",
+    "level": 300,
+    "name": "Winter Court",
+    "setup": "Earth",
+    "placeId": "Winter-Dream-Court-MS"
+  },
+  {
+    "group": "Monk",
+    "level": 300,
+    "name": "Summer Court",
+    "setup": "Earth",
+    "placeId": "Summer-Court-ED"
+  },
+  {
+    "group": "Monk",
+    "level": 300,
+    "name": "Oskayaat Weretigers -2",
+    "setup": "Earth",
+    "placeId": "Oskayaat-Weretigers"
+  },
+  {
+    "group": "Monk",
+    "level": 300,
+    "name": "Burster Spectres",
+    "setup": "Earth, Energy",
+    "placeId": "Burster-Spectres"
+  },
+  {
+    "group": "Monk",
+    "level": 300,
+    "name": "Oskayaat Werecrocodiles",
+    "setup": "Energy",
+    "placeId": "Werecrocodiles-EK"
+  },
+  {
+    "group": "Monk",
+    "level": 300,
+    "name": "Warzone 4",
+    "setup": "Physical",
+    "placeId": "Warzone-4"
+  },
+  {
+    "group": "Monk",
+    "level": 300,
+    "name": "Warzone 6",
+    "setup": "Energy",
+    "placeId": "Warzone-6-EDMSRP"
+  },
+  {
+    "group": "Monk",
+    "level": 300,
+    "name": "Lower Roshamuul",
+    "setup": "Physical",
+    "placeId": "Lower-Roshamuul-RP"
+  },
+  {
+    "group": "Monk",
+    "level": 300,
+    "name": "Gazer Spectre",
+    "setup": "Earth"
+  },
+  {
+    "group": "Monk",
+    "level": 300,
+    "name": "Marapur Turtles",
+    "setup": "Earth",
+    "placeId": "Marapur-Turtles-EKRP"
+  },
+  {
+    "group": "Monk",
+    "level": 300,
+    "name": "Otherworld",
+    "setup": "Earth"
+  },
+  {
+    "group": "Monk",
+    "level": 350,
+    "name": "Iksupan Occupied Sanctuary",
+    "setup": "Energy",
+    "placeId": "Iskupan-Occupied-Sanctuary-EDMS"
+  },
+  {
+    "group": "Monk",
+    "level": 350,
+    "name": "Buried Cathedral",
+    "setup": "Earth",
+    "placeId": "Buried-Cathedral-EDMS"
+  },
+  {
+    "group": "Monk",
+    "level": 350,
+    "name": "Iksupan Last Stand (Entrance)",
+    "setup": "Energy",
+    "placeId": "Iksupan-Last-Stand"
+  },
+  {
+    "group": "Monk",
+    "level": 400,
+    "name": "Marapur Nagas (Soulkamas)",
+    "setup": "Energy",
+    "placeId": "Marapur-Nagas-4VOC"
+  },
+  {
+    "group": "Monk",
+    "level": 400,
+    "name": "Cobra Bastion -1 (Basement)",
+    "setup": "Energy",
+    "placeId": "Cobra-Bastion-1"
+  },
+  {
+    "group": "Monk",
+    "level": 400,
+    "name": "Crypt Warriors",
+    "setup": "Energy",
+    "placeId": "Crypt-Warriors-Yselda-EDMSRP"
+  },
+  {
+    "group": "Monk",
+    "level": 400,
+    "name": "Upper Roshamuul",
+    "setup": "Energy",
+    "placeId": "Upper-Roshamuul-RP"
+  },
+  {
+    "group": "Monk",
+    "level": 400,
+    "name": "Falcons",
+    "setup": "Energy, Earth",
+    "placeId": "Falcon-EK-ED"
+  },
+  {
+    "group": "Monk",
+    "level": 400,
+    "name": "Deathlings",
+    "setup": "Energy, Earth",
+    "placeId": "Deathlings-ED-EK"
+  },
+  {
+    "group": "Monk",
+    "level": 400,
+    "name": "Azzilon Walls",
+    "setup": "Energy",
+    "placeId": "Azzilon-Walls"
+  },
+  {
+    "group": "Monk",
+    "level": 400,
+    "name": "Sphinx/Crypt Warden Issavi",
+    "setup": "Energy",
+    "placeId": "Sphinx-Issavi-ED-EK"
+  },
+  {
+    "group": "Monk",
+    "level": 400,
+    "name": "Roshamuul West",
+    "setup": "Physical",
+    "placeId": "West-Roshamuul-RP"
+  },
+  {
+    "group": "Monk",
+    "level": 400,
+    "name": "Oramond Catacombs",
+    "setup": "Physical",
+    "placeId": "Golems-Catacombs-EDMSRP"
+  },
+  {
+    "group": "Monk",
+    "level": 400,
+    "name": "Warzone 3",
+    "setup": "Energy",
+    "placeId": "Warzone-3-EK"
+  },
+  {
+    "group": "Monk",
+    "level": 400,
+    "name": "Floating Savants MOTA",
+    "setup": "Energy"
+  },
+  {
+    "group": "Monk",
+    "level": 400,
+    "name": "Oramond Hideout -1",
+    "setup": "Energy",
+    "placeId": "Oramond-Mountain-Hideout"
+  },
+  {
+    "group": "Monk",
+    "level": 400,
+    "name": "Warzone 1",
+    "setup": "Physical"
+  },
+  {
+    "group": "Monk",
+    "level": 450,
+    "name": "Azzilon Castle",
+    "setup": "Energy"
+  },
+  {
+    "group": "Monk",
+    "level": 500,
+    "name": "Cobra Bastion",
+    "setup": "Energy",
+    "placeId": "Cobra-Bastion-4VOC"
+  },
+  {
+    "group": "Monk",
+    "level": 500,
+    "name": "Issavi Goannas - Central Steppe",
+    "setup": "Energy"
+  },
+  {
+    "group": "Monk",
+    "level": 500,
+    "name": "Warzone 2",
+    "setup": "Physical, Energy",
+    "placeId": "Warzone-2"
+  },
+  {
+    "group": "Monk",
+    "level": 500,
+    "name": "Pumin Feru Seal",
+    "setup": "Energy"
+  },
+  {
+    "group": "Monk",
+    "level": 500,
+    "name": "Plague Feru Seal",
+    "setup": "Energy"
+  },
+  {
+    "group": "Monk",
+    "level": 500,
+    "name": "Girtablilu",
+    "setup": "Energy"
+  },
+  {
+    "group": "Monk",
+    "level": 500,
+    "name": "Bashmu",
+    "setup": "Energy",
+    "placeId": "Bashmu-EDMS"
+  },
+  {
+    "group": "Monk",
+    "level": 500,
+    "name": "Warzone 7",
+    "setup": "Energy",
+    "placeId": "Antrum-of-the-Fallen-WZ7"
+  },
+  {
+    "group": "Monk",
+    "level": 600,
+    "name": "Norcferatu Fortress",
+    "setup": "Earth"
+  },
+  {
+    "group": "Monk",
+    "level": 600,
+    "name": "Nimmersatt's Dragons -7 (Bottom Floor)",
+    "setup": "Earth",
+    "placeId": "Nimmersatts-Breeding-Ground-4VOC"
+  },
+  {
+    "group": "Monk",
+    "level": 600,
+    "name": "Roshamuul West",
+    "setup": "Physical",
+    "placeId": "West-Roshamuul-RP"
+  },
+  {
+    "group": "Monk",
+    "level": 600,
+    "name": "Upper Roshamuul",
+    "setup": "Physical",
+    "placeId": "Upper-Roshamuul-RP"
+  },
+  {
+    "group": "Monk",
+    "level": 600,
+    "name": "Nimmersatt's Dragons -6 (Boss Floor)",
+    "setup": "Earth",
+    "placeId": "Nimmersatts-Breeding-Ground-4VOC"
+  },
+  {
+    "group": "Monk",
+    "level": 600,
+    "name": "Feru Undead Dragon Seal",
+    "setup": "Physical"
+  },
+  {
+    "group": "Monk",
+    "level": 600,
+    "name": "Oramond Catacombs",
+    "setup": "Physical",
+    "placeId": "Golems-Catacombs-EDMSRP"
+  },
+  {
+    "group": "Monk",
+    "level": 600,
+    "name": "Feru Mazoran",
+    "setup": "Physical"
+  },
+  {
+    "group": "Monk",
+    "level": 600,
+    "name": "Flimsy Lost Souls Venore",
+    "setup": "Earth",
+    "placeId": "Flimsy-Lost-Souls-Venore"
+  },
+  {
+    "group": "Monk",
+    "level": 600,
+    "name": "Falcons (Sanguine)",
+    "setup": "Earth",
+    "placeId": "Falcon-EK-ED"
+  },
+  {
+    "group": "Monk",
+    "level": 600,
+    "name": "Feru DT Seal -1",
+    "setup": "Physical"
+  },
+  {
+    "group": "Monk",
+    "level": 600,
+    "name": "Buried Cathedral (Sanguine)",
+    "setup": "Earth",
+    "placeId": "Buried-Cathedral-EDMS"
+  },
+  {
+    "group": "Monk",
+    "level": 600,
+    "name": "Feru Way",
+    "setup": "Physical",
+    "placeId": "Feru-Way"
+  },
+  {
+    "group": "Monk",
+    "level": 600,
+    "name": "Winter Court (Sanguine)",
+    "setup": "Earth",
+    "placeId": "Winter-Dream-Court-MS"
+  },
+  {
+    "group": "Monk",
+    "level": 600,
+    "name": "Summer Court (Sanguine)",
+    "setup": "Earth",
+    "placeId": "Summer-Court-ED"
+  },
+  {
+    "group": "Monk",
+    "level": 600,
+    "name": "Flimsy Lost Souls Port Hope",
+    "setup": "Earth",
+    "placeId": "Flimsy-Mean-Lost-Souls-Port-Hope"
+  },
+  {
+    "group": "Monk",
+    "level": 600,
+    "name": "Feru DT Seal -2",
+    "setup": "Physical"
+  },
+  {
+    "group": "Monk",
+    "level": 600,
+    "name": "Issavi Puzzle",
+    "setup": "Earth",
+    "placeId": "Issavi-Puzzle-Chambers-EKED"
+  },
+  {
+    "group": "Monk",
+    "level": 600,
+    "name": "Prison -3",
+    "setup": "Physical",
+    "placeId": "Prison-3-4VOC"
+  },
+  {
+    "group": "Monk",
+    "level": 600,
+    "name": "Undead Dragon Feru Seal",
+    "setup": "Energy"
+  },
+  {
+    "group": "Monk",
+    "level": 600,
+    "name": "Infernatil Feru Seal",
+    "setup": "Energy",
+    "placeId": "Infernatil-Seal-RP"
+  },
+  {
+    "group": "Monk",
+    "level": 600,
+    "name": "Issavi Sewers",
+    "setup": "Earth",
+    "placeId": "Issavi-Sewers"
+  },
+  {
+    "group": "Monk",
+    "level": 600,
+    "name": "Juggernaut Feru Seal",
+    "setup": "Energy"
+  },
+  {
+    "group": "Monk",
+    "level": 600,
+    "name": "Warzone 8",
+    "setup": "Earth",
+    "placeId": "Warzone-8-EK"
+  },
+  {
+    "group": "Monk",
+    "level": 600,
+    "name": "Warzone 7",
+    "setup": "Physical",
+    "placeId": "Antrum-of-the-Fallen-WZ7"
+  },
+  {
+    "group": "Monk",
+    "level": 600,
+    "name": "Otherworld (Sanguine)",
+    "setup": "Earth"
+  },
+  {
+    "group": "Monk",
+    "level": 600,
+    "name": "Deep Desert (Darashia Skeletons)",
+    "setup": "Earth"
+  },
+  {
+    "group": "Monk",
+    "level": 600,
+    "name": "Warzone 9",
+    "setup": "Earth"
+  },
+  {
+    "group": "Monk",
+    "level": 700,
+    "name": "Norcferatu Dungeons East",
+    "setup": "Earth",
+    "placeId": "Norcferatu-East"
+  },
+  {
+    "group": "Monk",
+    "level": 700,
+    "name": "Norcferatu Dungeons West",
+    "setup": "Earth"
+  },
+  {
+    "group": "Monk",
+    "level": 700,
+    "name": "Onyx Massif",
+    "setup": "Energy"
+  },
+  {
+    "group": "Monk",
+    "level": 700,
+    "name": "Darkfire Gorge",
+    "setup": "Energy"
+  },
+  {
+    "group": "Monk",
+    "level": 800,
+    "name": "Raubritters Bloodfire Gorge",
+    "setup": "Physical"
+  },
+  {
+    "group": "Monk",
+    "level": 800,
+    "name": "Raubritters Ada Outskirts",
+    "setup": "Physical"
+  },
+  {
+    "group": "Monk",
+    "level": 800,
+    "name": "Bulltaurs -2",
+    "setup": "Earth"
+  },
+  {
+    "group": "Monk",
+    "level": 800,
+    "name": "Ingol Surface",
+    "setup": "Physical"
+  },
+  {
+    "group": "Monk",
+    "level": 800,
+    "name": "True Asuras",
+    "setup": "Physical, Energy, Earth"
+  },
+  {
+    "group": "Monk",
+    "level": 800,
+    "name": "Asura Citadel",
+    "setup": "Earth"
+  },
+  {
+    "group": "Monk",
+    "level": 800,
+    "name": "Azzilon Catacombs",
+    "setup": "Earth"
+  },
+  {
+    "group": "Monk",
+    "level": 800,
+    "name": "Ingol -3",
+    "setup": "Physical"
+  },
+  {
+    "group": "Monk",
+    "level": 1000,
+    "name": "Podzilla Quaras",
+    "setup": "Earth",
+    "placeId": "Podzilla-Quara-EDMSRP"
+  },
+  {
+    "group": "Monk",
+    "level": 1000,
+    "name": "Energy Library",
+    "setup": "Earth"
+  },
+  {
+    "group": "Monk",
+    "level": 1000,
+    "name": "Fire Library",
+    "setup": "Earth",
+    "placeId": "Fire-Library-4VOC"
+  },
+  {
+    "group": "Monk",
+    "level": 1000,
+    "name": "Ice Library",
+    "setup": "Earth",
+    "placeId": "Ice-Library-4VOC"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 8,
+    "name": "Rotworms Liberty Bay"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 8,
+    "name": "Cyclops Mistrock",
+    "placeId": "Mistrock-Cyclops-EK"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 14,
+    "name": "Tarantulas Port Hope"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 15,
+    "name": "Coryms Port Hope",
+    "placeId": "Coryms-Port-Hope"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 25,
+    "name": "Upper Spike"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 50,
+    "name": "Darashia Dragon Lords"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 50,
+    "name": "Old Fortress Heroes",
+    "placeId": "Old-Fortress-Hero-Cave-EDMSRP"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 50,
+    "name": "Mother of Scarabs Lair",
+    "placeId": "Mother-of-Scarabs-Lair-EKEDRPMS"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 50,
+    "name": "Middle Spike"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 50,
+    "name": "Edron Vampire Crypt",
+    "placeId": "Edron-Vampires"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 50,
+    "name": "Wyrms Liberty Bay",
+    "placeId": "Wyrms-Liberty-Bay-EDMSRPEK"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 60,
+    "name": "Nightmare Scions Krailos"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 60,
+    "name": "Carlin Cults",
+    "placeId": "Cults-Carlin-ED-EK"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 80,
+    "name": "Grimvale -4"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 80,
+    "name": "Edron Were South",
+    "placeId": "Edron-Were-Mobs-MSEDRP"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 80,
+    "name": "Inner Hive"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 100,
+    "name": "Deeper Banuta"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 100,
+    "name": "Draken Walls",
+    "placeId": "Zaoan-Draken-Walls-EK-ED"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 100,
+    "name": "Ravenous Lava Lurkers",
+    "placeId": "Lava-Lurkers-MSEDRP"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 100,
+    "name": "Werehyaenas"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 130,
+    "name": "Asura Palace",
+    "placeId": "Asura-Palace-RPEK"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 130,
+    "name": "Lower Roshamuul",
+    "placeId": "Lower-Roshamuul-RP"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 130,
+    "name": "Gazer Spectre"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 150,
+    "name": "Burster Spectre",
+    "placeId": "Burster-Spectres"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 150,
+    "name": "Ripper Spectres"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 300,
+    "name": "Greed Dimension"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 200,
+    "name": "Prison -1"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 200,
+    "name": "Oramond Catacombs",
+    "placeId": "Golems-Catacombs-EDMSRP"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 200,
+    "name": "Winter Court",
+    "placeId": "Winter-Dream-Court-MS"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 250,
+    "name": "Nightmare Isles",
+    "placeId": "Nightmare-Isles-DUO"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 250,
+    "name": "Summer Court",
+    "placeId": "Summer-Court-ED"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 250,
+    "name": "Asura Mirror",
+    "placeId": "Asura-Mirror-RPEK"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 250,
+    "name": "Roshamuul West",
+    "placeId": "West-Roshamuul-RP"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 250,
+    "name": "Venore Flimsies",
+    "placeId": "Flimsy-Lost-Souls-Venore"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 250,
+    "name": "Buried Cathedral -8",
+    "placeId": "Buried-Cathedral-EDMS"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 250,
+    "name": "Deathlings",
+    "placeId": "Deathlings-ED-EK"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 300,
+    "name": "Prison -3",
+    "placeId": "Prison-3-4VOC"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 300,
+    "name": "Falcons Eagle"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 300,
+    "name": "Cobras",
+    "placeId": "Cobra-Bastion-4VOC"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 400,
+    "name": "Issavi Goannas"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 400,
+    "name": "True Asuras"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 400,
+    "name": "Azzilon Castle"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 400,
+    "name": "Ingol"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 400,
+    "name": "Norcferatu Dungeons"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 500,
+    "name": "Secret Library"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 500,
+    "name": "Feru Seals"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 500,
+    "name": "Raubritters Bloodfire Gorge"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 600,
+    "name": "Soul War Areas"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 600,
+    "name": "Gnomprona",
+    "placeId": "Gnomprona-West"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 600,
+    "name": "Azzilon Catacombs"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 700,
+    "name": "Darkfire Gorge"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 800,
+    "name": "Red Gullet"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 800,
+    "name": "Rotten Blood"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 800,
+    "name": "Unhallowed Crypt"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 1000,
+    "name": "Radiant Ascendency"
+  },
+  {
+    "group": "Teamhunts",
+    "level": 1200,
+    "name": "Radiant Skyhold"
+  }
+]

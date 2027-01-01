@@ -1,8 +1,14 @@
 <button
   class="theme-btn"
   type="button"
-  [title]="currentTheme() === 'light' ? 'Switch to dark mode' : 'Switch to light mode'"
+  [title]="label()"
+  [attr.aria-label]="label()"
   (click)="toggleTheme()"
 >
-  {{ currentTheme() === 'light' ? '🌙' : '☀️' }}
+  <img
+    [src]="currentTheme() === 'light' ? '/icons/moon.webp' : '/icons/sun.webp'"
+    alt=""
+    width="22"
+    height="22"
+  />
 </button>

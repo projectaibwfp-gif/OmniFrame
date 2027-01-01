@@ -14,7 +14,6 @@ interface FansiteSection {
 @Component({
   selector: 'app-tibia-fansites',
   templateUrl: './tibia-fansites.component.html',
-  styleUrl: './tibia-fansites.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class TibiaFansitesComponent {
@@ -26,10 +25,12 @@ export class TibiaFansitesComponent {
   protected readonly labels = computed(() =>
     buildFansitesLabels(this.localization.currentLocale() === 'pl'),
   );
-  protected readonly sections = computed<FansiteSection[]>(() => [
-    { title: this.labels().promotedTitle, fansites: this.data()?.promoted ?? [] },
-    { title: this.labels().supportedTitle, fansites: this.data()?.supported ?? [] },
-  ]);
+  protected readonly sections = computed<FansiteSection[]>(() =>
+    [
+      { title: this.labels().promotedTitle, fansites: this.data()?.promoted ?? [] },
+      { title: this.labels().supportedTitle, fansites: this.data()?.supported ?? [] },
+    ].filter(({ fansites }) => fansites.length > 0),
+  );
 
   private readonly tibiaFansitesService = inject(TibiaFansitesService);
   private readonly localization = inject(LocalizationService);

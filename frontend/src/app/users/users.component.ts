@@ -12,7 +12,6 @@ const NO_USERS: User[] = [];
   selector: 'app-users',
   imports: [AppDateTimePipe],
   templateUrl: './users.component.html',
-  styleUrl: './users.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class UsersComponent {

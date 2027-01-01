@@ -1,5 +1,5 @@
 import type { Routes } from '@angular/router';
-import { adminGuard, authGuard, guestGuard } from './auth/auth.guards';
+import { adminGuard, adminMatch, authGuard, guestGuard } from './auth/auth.guards';
 
 export const routes: Routes = [
   {
@@ -10,11 +10,22 @@ export const routes: Routes = [
   },
   {
     path: '',
-    canActivate: [authGuard, adminGuard],
+    pathMatch: 'full',
+    canMatch: [adminMatch],
     loadComponent: () =>
       import('./dashboard/dashboard.component').then(
         ({ DashboardComponent }) => DashboardComponent,
       ),
+  },
+  {
+    path: '',
+    pathMatch: 'full',
+    loadComponent: () => import('./news/news.component').then(({ NewsComponent }) => NewsComponent),
+  },
+  {
+    path: 'privacy',
+    loadComponent: () =>
+      import('./privacy/privacy.component').then(({ PrivacyComponent }) => PrivacyComponent),
   },
   {
     path: 'profile',
@@ -24,7 +35,6 @@ export const routes: Routes = [
   },
   {
     path: 'about',
-    canActivate: [authGuard],
     loadComponent: () =>
       import('./about/about.component').then(({ AboutComponent }) => AboutComponent),
   },
@@ -36,12 +46,10 @@ export const routes: Routes = [
   },
   {
     path: 'news',
-    canActivate: [authGuard],
     loadComponent: () => import('./news/news.component').then(({ NewsComponent }) => NewsComponent),
   },
   {
     path: 'boosted',
-    canActivate: [authGuard],
     loadComponent: () =>
       import('./boostable-bosses/boostable-bosses.component').then(
         ({ BoostableBossesComponent }) => BoostableBossesComponent,
@@ -49,7 +57,6 @@ export const routes: Routes = [
   },
   {
     path: 'boosted/:kind/:name',
-    canActivate: [authGuard],
     loadComponent: () =>
       import('./boostable-bosses/boostable-bosses-detail.component').then(
         ({ BoostableBossesDetailComponent }) => BoostableBossesDetailComponent,
@@ -78,7 +85,6 @@ export const routes: Routes = [
   },
   {
     path: 'killstatistics',
-    canActivate: [authGuard],
     loadComponent: () =>
       import('./tibia-killstatistics/tibia-killstatistics.component').then(
         ({ TibiaKillStatisticsComponent }) => TibiaKillStatisticsComponent,
@@ -86,7 +92,6 @@ export const routes: Routes = [
   },
   {
     path: 'worlds',
-    canActivate: [authGuard],
     loadComponent: () =>
       import('./tibia-worlds/tibia-worlds.component').then(
         ({ TibiaWorldsComponent }) => TibiaWorldsComponent,
@@ -94,7 +99,6 @@ export const routes: Routes = [
   },
   {
     path: 'world/:name',
-    canActivate: [authGuard],
     loadComponent: () =>
       import('./tibia-worlds/tibia-world-detail.component').then(
         ({ TibiaWorldDetailComponent }) => TibiaWorldDetailComponent,
@@ -102,7 +106,6 @@ export const routes: Routes = [
   },
   {
     path: 'spells',
-    canActivate: [authGuard],
     loadComponent: () =>
       import('./tibia-spells/tibia-spells.component').then(
         ({ TibiaSpellsComponent }) => TibiaSpellsComponent,
@@ -110,7 +113,6 @@ export const routes: Routes = [
   },
   {
     path: 'spell/:spellId',
-    canActivate: [authGuard],
     loadComponent: () =>
       import('./tibia-spells/tibia-spell-detail.component').then(
         ({ TibiaSpellDetailComponent }) => TibiaSpellDetailComponent,
@@ -118,7 +120,6 @@ export const routes: Routes = [
   },
   {
     path: 'houses',
-    canActivate: [authGuard],
     loadComponent: () =>
       import('./tibia-houses/tibia-houses.component').then(
         ({ TibiaHousesComponent }) => TibiaHousesComponent,
@@ -126,7 +127,6 @@ export const routes: Routes = [
   },
   {
     path: 'house/:world/:houseId',
-    canActivate: [authGuard],
     loadComponent: () =>
       import('./tibia-houses/tibia-house-detail.component').then(
         ({ TibiaHouseDetailComponent }) => TibiaHouseDetailComponent,
@@ -134,7 +134,6 @@ export const routes: Routes = [
   },
   {
     path: 'fansites',
-    canActivate: [authGuard],
     loadComponent: () =>
       import('./tibia-fansites/tibia-fansites.component').then(
         ({ TibiaFansitesComponent }) => TibiaFansitesComponent,
@@ -142,7 +141,6 @@ export const routes: Routes = [
   },
   {
     path: 'guild/:name',
-    canActivate: [authGuard],
     loadComponent: () =>
       import('./tibia-guild/tibia-guild.component').then(
         ({ TibiaGuildComponent }) => TibiaGuildComponent,
@@ -150,7 +148,6 @@ export const routes: Routes = [
   },
   {
     path: 'hunting-places',
-    canActivate: [authGuard],
     loadComponent: () =>
       import('./hunting-places/hunting-places.component').then(
         ({ HuntingPlacesComponent }) => HuntingPlacesComponent,
@@ -158,7 +155,6 @@ export const routes: Routes = [
   },
   {
     path: 'hunting-places/:id',
-    canActivate: [authGuard],
     loadComponent: () =>
       import('./hunting-places/hunting-places-detail.component').then(
         ({ HuntingPlacesDetailComponent }) => HuntingPlacesDetailComponent,
@@ -166,7 +162,6 @@ export const routes: Routes = [
   },
   {
     path: 'charm-places',
-    canActivate: [authGuard],
     loadComponent: () =>
       import('./charm-places/charm-places.component').then(
         ({ CharmPlacesComponent }) => CharmPlacesComponent,
@@ -174,7 +169,6 @@ export const routes: Routes = [
   },
   {
     path: 'charm-places/:id',
-    canActivate: [authGuard],
     loadComponent: () =>
       import('./charm-places/charm-places-detail.component').then(
         ({ CharmPlacesDetailComponent }) => CharmPlacesDetailComponent,
@@ -182,18 +176,15 @@ export const routes: Routes = [
   },
   {
     path: 'quests',
-    canActivate: [authGuard],
     loadComponent: () =>
       import('./quests/quests.component').then(({ QuestsComponent }) => QuestsComponent),
   },
   {
     path: 'loot',
-    canActivate: [authGuard],
     loadComponent: () => import('./loot/loot.component').then(({ LootComponent }) => LootComponent),
   },
   {
     path: 'creature/:slug',
-    canActivate: [authGuard],
     loadComponent: () =>
       import('./tibia/creature-detail.component').then(
         ({ CreatureDetailComponent }) => CreatureDetailComponent,
@@ -201,7 +192,6 @@ export const routes: Routes = [
   },
   {
     path: 'quests/:id',
-    canActivate: [authGuard],
     loadComponent: () =>
       import('./quests/quest-detail.component').then(
         ({ QuestDetailComponent }) => QuestDetailComponent,

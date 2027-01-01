@@ -1,120 +1,92 @@
-@if (isLoadingWorlds()) {
-  <div class="houses-page__message">{{ labels().loading }}</div>
-} @else {
-  <div class="houses-page">
-    <header class="houses-page__header">
-      <p class="houses-page__eyebrow">{{ labels().eyebrow }}</p>
-      <h1>{{ labels().title }}</h1>
-      <p class="houses-page__intro">{{ labels().intro }}</p>
-    </header>
+<div class="app-page">
+  <section class="app-window">
+    <h1>{{ labels().title }}</h1>
+    <p class="app-window__intro">{{ labels().intro }}</p>
+
+    <div class="app-toolbar">
+      <select
+        [attr.aria-label]="labels().worldLabel"
+        [ngModel]="selectedWorld()"
+        (ngModelChange)="setSelectedWorld($event)"
+      >
+        <option value="">{{ labels().worldPlaceholder }}</option>
+        @for (world of worlds(); track world) {
+          <option [value]="world">{{ world }}</option>
+        }
+      </select>
+      <input
+        type="search"
+        autocomplete="off"
+        [attr.aria-label]="labels().townLabel"
+        [placeholder]="labels().townPlaceholder"
+        [ngModel]="town()"
+        (ngModelChange)="setTown($event)"
+        (keyup.enter)="search()"
+      />
+      <button
+        class="btn btn-primary"
+        type="button"
+        [disabled]="!canSearch() || housesResource.isLoading()"
+        (click)="search()"
+      >
+        {{ labels().searchAction }}
+      </button>
+    </div>
 
     @if (worldsError()) {
-      <div class="houses-page__message houses-page__message--error">
-        {{ labels().worldsError }}
-      </div>
-    }
-
-    <section class="filters-card">
-      <div class="filters-grid">
-        <div class="filter-field">
-          <label for="houses-world">{{ labels().worldLabel }}</label>
-          <select
-            id="houses-world"
-            class="filter-select"
-            [ngModel]="selectedWorld()"
-            (ngModelChange)="setSelectedWorld($event)"
-          >
-            <option value="">{{ labels().worldPlaceholder }}</option>
-            @for (world of worlds(); track world) {
-              <option [value]="world">{{ world }}</option>
-            }
-          </select>
-        </div>
-
-        <div class="filter-field">
-          <label for="houses-town">{{ labels().townLabel }}</label>
-          <input
-            id="houses-town"
-            type="text"
-            class="filter-input"
-            [ngModel]="town()"
-            (ngModelChange)="setTown($event)"
-            [placeholder]="labels().townPlaceholder"
-            autocomplete="off"
-          />
-        </div>
-
-        <div class="filter-field">
-          <button
-            class="search-button"
-            type="button"
-            (click)="search()"
-            [disabled]="!canSearch() || housesResource.isLoading()"
-          >
-            {{ labels().searchAction }}
-          </button>
-        </div>
-      </div>
-    </section>
-
-    @if (housesResource.isLoading()) {
-      <div class="houses-page__message">{{ labels().loading }}</div>
+      <p class="app-message app-message--error" role="alert">{{ labels().worldsError }}</p>
+    } @else if (isLoadingWorlds() || housesResource.isLoading()) {
+      <p class="app-message">{{ labels().loading }}</p>
     } @else if (housesResource.error()) {
-      <div class="houses-page__message houses-page__message--error">
-        {{ labels().error }}
-        <button class="search-button" type="button" (click)="search()">{{ labels().retry }}</button>
-      </div>
+      <p class="app-message app-message--error" role="alert">{{ labels().error }}</p>
     } @else if (!hasResults()) {
-      <div class="houses-page__message">{{ labels().noSelection }}</div>
-    } @else {
-      <div class="houses-page__summary"> {{ resultWorld() }} · {{ resultTown() }} </div>
-
-      @for (section of sections(); track section.title) {
-        <section class="houses-table-wrapper">
-          <h2 class="houses-table-title">{{ section.title }}</h2>
-
-          @if (section.houses.length > 0) {
-            <table class="houses-table">
-              <thead>
-                <tr>
-                  <th>{{ labels().houseColumn }}</th>
-                  <th>{{ labels().sizeColumn }}</th>
-                  <th>{{ labels().rentColumn }}</th>
-                  <th>{{ labels().statusColumn }}</th>
-                </tr>
-              </thead>
-              <tbody>
-                @for (house of section.houses; track house.houseId) {
-                  <tr class="house-row" [routerLink]="['/house', resultWorld(), house.houseId]">
-                    <td
-                      ><strong>{{ house.name }}</strong></td
-                    >
-                    <td>{{ house.size ?? '-' }}</td>
-                    <td>{{ house.rent ?? '-' }}</td>
-                    <td>
-                      @switch (houseStatus(house)) {
-                        @case ('rented') {
-                          <span class="status-chip status-chip--rented">{{ labels().rented }}</span>
-                        }
-                        @case ('auctioned') {
-                          <span class="status-chip status-chip--auctioned">{{
-                            labels().auctioned
-                          }}</span>
-                        }
-                        @default {
-                          <span class="status-chip">{{ labels().free }}</span>
-                        }
-                      }
-                    </td>
-                  </tr>
-                }
-              </tbody>
-            </table>
-          } @else {
-            <p class="houses-page__message">{{ labels().empty }}</p>
-          }
-        </section>
-      }
+      <p class="app-message">{{ data() ? labels().empty : labels().noSelection }}</p>
     }
-  </div>
-}
+  </section>
+
+  @if (hasResults()) {
+    @for (section of sections(); track section.title) {
+      <section class="app-window">
+        <h2 class="app-window__title">
+          {{ section.title }}: {{ resultTown() }}, {{ resultWorld() }}
+        </h2>
+        <table class="app-table app-table--stack">
+          <thead>
+            <tr>
+              <th>{{ labels().houseColumn }}</th>
+              <th>{{ labels().sizeColumn }}</th>
+              <th>{{ labels().rentColumn }}</th>
+              <th>{{ labels().statusColumn }}</th>
+            </tr>
+          </thead>
+          <tbody>
+            @for (house of section.houses; track house.houseId) {
+              <tr>
+                <td class="app-table__main">
+                  <a
+                    class="app-table__link"
+                    [routerLink]="['/house', resultWorld(), house.houseId]"
+                    >{{ house.name }}</a
+                  >
+                </td>
+                <td class="app-table__number" [attr.data-label]="labels().sizeColumn">
+                  {{ house.size ?? '-' }}
+                </td>
+                <td class="app-table__number" [attr.data-label]="labels().rentColumn">
+                  {{ house.rent ?? '-' }}
+                </td>
+                <td [attr.data-label]="labels().statusColumn">
+                  {{ labels()[houseStatus(house)] }}
+                </td>
+              </tr>
+            } @empty {
+              <tr>
+                <td class="app-message" colspan="4">{{ labels().empty }}</td>
+              </tr>
+            }
+          </tbody>
+        </table>
+      </section>
+    }
+  }
+</div>

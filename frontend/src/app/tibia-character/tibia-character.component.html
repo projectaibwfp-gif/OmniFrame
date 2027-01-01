@@ -1,427 +1,315 @@
-<div class="tibia-character-page">
-  <header class="tibia-character-page__header">
-    <p class="tibia-character-page__eyebrow">TibiaData v4</p>
+<div class="app-page">
+  <section class="app-window">
     <h1>Wyszukiwarka postaci</h1>
-    <p class="tibia-character-page__intro">
-      Możesz wyszukać dowolną postać, a na górze od razu widzisz także zapisane szczegóły Twojej
-      głównej postaci.
-    </p>
-  </header>
-
-  @if (mainCharacter(); as myCharacter) {
-    <section class="character-card">
-      <div class="character-card__header">
-        <div class="character-card__title">
-          <p class="eyebrow">Twoja postać</p>
-          <h2>{{ myCharacter.name }}</h2>
-          <div class="character-card__chips">
-            @if (myCharacter.vocation) {
-              <span class="chip chip--brand">{{ myCharacter.vocation }}</span>
-            }
-            <span class="chip">lvl {{ myCharacter.level ?? '?' }}</span>
-            @if (myCharacter.world) {
-              <span class="chip">{{ myCharacter.world }}</span>
-            }
-          </div>
-        </div>
-        <div class="main-character-header-controls">
-          <button
-            type="button"
-            class="main-character-refresh"
-            (click)="refreshMainCharacter()"
-            [disabled]="isRefreshingMainCharacter() || isLoading()"
-            aria-label="Odśwież dane głównej postaci"
-            title="Odśwież dane głównej postaci"
-          >
-            @if (isRefreshingMainCharacter()) {
-              Odświeżanie...
-            } @else {
-              Odśwież
-            }
-          </button>
-          <span class="main-character-status">Z profilu</span>
-        </div>
-      </div>
-
-      <div class="stat-grid">
-        <article class="stat-card">
-          <span class="stat-card__label">Nazwa</span>
-          <strong class="stat-card__value">{{ myCharacter.name }}</strong>
-        </article>
-        <article class="stat-card">
-          <span class="stat-card__label">Świat</span>
-          <strong class="stat-card__value">{{ myCharacter.world ?? '-' }}</strong>
-        </article>
-        <article class="stat-card">
-          <span class="stat-card__label">Vocation</span>
-          <strong class="stat-card__value">{{ myCharacter.vocation ?? '-' }}</strong>
-        </article>
-        <article class="stat-card">
-          <span class="stat-card__label">Poziom</span>
-          <strong class="stat-card__value">{{ myCharacter.level ?? '-' }}</strong>
-        </article>
-        <article class="stat-card">
-          <span class="stat-card__label">Powiązano</span>
-          <strong class="stat-card__value">{{ myCharacter.linkedAt | appDateTime }}</strong>
-        </article>
-      </div>
-    </section>
-  }
-
-  <section class="search-card">
-    <form class="search-form" (ngSubmit)="loadCharacter()">
-      <label for="character-name">Nazwa postaci</label>
-      <div class="search-form__row">
-        <input
-          id="character-name"
-          type="text"
-          class="search-form__input"
-          name="characterName"
-          [ngModel]="characterName()"
-          (ngModelChange)="setCharacterName($event)"
-          placeholder="np. Trollefar"
-          maxlength="64"
-          autocomplete="off"
-        />
-        <button class="search-form__button" type="submit" [disabled]="isLoading()">
-          @if (isLoading()) {
-            Pobieranie...
-          } @else {
-            Pobierz dane
-          }
-        </button>
-      </div>
+    <form class="app-toolbar" (ngSubmit)="loadCharacter()">
+      <input
+        type="search"
+        name="characterName"
+        aria-label="Nazwa postaci"
+        placeholder="Nazwa postaci, np. Trollefar"
+        maxlength="64"
+        autocomplete="off"
+        [ngModel]="characterName()"
+        (ngModelChange)="setCharacterName($event)"
+      />
+      <button class="btn btn-primary" type="submit" [disabled]="isLoading()">{{
+        isLoading() ? 'Szukam...' : 'Szukaj'
+      }}</button>
     </form>
-
     @if (recentCharacterNames().length > 0) {
-      <div class="recent-searches">
-        <p class="recent-searches__label">Ostatnio sprawdzane</p>
-        <div class="recent-searches__list">
-          @for (name of recentCharacterNames(); track name) {
-            <button type="button" class="recent-searches__chip" (click)="repeatLookup(name)">
-              {{ name }}
-            </button>
-          }
-        </div>
+      <div class="app-tabs" role="group" aria-label="Ostatnio sprawdzane">
+        @for (name of recentCharacterNames(); track name) {
+          <button class="app-tab" type="button" (click)="repeatLookup(name)">{{ name }}</button>
+        }
       </div>
     }
+    @if (apiError(); as errorMessage) {
+      <p class="app-message app-message--error" role="alert">{{ errorMessage }}</p>
+    }
   </section>
-
-  @if (apiError(); as errorMessage) {
-    <div class="tibia-character-page__message tibia-character-page__message--error">{{
-      errorMessage
-    }}</div>
+  @if (mainCharacter(); as myCharacter) {
+    <section class="app-window">
+      <h2 class="app-window__title">Twoja postać</h2>
+      <dl class="app-facts">
+        <div>
+          <dt>Nazwa</dt>
+          <dd>{{ myCharacter.name }}</dd>
+        </div>
+        <div>
+          <dt>Poziom</dt>
+          <dd>{{ myCharacter.level ?? '-' }}</dd>
+        </div>
+        <div>
+          <dt>Profesja</dt>
+          <dd>{{ myCharacter.vocation ?? '-' }}</dd>
+        </div>
+        <div>
+          <dt>Świat</dt>
+          <dd>{{ myCharacter.world ?? '-' }}</dd>
+        </div>
+        <div>
+          <dt>Powiązano</dt>
+          <dd>{{ myCharacter.linkedAt | appDateTime }}</dd>
+        </div>
+      </dl>
+      <div class="app-tabs">
+        <button
+          class="app-tab"
+          type="button"
+          [disabled]="isRefreshingMainCharacter() || isLoading()"
+          (click)="refreshMainCharacter()"
+          >{{ isRefreshingMainCharacter() ? 'Odświeżam...' : 'Odśwież' }}</button
+        >
+      </div>
+    </section>
   }
-
   @if (character(); as currentCharacter) {
-    <section class="character-card">
-      <div class="character-card__header">
-        <div class="character-card__title">
-          <p class="eyebrow">Karta postaci</p>
-          <h2>{{ currentCharacter.name }}</h2>
-          <div class="character-card__chips">
-            @if (currentCharacter.vocation) {
-              <span class="chip chip--brand">{{ currentCharacter.vocation }}</span>
-            }
-            <span class="chip">lvl {{ currentCharacter.level ?? '?' }}</span>
-            @if (currentCharacter.world) {
-              <span class="chip">{{ currentCharacter.world }}</span>
-            }
-            @if (currentCharacter.accountStatus) {
-              <span class="chip chip--muted">{{ currentCharacter.accountStatus }}</span>
-            }
-          </div>
-        </div>
-        <div class="main-character-controls">
-          @if (isCurrentMain()) {
-            <span class="main-character-status">Twoja główna postać</span>
-          } @else {
-            <button
-              type="button"
-              class="btn btn-primary btn-sm"
-              (click)="setAsMainCharacter()"
-              [disabled]="isLinkingMainCharacter()"
-            >
-              @if (isLinkingMainCharacter()) {
-                Wiążę...
-              } @else {
-                Ustaw jako moją postać
-              }
-            </button>
-          }
-        </div>
-      </div>
-
-      @if (linkMainCharacterError(); as message) {
-        <p class="main-character-message main-character-message--error">{{ message }}</p>
-      } @else if (linkMainCharacterSuccess()) {
-        <p class="main-character-message main-character-message--success">
-          Postać została ustawiona jako główna.
-        </p>
-      }
-
-      <div class="stat-grid">
-        <article class="stat-card">
-          <span class="stat-card__label">Poziom</span>
-          <strong class="stat-card__value">{{ currentCharacter.level ?? '-' }}</strong>
-        </article>
-        <article class="stat-card">
-          <span class="stat-card__label">Vocation</span>
-          <strong class="stat-card__value">{{ currentCharacter.vocation ?? '-' }}</strong>
-        </article>
-        <article class="stat-card">
-          <span class="stat-card__label">Świat</span>
-          <strong class="stat-card__value">{{ currentCharacter.world ?? '-' }}</strong>
-        </article>
-        <article class="stat-card">
-          <span class="stat-card__label">Płeć</span>
-          <strong class="stat-card__value">{{ currentCharacter.sex ?? '-' }}</strong>
-        </article>
-        <article class="stat-card">
-          <span class="stat-card__label">Rezydencja</span>
-          <strong class="stat-card__value">{{ currentCharacter.residence ?? '-' }}</strong>
-        </article>
-        <article class="stat-card">
-          <span class="stat-card__label">Status konta</span>
-          <strong class="stat-card__value">{{ currentCharacter.accountStatus ?? '-' }}</strong>
-        </article>
-        <article class="stat-card">
-          <span class="stat-card__label">Punkty osiągnięć</span>
-          <strong class="stat-card__value">{{ currentCharacter.achievementPoints ?? '-' }}</strong>
-        </article>
-        <article class="stat-card">
-          <span class="stat-card__label">Ostatni login</span>
-          <strong class="stat-card__value">{{
-            currentCharacter.lastLogin ? (currentCharacter.lastLogin | appDateTime) : '-'
-          }}</strong>
-        </article>
-        <article class="stat-card">
-          <span class="stat-card__label">Utworzone konto</span>
-          <strong class="stat-card__value">{{
-            currentCharacter.accountCreated ? (currentCharacter.accountCreated | appDateTime) : '-'
-          }}</strong>
-        </article>
-        <article class="stat-card">
-          <span class="stat-card__label">Tytuł</span>
-          <strong class="stat-card__value">{{ currentCharacter.title ?? '-' }}</strong>
-        </article>
-        <article class="stat-card">
-          <span class="stat-card__label">Loyalty title</span>
-          <strong class="stat-card__value">{{ currentCharacter.loyaltyTitle ?? '-' }}</strong>
-        </article>
-        <article class="stat-card">
-          <span class="stat-card__label">Odblokowane tytuły</span>
-          <strong class="stat-card__value">{{ currentCharacter.unlockedTitles ?? '-' }}</strong>
-        </article>
-      </div>
-
-      @if (experience(); as characterExperience) {
-        <article class="experience-box">
-          <p class="eyebrow">Experience z highscores</p>
-          <h3>{{ getExperienceStatusLabel(characterExperience) }}</h3>
-          <div class="experience-grid">
-            <div>
-              <span class="stat-card__label">Dokładny EXP</span>
-              <strong class="stat-card__value">{{
-                characterExperience.exactExperience ?? '-'
-              }}</strong>
-            </div>
-            <div>
-              <span class="stat-card__label">Pozycja rankingu</span>
-              <strong class="stat-card__value">{{ characterExperience.rank ?? '-' }}</strong>
-            </div>
-            <div>
-              <span class="stat-card__label">Vocation (ranking)</span>
-              <strong class="stat-card__value">{{ characterExperience.vocation ?? '-' }}</strong>
-            </div>
-            <div>
-              <span class="stat-card__label">Wiek danych</span>
-              <strong class="stat-card__value">
-                {{
-                  characterExperience.highscoreAgeMinutes !== null
-                    ? characterExperience.highscoreAgeMinutes + ' min'
-                    : '-'
-                }}
-              </strong>
-            </div>
-          </div>
-          @if (experienceLookupLog(); as lookupLog) {
-            <div class="lookup-log">
-              <span class="stat-card__label">Log sprawdzenia</span>
-              <pre>{{ lookupLog }}</pre>
-            </div>
-          }
-        </article>
-      }
-
-      <div class="extra-info">
-        @if (currentCharacter.guild; as guild) {
-          <a class="chip chip--muted chip--link" [routerLink]="['/guild', guild.name]"
-            ><strong>Guild:</strong>&nbsp;{{ guild.name }} ({{ guild.rank }})</a
+    <section class="app-window">
+      <h2 class="app-window__title">{{ currentCharacter.name }}</h2>
+      <div class="app-tabs">
+        @if (isCurrentMain()) {
+          <span class="app-chip">Twoja główna postać</span>
+        } @else {
+          <button
+            class="app-tab"
+            type="button"
+            [disabled]="isLinkingMainCharacter()"
+            (click)="setAsMainCharacter()"
+            >{{ isLinkingMainCharacter() ? 'Zapisuję...' : 'Ustaw jako moją postać' }}</button
           >
+        }
+      </div>
+      @if (linkMainCharacterError(); as message) {
+        <p class="app-message app-message--error" role="alert">{{ message }}</p>
+      } @else if (linkMainCharacterSuccess()) {
+        <p class="app-message" role="status">Postać została ustawiona jako główna.</p>
+      }
+      <dl class="app-facts">
+        <div>
+          <dt>Poziom</dt>
+          <dd>{{ currentCharacter.level ?? '-' }}</dd>
+        </div>
+        <div>
+          <dt>Profesja</dt>
+          <dd>{{ currentCharacter.vocation ?? '-' }}</dd>
+        </div>
+        <div>
+          <dt>Świat</dt>
+          <dd>{{ currentCharacter.world ?? '-' }}</dd>
+        </div>
+        <div>
+          <dt>Płeć</dt>
+          <dd>{{ currentCharacter.sex ?? '-' }}</dd>
+        </div>
+        <div>
+          <dt>Rezydencja</dt>
+          <dd>{{ currentCharacter.residence ?? '-' }}</dd>
+        </div>
+        @if (currentCharacter.guild; as guild) {
+          <div>
+            <dt>Gildia</dt>
+            <dd
+              ><a [routerLink]="['/guild', guild.name]">{{ guild.name }}</a> ({{ guild.rank }})</dd
+            >
+          </div>
         }
         @if (currentCharacter.marriedTo) {
-          <span class="chip chip--muted"
-            ><strong>Małżeństwo:</strong>&nbsp;{{ currentCharacter.marriedTo }}</span
-          >
+          <div>
+            <dt>Małżeństwo</dt>
+            <dd>{{ currentCharacter.marriedTo }}</dd>
+          </div>
         }
         @if (currentCharacter.formerNames.length) {
-          <span class="chip chip--muted"
-            ><strong>Dawne nazwy:</strong>&nbsp;{{ currentCharacter.formerNames.join(', ') }}</span
-          >
+          <div>
+            <dt>Dawne nazwy</dt>
+            <dd>{{ currentCharacter.formerNames.join(', ') }}</dd>
+          </div>
         }
         @if (currentCharacter.formerWorlds.length) {
-          <span class="chip chip--muted"
-            ><strong>Dawne światy:</strong>&nbsp;{{
-              currentCharacter.formerWorlds.join(', ')
-            }}</span
-          >
+          <div>
+            <dt>Dawne światy</dt>
+            <dd>{{ currentCharacter.formerWorlds.join(', ') }}</dd>
+          </div>
         }
-      </div>
-
-      @if (currentCharacter.comment) {
-        <article class="comment">
-          <p class="eyebrow">Komentarz</p>
-          <p>{{ currentCharacter.comment }}</p>
-        </article>
-      }
+        <div>
+          <dt>Status konta</dt>
+          <dd>{{ currentCharacter.accountStatus ?? '-' }}</dd>
+        </div>
+        <div>
+          <dt>Punkty osiągnięć</dt>
+          <dd>{{ currentCharacter.achievementPoints ?? '-' }}</dd>
+        </div>
+        <div>
+          <dt>Tytuł</dt>
+          <dd>{{ currentCharacter.title ?? '-' }}</dd>
+        </div>
+        <div>
+          <dt>Tytuł lojalnościowy</dt>
+          <dd>{{ currentCharacter.loyaltyTitle ?? '-' }}</dd>
+        </div>
+        <div>
+          <dt>Ostatni login</dt>
+          <dd>{{
+            currentCharacter.lastLogin ? (currentCharacter.lastLogin | appDateTime) : '-'
+          }}</dd>
+        </div>
+        <div>
+          <dt>Konto utworzone</dt>
+          <dd>{{
+            currentCharacter.accountCreated ? (currentCharacter.accountCreated | appDateTime) : '-'
+          }}</dd>
+        </div>
+        @if (currentCharacter.comment) {
+          <div>
+            <dt>Komentarz</dt>
+            <dd>{{ currentCharacter.comment }}</dd>
+          </div>
+        }
+      </dl>
     </section>
-
-    <section class="character-card">
-      <div class="section-heading">
-        <p class="eyebrow">Osiągnięcia</p>
-        <h2>Zdobyte odznaki</h2>
-      </div>
-      @if (achievements().length > 0) {
-        <div class="achievements-list">
-          @for (achievement of achievements(); track $index) {
-            <article class="achievement-item">
-              <strong>{{ achievement.name }}</strong>
-              <div class="achievement-item__meta">
-                <span class="chip">Grade {{ achievement.grade ?? 'n/a' }}</span>
-                @if (achievement.secret) {
-                  <span class="chip chip--brand">Sekret</span>
-                }
-              </div>
-            </article>
+    @if (experience(); as characterExperience) {
+      <section class="app-window">
+        <h2 class="app-window__title">EXP z highscores</h2>
+        <dl class="app-facts">
+          <div>
+            <dt>Status</dt>
+            <dd>{{ getExperienceStatusLabel(characterExperience) }}</dd>
+          </div>
+          <div>
+            <dt>Dokładny EXP</dt>
+            <dd>{{ characterExperience.exactExperience | appNumber }}</dd>
+          </div>
+          <div>
+            <dt>Miejsce w rankingu</dt>
+            <dd>{{ characterExperience.rank ?? '-' }}</dd>
+          </div>
+          <div>
+            <dt>Wiek danych</dt>
+            <dd>{{
+              characterExperience.highscoreAgeMinutes === null
+                ? '-'
+                : characterExperience.highscoreAgeMinutes + ' min'
+            }}</dd>
+          </div>
+          @if (experienceLookupLog(); as lookupLog) {
+            <div>
+              <dt>Log sprawdzenia</dt>
+              <dd>{{ lookupLog }}</dd>
+            </div>
           }
-        </div>
-      } @else {
-        <p class="empty-data">Brak osiągnięć do wyświetlenia.</p>
-      }
-    </section>
-
-    <section class="character-card">
-      <div class="section-heading">
-        <p class="eyebrow">Konto</p>
-        <h2>Pozostałe postacie</h2>
+        </dl>
+      </section>
+    }
+    <section class="app-window">
+      <h2 class="app-window__title">Historia highscores ({{ highscoresHistory().length }})</h2>
+      <div class="app-tabs">
+        <button
+          class="app-tab"
+          type="button"
+          [attr.aria-expanded]="isHighscoresHistoryExpanded()"
+          (click)="toggleHighscoresHistory()"
+          >{{ isHighscoresHistoryExpanded() ? 'Zwiń' : 'Pokaż' }}</button
+        >
       </div>
-      @if (otherCharacters().length > 0) {
-        <div class="other-characters-list">
-          @for (otherCharacter of otherCharacters(); track otherCharacter.name) {
-            <article class="other-character-item">
-              <strong>{{ otherCharacter.name }}</strong>
-              <div class="other-character-item__meta">
-                <span class="chip">{{ otherCharacter.world ?? 'Brak świata' }}</span>
-                <span class="chip chip--muted">{{ otherCharacter.status ?? 'Brak statusu' }}</span>
-              </div>
-            </article>
-          }
-        </div>
-      } @else {
-        <p class="empty-data">Brak dodatkowych postaci.</p>
-      }
-    </section>
-
-    <section class="character-card">
-      <button
-        type="button"
-        class="section-toggle"
-        (click)="toggleHighscoresHistory()"
-        [attr.aria-expanded]="isHighscoresHistoryExpanded()"
-      >
-        <div class="section-heading">
-          <p class="eyebrow">Historia</p>
-          <h2>Highscores snapshots ({{ highscoresHistory().length }})</h2>
-        </div>
-        <span
-          class="section-toggle__chevron"
-          [class.is-open]="isHighscoresHistoryExpanded()"
-          aria-hidden="true"
-        ></span>
-      </button>
       @if (isHighscoresHistoryExpanded()) {
-        @if (hasHighscoresHistory()) {
-          @if (highscoresHistory().length > 0) {
-            <div class="history-table-wrapper app-table-wrap">
-              <table class="history-table app-table">
-                <thead>
-                  <tr>
-                    <th>Kiedy</th>
-                    <th>Zmiana EXP</th>
-                    <th>Lvl</th>
-                    <th>Ranking prof</th>
-                    <th>Doświadczenie</th>
-                    <th>Świat</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  @for (entry of highscoresHistory(); track entry.id; let idx = $index) {
-                    <tr>
-                      <td class="text-mono">{{ entry.checkedAt | appDateTime }}</td>
-                      <td class="text-mono text-right">
-                        @if (idx < highscoresHistory().length - 1) {
-                          @let prevExp = highscoresHistory()[idx + 1].exactExperience;
-                          @if (entry.exactExperience > prevExp) {
-                            <span class="badge badge-gain"
-                              >+{{ entry.exactExperience - prevExp | appNumber }}</span
-                            >
-                          } @else if (entry.exactExperience < prevExp) {
-                            <span class="badge badge-loss">{{
-                              entry.exactExperience - prevExp | appNumber
-                            }}</span>
-                          } @else {
-                            <span class="badge badge-neutral">—</span>
-                          }
-                        }
-                      </td>
-                      <td class="text-center">{{ entry.level }}</td>
-                      <td class="text-center">{{ entry.rank }}</td>
-                      <td class="text-mono text-right">{{ entry.exactExperience | appNumber }}</td>
-                      <td>{{ entry.world }}</td>
-                    </tr>
-                  }
-                </tbody>
-              </table>
-            </div>
-          }
-          @if (highscoresMonthly().length > 0) {
-            <p class="eyebrow">Starsze miesiące</p>
-            <div class="history-table-wrapper app-table-wrap">
-              <table class="history-table app-table">
-                <thead>
-                  <tr>
-                    <th>Miesiąc</th>
-                    <th>Doświadczenie</th>
-                    <th>Świat</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  @for (entry of highscoresMonthly(); track entry.month + entry.world) {
-                    <tr>
-                      <td class="text-mono">{{ entry.month }}</td>
-                      <td class="text-mono text-right">{{ entry.exactExperience | appNumber }}</td>
-                      <td>{{ entry.world }}</td>
-                    </tr>
-                  }
-                </tbody>
-              </table>
-            </div>
-          }
-        } @else {
-          <p class="empty-data">Brak highscores snapshots dla tej postaci.</p>
+        @if (highscoresHistory().length > 0) {
+          <table class="app-table app-table--stack">
+            <thead>
+              <tr>
+                <th>Kiedy</th>
+                <th>Zmiana EXP</th>
+                <th>Poziom</th>
+                <th>Miejsce</th>
+                <th>EXP</th>
+                <th>Świat</th>
+              </tr>
+            </thead>
+            <tbody>
+              @for (entry of highscoresHistory(); track entry.id) {
+                <tr>
+                  <td class="app-table__main">{{ entry.checkedAt | appDateTime }}</td>
+                  <td class="app-table__number" data-label="Zmiana EXP">
+                    @let previous = highscoresHistory()[$index + 1];
+                    {{
+                      previous
+                        ? (entry.exactExperience - previous.exactExperience | appNumber)
+                        : '-'
+                    }}
+                  </td>
+                  <td class="app-table__number" data-label="Poziom">{{ entry.level }}</td>
+                  <td class="app-table__number" data-label="Miejsce">{{ entry.rank }}</td>
+                  <td class="app-table__number" data-label="EXP">{{
+                    entry.exactExperience | appNumber
+                  }}</td>
+                  <td data-label="Świat">{{ entry.world }}</td>
+                </tr>
+              }
+            </tbody>
+          </table>
+        }
+        @if (highscoresMonthly().length > 0) {
+          <table class="app-table app-table--stack">
+            <thead>
+              <tr>
+                <th>Miesiąc</th>
+                <th>EXP</th>
+                <th>Świat</th>
+              </tr>
+            </thead>
+            <tbody>
+              @for (entry of highscoresMonthly(); track entry.month + entry.world) {
+                <tr>
+                  <td class="app-table__main">{{ entry.month }}</td>
+                  <td class="app-table__number" data-label="EXP">{{
+                    entry.exactExperience | appNumber
+                  }}</td>
+                  <td data-label="Świat">{{ entry.world }}</td>
+                </tr>
+              }
+            </tbody>
+          </table>
+        }
+        @if (!hasHighscoresHistory()) {
+          <p class="app-message">Nie mamy jeszcze zapisów highscores tej postaci.</p>
         }
       }
     </section>
+    @if (achievements().length > 0) {
+      <section class="app-window">
+        <h2 class="app-window__title">Osiągnięcia ({{ achievements().length }})</h2>
+        <ul class="app-chips app-window__body">
+          @for (achievement of achievements(); track $index) {
+            <li class="app-chip"
+              >{{ achievement.name }} ({{ achievement.grade ?? '-' }}){{
+                achievement.secret ? ', sekret' : ''
+              }}</li
+            >
+          }
+        </ul>
+      </section>
+    }
+    @if (otherCharacters().length > 0) {
+      <section class="app-window">
+        <h2 class="app-window__title">Pozostałe postacie</h2>
+        <table class="app-table app-table--stack">
+          <thead>
+            <tr>
+              <th>Nazwa</th>
+              <th>Świat</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            @for (otherCharacter of otherCharacters(); track otherCharacter.name) {
+              <tr>
+                <td class="app-table__main">{{ otherCharacter.name }}</td>
+                <td data-label="Świat">{{ otherCharacter.world ?? '-' }}</td>
+                <td data-label="Status">{{ otherCharacter.status ?? '-' }}</td>
+              </tr>
+            }
+          </tbody>
+        </table>
+      </section>
+    }
   }
 </div>

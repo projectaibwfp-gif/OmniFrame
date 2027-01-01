@@ -429,7 +429,7 @@
   },
   {
     "id": "Iskupan-Occupied-Sanctuary-EDMS",
-    "name": "Iskupan Occupied Sanctuary",
+    "name": "Iksupan Occupied Sanctuary",
     "minLevel": 1000,
     "rawExp": "5.2kk",
     "profit": "1kk",
@@ -793,7 +793,7 @@
       "Rift Crossbow",
       "Rift Lance",
       "Rift Shield",
-      "Spellweaver&#x27;s Robe",
+      "Spellweaver's Robe",
       "Terra Legs",
       "Terra Mantle"
     ],
@@ -3000,7 +3000,7 @@
     ],
     "trinkets": ["Bone Fiddle"],
     "valuableDrop": [
-      "Butcher&#x27;s Axe",
+      "Butcher's Axe",
       "Mercenary Sword",
       "Onyx Flail",
       "Sai",
@@ -3646,7 +3646,7 @@
     ],
     "trinkets": ["Bone Fiddle"],
     "valuableDrop": [
-      "Butcher&#x27;s Axe",
+      "Butcher's Axe",
       "Mercenary Sword",
       "Onyx Flail",
       "Sai",
@@ -5914,7 +5914,7 @@
       "Dragon Slayer",
       "Noble Axe",
       "Skull Helmet",
-      "Spellweaver&#x27;s Robe",
+      "Spellweaver's Robe",
       "Steel Boots",
       "War Axe"
     ],
@@ -6655,7 +6655,7 @@
     "valuableDrop": [
       "Golden Mask",
       "Sea Horse Figurine",
-      "Spellweaver&#x27;s Robe",
+      "Spellweaver's Robe",
       "Violet Gem",
       "War Axe"
     ],
@@ -6955,7 +6955,7 @@
       "Crystal Mace",
       "Guardian Halberd",
       "Lightning Legs",
-      "Spellweaver&#x27;s Robe"
+      "Spellweaver's Robe"
     ],
     "coordinates": {
       "x": 33972,
@@ -7875,7 +7875,7 @@
     "valuableDrop": [
       "Golden Mask",
       "Sea Horse Figurine",
-      "Spellweaver&#x27;s Robe",
+      "Spellweaver's Robe",
       "Violet Gem",
       "War Axe"
     ],
@@ -9229,7 +9229,7 @@
       "Fire Axe",
       "Mercenary Sword",
       "Twiceslicer",
-      "Warrior&#x27;s Axe"
+      "Warrior's Axe"
     ],
     "coordinates": {
       "x": 33595,
@@ -9670,7 +9670,7 @@
       }
     ],
     "trinkets": ["Moon Mirror"],
-    "valuableDrop": ["Butcher&#x27;s Axe", "Golden Legs", "Steel Boots", "Vile Axe", "Violet Gem"],
+    "valuableDrop": ["Butcher's Axe", "Golden Legs", "Steel Boots", "Vile Axe", "Violet Gem"],
     "coordinates": {
       "x": 33368,
       "y": 31610,
@@ -13641,7 +13641,7 @@
       "Ivory Comb",
       "Mercenary Sword",
       "Twiceslicer",
-      "Warrior&#x27;s Axe"
+      "Warrior's Axe"
     ],
     "coordinates": {
       "x": 33594,
@@ -14851,8 +14851,8 @@
       "Collar of Blue Plasma",
       "Crystal Crossbow",
       "Ring of Blue Plasma",
-      "Warrior&#x27;s Axe",
-      "Warrior&#x27;s Shield"
+      "Warrior's Axe",
+      "Warrior's Shield"
     ],
     "coordinates": {
       "x": 33686,
@@ -17398,8 +17398,8 @@
     ],
     "quests": [
       {
-        "name": "Necromant&#x27;s House and Pits of Inferno Dragon Lair",
-        "url": "https://tibia.fandom.com/wiki/The_Pits_of_Inferno_Quest#Necromant&#x27;s_House_and_Pits_of_Inferno_Dragon_Lair"
+        "name": "Necromant's House and Pits of Inferno Dragon Lair",
+        "url": "https://tibia.fandom.com/wiki/The_Pits_of_Inferno_Quest#Necromant's_House_and_Pits_of_Inferno_Dragon_Lair"
       }
     ],
     "imbuements": [
@@ -23513,8 +23513,8 @@
       "Glacier Kilt",
       "Glacier Robe",
       "Spellbook of Mind Control",
-      "Warrior&#x27;s Axe",
-      "Warrior&#x27;s Shield"
+      "Warrior's Axe",
+      "Warrior's Shield"
     ],
     "coordinates": {
       "x": 33698,
@@ -24963,7 +24963,7 @@
     "valuableDrop": [
       "Draken Trophy",
       "Ring of the Sky",
-      "Spellweaver&#x27;s Robe",
+      "Spellweaver's Robe",
       "Zaoan Armor",
       "Zaoan Legs",
       "Zaoan Robe"
@@ -26078,7 +26078,7 @@
   },
   {
     "id": "Pirats-The-Wreconing",
-    "name": "Pirats The Wreconing",
+    "name": "Pirats The Wreckoning",
     "minLevel": 200,
     "rawExp": "1.2kk",
     "profit": "250k",
@@ -26721,7 +26721,7 @@
     ],
     "trinkets": ["Scarab Ocarina"],
     "valuableDrop": [
-      "Butcher&#x27;s Axe",
+      "Butcher's Axe",
       "Dreaded Cleaver",
       "Mercenary Sword",
       "Terra Legs",
@@ -28669,7 +28669,7 @@
   },
   {
     "id": "Werehyenna-North-RP",
-    "name": "Werehyaenna North",
+    "name": "Werehyaenas North",
     "minLevel": 150,
     "rawExp": "1.5kk",
     "profit": "200k",
@@ -31838,7 +31838,7 @@
     ],
     "quests": [
       {
-        "name": "1500 points on Pirat&#x27;s Raids - A Pirates Tail Quest",
+        "name": "1500 points on Pirat's Raids - A Pirates Tail Quest",
         "url": "https://tibia.fandom.com/wiki/A_Pirate%27s_Tail_Quest/Spoiler#Pirat_Raids"
       }
     ],
@@ -32948,8 +32948,8 @@
     ],
     "quests": [
       {
-        "name": "Necromant&#x27;s House and Pits of Inferno Dragon Lair",
-        "url": "https://tibia.fandom.com/wiki/The_Pits_of_Inferno_Quest#Necromant&#x27;s_House_and_Pits_of_Inferno_Dragon_Lair"
+        "name": "Necromant's House and Pits of Inferno Dragon Lair",
+        "url": "https://tibia.fandom.com/wiki/The_Pits_of_Inferno_Quest#Necromant's_House_and_Pits_of_Inferno_Dragon_Lair"
       }
     ],
     "imbuements": [
@@ -34449,7 +34449,7 @@
       "Crystalline Armor",
       "Focus Cape",
       "Glacier Kilt",
-      "Leviathan&#x27;s Amulet"
+      "Leviathan's Amulet"
     ],
     "coordinates": {
       "x": 31938,
@@ -39901,7 +39901,7 @@
     "trinkets": [],
     "valuableDrop": [
       "Crusader Helmet",
-      "Flask of Warrior&#x27;s Sweat",
+      "Flask of Warrior's Sweat",
       "Mercenary Sword",
       "Sabretooth"
     ],
@@ -48950,7 +48950,7 @@
     "trinkets": [],
     "valuableDrop": [
       "Beastslayer Axe",
-      "Brutetamer&#x27;s Staff",
+      "Brutetamer's Staff",
       "Fur Boots",
       "Mammoth Fur Cape",
       "Mammoth Fur Shorts"
@@ -53271,8 +53271,8 @@
     ],
     "quests": [
       {
-        "name": "Arito&#x27;s Task - Started Nomad Cave",
-        "url": "https://tibia.fandom.com/wiki/Arito%27s_Task_Quest#Nomads&#x27;_Cave"
+        "name": "Arito's Task - Started Nomad Cave",
+        "url": "https://tibia.fandom.com/wiki/Arito%27s_Task_Quest#Nomads'_Cave"
       }
     ],
     "imbuements": [],
@@ -54162,7 +54162,7 @@
       "Platinum Coin",
       "Poisonous Slime",
       "Rare Earth",
-      "Stonerefiner&#x27;s Skull"
+      "Stonerefiner's Skull"
     ],
     "coordinates": {
       "x": 33045,

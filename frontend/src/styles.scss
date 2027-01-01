@@ -1,195 +1,19 @@
 @use 'mdb-angular-ui-kit/assets/scss/mdb.scss' as *;
 @use 'colors' as c;
+@use 'window' as w;
+@use 'app-ui';
 
 :root {
   @include c.light-tokens;
-}
 
-* {
-  box-sizing: border-box;
-}
+  --mdb-border-radius: 0;
+  --mdb-border-radius-sm: 0;
+  --mdb-border-radius-lg: 0;
+  --mdb-border-radius-xl: 0;
+  --mdb-border-radius-pill: 0;
 
-html,
-body {
-  min-height: 100%;
-  margin: 0;
-}
-
-body {
-  color: c.$text-body;
-  background: c.$surface-page;
-  font-family:
-    Roboto,
-    system-ui,
-    -apple-system,
-    BlinkMacSystemFont,
-    'Segoe UI',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-}
-
-a {
-  text-decoration: none;
-}
-
-button {
-  font: inherit;
-}
-
-.btn {
-  --mdb-btn-font-weight: 700;
-  --mdb-btn-border-radius: 999px;
-  --mdb-btn-padding-y: 0.75rem;
-  --mdb-btn-padding-x: 1.1rem;
-}
-
-.btn-primary {
-  background-color: c.$brand-primary;
-  border-color: c.$brand-primary;
-  color: c.$text-on-primary;
-  box-shadow: 0 10px 24px c.$shadow-brand;
-
-  &:hover,
-  &:focus-visible {
-    background-color: c.$brand-primary-strong;
-    border-color: c.$brand-primary-strong;
-    color: c.$text-on-primary;
-  }
-}
-
-.btn-secondary,
-.btn-outline-secondary,
-.btn-outline-primary {
-  background: c.$surface-card;
-  border-color: c.$brand-primary;
-  color: c.$text-700;
-
-  &:hover,
-  &:focus-visible {
-    background: c.$brand-primary;
-    border-color: c.$brand-primary;
-    color: c.$text-on-primary;
-  }
-}
-
-.btn-outline-primary {
-  background: c.$surface-card;
-}
-
-.btn-light {
-  background: c.$surface-card;
-  border-color: c.$border-subtle;
-  color: c.$text-700;
-}
-
-:where(input:not([type='checkbox']):not([type='radio']), select, textarea) {
-  border: 1px solid c.$border-subtle;
-  border-radius: 10px;
-  background: c.$surface-card;
-  color: c.$text-700;
-
-  &:focus {
-    outline: none;
-    border-color: c.$brand-primary;
-    box-shadow: 0 0 0 3px c.$brand-primary-tint;
-  }
-}
-
-:where(input, textarea)::placeholder {
-  color: c.$text-300;
-}
-
-.app-table-wrap {
-  overflow-x: auto;
-  border: 1px solid c.$border-subtle;
-  border-radius: 14px;
-  background: c.$surface-card;
-  box-shadow: 0 8px 20px c.$shadow-soft;
-}
-
-.app-table {
-  width: 100%;
-  border-collapse: collapse;
-  margin-bottom: 0;
-  color: c.$text-500;
-  background: transparent;
-
-  thead th {
-    padding: 12px 10px;
-    border-bottom: 1px solid c.$border-subtle;
-    background: c.$surface-page-tint-1;
-    color: c.$text-400;
-    font-size: 10px;
-    font-weight: 700;
-    letter-spacing: 0.05em;
-    text-transform: uppercase;
-    white-space: normal;
-    line-height: 1.2;
-  }
-
-  tbody td {
-    padding: 12px 10px;
-    border-bottom: 1px solid c.$border-muted;
-    color: c.$text-500;
-    font-size: 13px;
-    white-space: nowrap;
-  }
-
-  tbody tr:last-child td {
-    border-bottom: none;
-  }
-
-  tbody tr:nth-child(even) {
-    background: c.$surface-page-tint-2;
-  }
-
-  tbody tr:hover {
-    background: c.$surface-page-tint-3;
-  }
-}
-
-.table.app-table {
-  --mdb-table-bg: transparent;
-  --mdb-table-color: inherit;
-  --mdb-table-striped-bg: transparent;
-  --mdb-table-hover-bg: transparent;
-}
-
-.table.app-table > :not(caption) > * > * {
-  background-color: transparent;
-  box-shadow: none;
-}
-
-.highscores-snapshots-page {
-  .records-table .exp-value {
-    color: c.$success-fg;
-    font-weight: 700;
-  }
-
-  .records-table .rank-value {
-    font-weight: 700;
-  }
-
-  .records-table .date-value {
-    color: c.$text-400;
-    font-variant-numeric: tabular-nums;
-  }
-}
-
-// =============================================================================
-// Dark Mode
-// Motyw przełącza wyłącznie wartości tokenów z `_colors.scss`. Komponent, który
-// używa tokenów, nie potrzebuje własnego bloku `html[data-theme='dark']`.
-// Poniżej zostają tylko przypadki, których token nie pokrywa: klasy
-// MDBootstrapa z własnymi zmiennymi oraz akcenty właściwe dla ciemnego motywu.
-// =============================================================================
-html[data-theme='dark'] {
-  @include c.dark-tokens;
-
-  color-scheme: dark;
-
-  // MDBootstrap czyta wyłącznie własne zmienne `--mdb-*`, więc bez tego
-  // .card, .form-control, .badge i .table zostają jasne mimo ciemnych tokenów.
+  // MDBootstrap czyta wyłącznie własne zmienne `--mdb-*`. Wskazują na tokeny,
+  // więc .card, .form-control, .badge i .table pasują do obu motywów.
   // `--mdb-body-bg` jest tłem pól formularza; tło strony ustawiamy jawnie na
   // `body` niżej, więc można je tu wskazać na powierzchnię pola.
   --mdb-body-bg: #{c.$surface-alt};
@@ -230,38 +54,107 @@ html[data-theme='dark'] {
   --mdb-dark-bg-subtle: #{c.$surface-page-tint-3};
   --mdb-dark-text-emphasis: #{c.$text-700};
   --mdb-dark-border-subtle: #{c.$border-subtle};
+}
 
-  .card,
-  .mobile-nav,
-  .footer,
-  .panel {
-    background: c.$surface-card;
-    border-color: c.$border-subtle;
-    color: c.$text-700;
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  color: c.$text-body;
+  background: c.$surface-page url('/textures/grain.webp');
+  font-family: Tahoma, Verdana, 'DejaVu Sans', sans-serif;
+  font-size: 14px;
+}
+
+a {
+  color: c.$brand-on-surface;
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 2px solid c.$selected;
+  outline-offset: 1px;
+}
+
+button {
+  font: inherit;
+}
+
+.btn {
+  --mdb-btn-font-weight: 700;
+  --mdb-btn-border-radius: 0;
+  --mdb-btn-padding-y: 0.5rem;
+  --mdb-btn-padding-x: 1rem;
+  --mdb-btn-font-size: 13px;
+  --mdb-btn-box-shadow: none;
+  --mdb-btn-hover-box-shadow: none;
+
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-outline-secondary,
+.btn-outline-primary,
+.btn-light {
+  --mdb-btn-disabled-bg: #{c.$brand-primary};
+  --mdb-btn-disabled-color: #{c.$bar-text};
+
+  @include w.raised;
+}
+
+.card {
+  --mdb-card-border-radius: 0;
+  --mdb-card-inner-border-radius: 0;
+  --mdb-card-box-shadow: none;
+
+  @include w.frame;
+}
+
+:where(input:not([type='checkbox']):not([type='radio']), select, textarea) {
+  @include w.field;
+
+  &:focus {
+    outline: 2px solid c.$selected;
+    outline-offset: 0;
   }
+}
 
-  .nav-item {
-    color: c.$text-400;
+:where(input, textarea)::placeholder {
+  color: c.$text-300;
+}
 
-    &:hover,
-    &.active {
-      background: c.$brand-primary-soft;
-      color: c.$brand-on-surface;
-    }
-  }
+.table.app-table {
+  --mdb-table-bg: transparent;
+  --mdb-table-color: inherit;
+  --mdb-table-striped-bg: transparent;
+  --mdb-table-hover-bg: transparent;
+}
 
-  .btn-action,
-  .btn-edit {
-    background: c.$surface-alt;
-    border-color: c.$border-subtle;
-    color: c.$text-700;
+.table.app-table > tbody > tr > * {
+  background-color: transparent;
+  box-shadow: none;
+}
 
-    &:hover {
-      background: c.$brand-primary;
-      border-color: c.$brand-primary;
-      color: c.$text-on-primary;
-    }
-  }
+// =============================================================================
+// Dark Mode
+// Motyw przełącza wyłącznie wartości tokenów z `_colors.scss`. Komponent, który
+// używa tokenów, nie potrzebuje własnego bloku `html[data-theme='dark']`.
+// Poniżej zostają tylko przypadki, których token nie pokrywa: klasy
+// MDBootstrapa z własnymi zmiennymi oraz akcenty właściwe dla ciemnego motywu.
+// =============================================================================
+html[data-theme='dark'] {
+  @include c.dark-tokens;
+
+  color-scheme: dark;
 
   // `.bg-light` i `.text-dark` liczą kolor z `--mdb-light-rgb` / `--mdb-dark-rgb`
   // (trójki RGB), których nie da się złożyć z naszych tokenów hex - dlatego te

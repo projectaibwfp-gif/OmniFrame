@@ -6,7 +6,7 @@ export type Theme = 'light' | 'dark';
   providedIn: 'root',
 })
 export class ThemeService {
-  readonly currentTheme = signal<Theme>('dark');
+  readonly currentTheme = signal<Theme>('light');
 
   constructor() {
     this.initializeTheme();
@@ -31,7 +31,7 @@ export class ThemeService {
       return;
     }
 
-    const theme: Theme = 'dark';
+    const theme: Theme = 'light';
     this.currentTheme.set(theme);
     this.applyTheme(theme);
   }

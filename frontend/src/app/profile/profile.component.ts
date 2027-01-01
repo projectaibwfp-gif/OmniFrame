@@ -41,7 +41,6 @@ export class ProfileComponent {
   protected readonly mainCharacterError = signal<string | null>(null);
 
   protected readonly mainCharacter = computed(() => this.mainCharacterService.character());
-  protected readonly mainCharacterBadge = computed(() => this.mainCharacterService.badge());
   protected readonly huntingRecommendations = computed(() => {
     const character = this.mainCharacter();
     return getHuntingRecommendations(character?.level, character?.vocation);

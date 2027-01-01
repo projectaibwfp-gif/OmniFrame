@@ -8,16 +8,18 @@ import {
 } from '@angular/core';
 import { rxResource } from '@angular/core/rxjs-interop';
 import type { HighscoresSnapshotsListDto } from '@shared/api-contract';
+import { PaginationComponent } from '../components/pagination/pagination.component';
 import { AppDateTimePipe } from '../core/date-time.pipe';
 import { formatNumber } from '../core/number-format';
 import { AppNumberPipe } from '../core/number-format.pipe';
 import { resourceValueOr } from '../core/resource-value';
 import { readSelectValue } from '../core/select-value';
+import { LocalizationService } from '../services/localization.service';
 import { MainCharacterService } from '../services/main-character.service';
+import { buildHighscoresLabels } from './highscores-snapshots.labels';
 import { HighscoresSnapshotsService } from './highscores-snapshots.service';
 import { PAGE_SIZE, groupSnapshotRecords } from './highscores-grouping';
 
-const DUPLICATE_SINGULAR_LABEL = '1 starszy wpis';
 const FIRST_PAGE = 1;
 const DEFAULT_TOTAL_PAGES = 1;
 const EMPTY_TOTAL = 0;
@@ -26,9 +28,8 @@ type SortDirection = HighscoresSnapshotsListDto['sortDir'];
 
 @Component({
   selector: 'app-highscores-snapshots',
-  imports: [AppDateTimePipe, AppNumberPipe],
+  imports: [AppDateTimePipe, AppNumberPipe, PaginationComponent],
   templateUrl: './highscores-snapshots.component.html',
-  styleUrl: './highscores-snapshots.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class HighscoresSnapshotsComponent {
@@ -55,6 +56,10 @@ export class HighscoresSnapshotsComponent {
     () => this.snapshots()?.totalPages ?? DEFAULT_TOTAL_PAGES,
   );
   protected readonly total = computed(() => this.snapshots()?.total ?? EMPTY_TOTAL);
+  protected readonly endIndex = computed(() => Math.min(this.page() * this.pageSize, this.total()));
+  protected readonly labels = computed(() =>
+    buildHighscoresLabels(this.localization.currentLocale() === 'pl'),
+  );
   protected readonly expandedCharacterId = signal<string | null>(null);
   protected readonly groupedRecords = computed(() =>
     groupSnapshotRecords(this.snapshots()?.data ?? []),
@@ -62,6 +67,7 @@ export class HighscoresSnapshotsComponent {
   protected readonly hasRecords = computed(() => this.groupedRecords().length > 0);
 
   private readonly highscoresSnapshotsService = inject(HighscoresSnapshotsService);
+  private readonly localization = inject(LocalizationService);
   private readonly mainCharacterService = inject(MainCharacterService);
 
   constructor() {
@@ -76,22 +82,6 @@ export class HighscoresSnapshotsComponent {
   protected toggleSortDirection(): void {
     this.sortDir.update((value) => (value === 'desc' ? 'asc' : 'desc'));
     this.page.set(FIRST_PAGE);
-  }
-
-  protected goToPreviousPage(): void {
-    if (this.page() <= FIRST_PAGE) {
-      return;
-    }
-
-    this.page.update((value) => value - 1);
-  }
-
-  protected goToNextPage(): void {
-    if (this.page() >= this.totalPages()) {
-      return;
-    }
-
-    this.page.update((value) => value + 1);
   }
 
   protected refresh(): void {
@@ -110,14 +100,6 @@ export class HighscoresSnapshotsComponent {
 
   protected formatRank(rank: number): string {
     return `#${formatNumber(rank)}`;
-  }
-
-  protected formatDuplicateLabel(duplicatesCount: number): string {
-    if (duplicatesCount === 1) {
-      return DUPLICATE_SINGULAR_LABEL;
-    }
-
-    return `${duplicatesCount} starsze wpisy`;
   }
 
   protected formatExperienceDelta(delta: number): string {

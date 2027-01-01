@@ -1,64 +1,32 @@
-<div class="about-page">
-  <section class="hero card border-0">
-    <div class="card-body hero-body">
-      <div class="hero-copy">
-        <p class="eyebrow">Portal Tibia</p>
-        <h1>{{ appDisplayName }}</h1>
-        <p class="lead">
-          Wszystko, czego potrzebujesz do codziennej gry w Tibii — informacje o postaciach,
-          miejscach polowań, questach, newsach i aktualnych boostach.
-        </p>
-      </div>
-
-      <div class="hero-aside">
-        <article class="metric-card">
-          <span class="metric-label">Postacie</span>
-          <strong>Sprawdzaj swoich bohaterów</strong>
-          <p>Poziom, profesja, świat, osiągnięcia i historia sprawdzeń.</p>
-        </article>
-        <article class="metric-card">
-          <span class="metric-label">Poradniki</span>
-          <strong>Znajdź dobre miejsce</strong>
-          <p>Przeglądaj hunting places, charm places i questy.</p>
-        </article>
-        <article class="metric-card">
-          <span class="metric-label">Na bieżąco</span>
-          <strong>Boosty i newsy</strong>
-          <p>Śledź najnowsze informacje ze świata Tibii.</p>
-        </article>
-      </div>
-    </div>
+<div class="app-page">
+  <section class="app-window">
+    <h1>{{ appDisplayName }}</h1>
+    <p class="app-window__body">{{ labels().lead }}</p>
   </section>
 
-  <section class="section-grid">
-    <article class="showcase-card card border-0">
-      <div class="card-body">
-        <p class="eyebrow">Odkrywaj</p>
-        <h2>Wyszukiwarka postaci</h2>
-        <p> Sprawdzaj dane postaci, EXP, highscores oraz historię wcześniejszych wyszukiwań. </p>
-        <a class="card-link" routerLink="/character">Sprawdź postać <span>→</span></a>
+  @for (section of labels().sections; track section.title) {
+    <section class="app-window">
+      <h2 class="app-window__title">{{ section.title }}</h2>
+      <div class="app-window__body">
+        <p>{{ section.text }}</p>
+        <ul class="app-chips">
+          @for (link of section.links; track link.path) {
+            <li>
+              <a class="app-tab app-tab--link" [routerLink]="link.path">{{ link.label }}</a>
+            </li>
+          }
+        </ul>
       </div>
-    </article>
+    </section>
+  }
 
-    <article class="showcase-card card border-0">
-      <div class="card-body">
-        <p class="eyebrow">Planuj grę</p>
-        <h2>Miejsca i questy</h2>
-        <p>
-          Dobieraj miejscówki według poziomu, profesji, miasta i dostępności. Odkrywaj questy bez
-          spoilerów.
-        </p>
-        <a class="card-link" routerLink="/hunting-places">Znajdź miejscówkę <span>→</span></a>
-      </div>
-    </article>
+  <section class="app-window">
+    <h2 class="app-window__title">{{ labels().dataTitle }}</h2>
+    <p class="app-window__body">{{ labels().data }}</p>
+  </section>
 
-    <article class="showcase-card card border-0">
-      <div class="card-body">
-        <p class="eyebrow">Bądź na bieżąco</p>
-        <h2>Boosty i newsy</h2>
-        <p> Zobacz aktualnie boostowane bossy i creature oraz najnowsze wiadomości z Tibii. </p>
-        <a class="card-link" routerLink="/news">Przejdź do newsów <span>→</span></a>
-      </div>
-    </article>
+  <section class="app-window">
+    <h2 class="app-window__title">{{ labels().legalTitle }}</h2>
+    <p class="app-window__body">{{ labels().legal }}</p>
   </section>
 </div>

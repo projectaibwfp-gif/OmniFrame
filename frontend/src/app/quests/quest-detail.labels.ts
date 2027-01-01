@@ -7,8 +7,6 @@ export interface DetailLabels {
   category: string;
   description: string;
   spoiler: string;
-  showSpoiler: string;
-  hideSpoiler: string;
   rewards: string;
   main: string;
   side: string;
@@ -26,9 +24,7 @@ export function buildQuestDetailLabels(isPl: boolean): DetailLabels {
     minLevel: isPl ? 'Min. poziom' : 'Min level',
     category: isPl ? 'Kategoria' : 'Category',
     description: isPl ? 'Opis' : 'Description',
-    spoiler: isPl ? 'Spoiler' : 'Spoiler',
-    showSpoiler: isPl ? 'Pokaż spoiler' : 'Show spoiler',
-    hideSpoiler: isPl ? 'Ukryj spoiler' : 'Hide spoiler',
+    spoiler: isPl ? 'Przebieg questa (spoiler)' : 'Walkthrough (spoiler)',
     rewards: isPl ? 'Nagrody' : 'Rewards',
     main: isPl ? 'Główny' : 'Main',
     side: isPl ? 'Poboczny' : 'Side',

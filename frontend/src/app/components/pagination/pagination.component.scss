@@ -1,36 +1,36 @@
 @use 'colors' as c;
+@use 'window' as w;
 
 .pagination {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 12px;
+  gap: 14px;
   padding: 12px;
 }
 
 .pagination-button {
-  padding: 8px 16px;
-  border: 1px solid c.$brand-primary;
-  border-radius: 8px;
-  background: c.$brand-primary;
-  color: c.$text-on-primary;
-  font-size: 13px;
-  font-weight: 700;
-  cursor: pointer;
+  @include w.raised;
 
-  &:disabled {
-    opacity: 0.5;
-    cursor: not-allowed;
-  }
+  min-height: w.$control-height;
+  padding: 6px 16px;
+  font-size: 13px;
+  cursor: pointer;
 }
 
 .pagination-info {
-  color: c.$text-500;
+  color: c.$text-700;
   font-size: 13px;
+  font-variant-numeric: tabular-nums;
 }
 
-// Style encapsulation stops the pages' dark-mode blocks from reaching this
-// component, so the dark variant has to live here.
-html[data-theme='dark'] .pagination-info {
-  color: c.$text-dark-muted;
+@media (max-width: c.$bp-mobile) {
+  .pagination {
+    gap: 8px;
+    padding: 10px 0;
+  }
+
+  .pagination-button {
+    min-height: w.$touch-height;
+  }
 }

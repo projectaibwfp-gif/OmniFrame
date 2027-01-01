@@ -9,12 +9,13 @@ import {
 } from './creature-index';
 import { AppNumberPipe } from '../core/number-format.pipe';
 import { resistanceClass } from './resistance';
+import { creatureSeo, type PageSeo } from '../core/seo-pages';
+import { injectPageSeo } from '../core/seo.service';
 
 @Component({
   selector: 'app-creature-detail',
   imports: [RouterLink, AppNumberPipe],
   templateUrl: './creature-detail.component.html',
-  styleUrl: './creature-detail.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class CreatureDetailComponent {
@@ -32,4 +33,13 @@ export class CreatureDetailComponent {
   protected readonly resistanceClass = resistanceClass;
 
   private readonly localization = inject(LocalizationService);
+
+  constructor() {
+    injectPageSeo(
+      computed<PageSeo | null>(() => {
+        const creature = this.creature();
+        return creature ? creatureSeo(creature) : null;
+      }),
+    );
+  }
 }

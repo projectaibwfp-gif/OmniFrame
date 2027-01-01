@@ -23,7 +23,6 @@ interface HousesSearch {
   selector: 'app-tibia-houses',
   imports: [FormsModule, RouterLink],
   templateUrl: './tibia-houses.component.html',
-  styleUrl: './tibia-houses.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class TibiaHousesComponent {

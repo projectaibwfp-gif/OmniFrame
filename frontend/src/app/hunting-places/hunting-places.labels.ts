@@ -1,68 +1,84 @@
+import type { HuntingGroup } from './hunting-spots.data';
+
 export interface HuntingLabels {
-  eyebrow: string;
   title: string;
   intro: string;
+  source: string;
   searchPlaceholder: string;
-  teamhuntsTab: string;
-  levelLabel: string;
+  groups: string;
   levelFrom: string;
   levelTo: string;
-  accessLabel: string;
-  allAccess: string;
-  premiumAccess: string;
-  freeAccess: string;
-  weaponTypeLabel: string;
-  allWeaponTypes: string;
   clearFilters: string;
-  sortBy: string;
-  sortName: string;
-  sortMinLevel: string;
   found: string;
-  perPage: string;
-  placeColumn: string;
-  vocations: string;
-  exp: string;
-  profit: string;
+  level: string;
+  place: string;
+  rawExp: string;
+  loot: string;
+  setup: Record<HuntingGroup, string>;
+  pagination: string;
   previous: string;
   next: string;
   emptyTitle: string;
-  emptyAction: string;
 }
 
-// eslint-disable-next-line complexity
+const POLISH_LABELS: HuntingLabels = {
+  title: 'Miejsca polowań',
+  intro:
+    'Gdzie expić w Tibii na danym poziomie i profesji. Raw EXP i loot to wartości na godzinę. Miejsca z linkiem mają mapę, trasę i odporności potworów.',
+  source: 'Źródło rozpiski:',
+  searchPlaceholder: 'Szukaj miejsca lub broni...',
+  groups: 'Profesja',
+  levelFrom: 'Poziom od',
+  levelTo: 'Poziom do',
+  clearFilters: 'Wyczyść',
+  found: 'Wyniki',
+  level: 'Poziom',
+  place: 'Miejsce',
+  rawExp: 'Raw EXP',
+  loot: 'Loot',
+  setup: {
+    Knight: 'Broń',
+    Paladin: 'Amunicja / barrage',
+    Druid: 'Czary i runy',
+    Sorcerer: 'Mastery',
+    Monk: 'Broń',
+    Teamhunts: '',
+  },
+  pagination: 'Stronicowanie miejsc polowań',
+  previous: 'Poprzednia',
+  next: 'Następna',
+  emptyTitle: 'Brak miejsc dla tych filtrów. Zmień poziom albo szukane słowo.',
+};
+
+const ENGLISH_LABELS: HuntingLabels = {
+  title: 'Hunting places',
+  intro:
+    'Where to hunt in Tibia for your level and vocation. Raw EXP and loot are per hour. Linked places have a map, a route and monster resistances.',
+  source: 'Source of the list:',
+  searchPlaceholder: 'Search place or weapon...',
+  groups: 'Vocation',
+  levelFrom: 'Level from',
+  levelTo: 'Level to',
+  clearFilters: 'Clear',
+  found: 'Results',
+  level: 'Level',
+  place: 'Place',
+  rawExp: 'Raw EXP',
+  loot: 'Loot',
+  setup: {
+    Knight: 'Weapon',
+    Paladin: 'Ammo / barrage',
+    Druid: 'Spells and runes',
+    Sorcerer: 'Mastery',
+    Monk: 'Weapon',
+    Teamhunts: '',
+  },
+  pagination: 'Hunting places pages',
+  previous: 'Previous',
+  next: 'Next',
+  emptyTitle: 'No places for these filters. Change the level or the search text.',
+};
+
 export function buildHuntingLabels(isPl: boolean): HuntingLabels {
-  return {
-    eyebrow: 'Tibia',
-    title: isPl ? 'Miejsca polowań' : 'Hunting places',
-    intro: isPl
-      ? 'Wyszukaj i przefiltruj miejsca polowań dopasowane do poziomu i profesji.'
-      : 'Search and filter hunting places matching your level and vocation.',
-    searchPlaceholder: isPl ? 'Szukaj miejsca...' : 'Search place...',
-    teamhuntsTab: 'Teamhunts',
-    levelLabel: isPl ? 'Poziom' : 'Level',
-    levelFrom: isPl ? 'Od' : 'From',
-    levelTo: isPl ? 'Do' : 'To',
-    accessLabel: isPl ? 'Dostęp' : 'Access',
-    allAccess: isPl ? 'Wszystkie' : 'All',
-    premiumAccess: 'Premium',
-    freeAccess: 'Free',
-    weaponTypeLabel: isPl ? 'Typ broni' : 'Weapon type',
-    allWeaponTypes: isPl ? 'Wszystkie' : 'All',
-    clearFilters: isPl ? 'Wyczyść filtry' : 'Clear filters',
-    sortBy: isPl ? 'Sortuj' : 'Sort',
-    sortName: isPl ? 'Nazwa' : 'Name',
-    sortMinLevel: isPl ? 'Poziom' : 'Level',
-    found: isPl ? 'Znaleziono' : 'Found',
-    perPage: isPl ? 'Na stronę' : 'Per page',
-    placeColumn: isPl ? 'Miejsce' : 'Place',
-    vocations: isPl ? 'Profesje' : 'Vocations',
-    exp: isPl ? 'Raw EXP' : 'Raw EXP',
-    profit: isPl ? 'Profit' : 'Profit',
-    previous: isPl ? 'Poprzednia' : 'Previous',
-    next: isPl ? 'Następna' : 'Next',
-    emptyTitle: isPl
-      ? 'Nie znaleziono miejsc polowań pasujących do filtrów.'
-      : 'No hunting places match the selected filters.',
-    emptyAction: isPl ? 'Wyczyść filtry' : 'Clear filters',
-  };
+  return isPl ? POLISH_LABELS : ENGLISH_LABELS;
 }

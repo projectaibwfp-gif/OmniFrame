@@ -25,6 +25,8 @@ import { BoostableBossesService } from './boostable-bosses.service';
 import { buildBoostedDetailLabels } from './boostable-bosses-detail.labels';
 import { findBoostedBossDetails } from './boosted-bosses.data';
 import { findBoostedCreatureDetails } from './boosted-creatures.data';
+import { creatureSeo, type PageSeo } from '../core/seo-pages';
+import { injectPageSeo } from '../core/seo.service';
 
 const DEFAULT_PROGRESS_STATUS: CharacterProgressStatus = 'first-time';
 
@@ -38,12 +40,12 @@ interface SavedStatusQuery {
   selector: 'app-boostable-bosses-detail',
   imports: [RouterLink],
   templateUrl: './boostable-bosses-detail.component.html',
-  styleUrl: './boostable-bosses-detail.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class BoostableBossesDetailComponent {
   readonly kind = input.required<'boss' | 'creature'>();
   readonly name = input.required<string>();
+  protected readonly statuses: CharacterProgressStatus[] = ['first-time', 'completed'];
   protected readonly selectedStatus = linkedSignal<CharacterProgressStatus>(
     () => this.savedStatus() ?? DEFAULT_PROGRESS_STATUS,
   );
@@ -85,6 +87,15 @@ export class BoostableBossesDetailComponent {
   private readonly mainCharacterService = inject(MainCharacterService);
   private readonly destroyRef = inject(DestroyRef);
   private readonly localization = inject(LocalizationService);
+
+  constructor() {
+    injectPageSeo(
+      computed<PageSeo | null>(() => {
+        const detail = this.detail();
+        return detail ? creatureSeo(detail) : null;
+      }),
+    );
+  }
 
   protected resistanceEntries(detail: CreatureDetailDto): ResistanceEntry[] {
     return detail.resistances ? buildResistanceEntries(detail.resistances) : [];

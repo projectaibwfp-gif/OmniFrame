@@ -39,13 +39,14 @@ Domyślnie frontend działa na `http://localhost:4200`.
 
 ## Integracja z API i CORS
 
-Przeglądarka zawsze woła API pod adresem strony (`/api`):
-
 - w **dev** Vite proxy przekazuje `/api/*` do `https://apiomniframe.vercel.app`,
-- w **produkcji** robi to rewrite w `frontend/vercel.json`.
+- w **produkcji** frontend woła `https://apiomniframe.vercel.app/api`
+  (`DEFAULT_API_BASE_URL_PROD` w `shared/runtime-config.ts`).
 
-Dzięki temu cookie sesji są własne (first-party). Przy osobnej domenie API
-Safari, tryb prywatny i blokady cookie innych firm psuły logowanie. Zmienną
+Rewrite `/api/*` w `frontend/vercel.json` jest gotowy, ale frontend jeszcze z niego
+nie korzysta. Po sprawdzeniu go na produkcji zmień stałą na `/api`: cookie sesji
+będą wtedy własne (first-party). Przy osobnej domenie API Safari, tryb prywatny
+i blokady cookie innych firm psują logowanie. Zmienną
 `VITE_API_BASE_URL` ustawiaj tylko, gdy backend jest gdzie indziej.
 
 Odpowiedzi `/api/auth/*` mają `Cache-Control: private, no-store`, więc CDN ich
@@ -119,20 +120,22 @@ kalendarzową i nie przesuwa ich strefą.
 
 ## Routing
 
-Wszystkie ścieżki poza `/login` wymagają zalogowania (`authGuard`, przekierowuje
-na `/login` gdy brak sesji). `/login` wymaga braku sesji (`guestGuard`). `/` i
-`/users` wymagają roli `admin` (`adminGuard`, przekierowuje na `/news`); linki do
-nich są ukryte w menu dla pozostałych użytkowników.
+Strony z danymi o grze są publiczne. Zalogowania (`authGuard`, przekierowuje na
+`/login`) wymagają `/profile`, `/character` i `/highscores-snapshots`, a roli `admin`
+`/users` (`adminGuard`, przekierowuje na `/news`). `/login` wymaga braku sesji
+(`guestGuard`).
 
 - `/login` - logowanie przez Google Identity Services,
-- `/` - dashboard z metrykami, wykresem i tabelą użytkowników (tylko admin),
+- `/` - aktualności, a dla admina dashboard z metrykami, wykresem i tabelą użytkowników (`adminMatch`),
 - `/users` - lista użytkowników z oznaczeniem kont z polecenia (tylko admin),
 - `/profile` - dane bieżącego użytkownika i link polecający,
-- `/about` - opis warstw aplikacji,
+- `/about` - opis portalu i źródeł danych,
+- `/privacy` - polityka prywatności,
 - `/news` - aktualności z TibiaData, filtry, sortowanie, stronicowanie,
 - `/boosted` - boostowany boss i potwór (alias `/boostable-bosses`),
 - `/character` - wyszukiwanie postaci, EXP z highscores, historia sprawdzeń,
-- `/hunting-places`, `/hunting-places/:id` - miejsca polowań z filtrami i mapą Tibii,
+- `/hunting-places`, `/hunting-places/:id` - rozpiska miejsc polowań per profesja (TibiaPal) oraz szczegóły z mapą,
+- `/creature/:slug` - potwór albo boss: odporności, loot, miejsca polowań,
 - `/charm-places`, `/charm-places/:id` - miejsca na charm'y z filtrami i mapą Tibii,
 - `/quests`, `/quests/:id` - questy z opisem i spoilerem wykonania,
 - `/loot` - baza itemów z kategoriami, wyszukiwaniem, filtrami i market value,
@@ -146,10 +149,17 @@ nich są ukryte w menu dla pozostałych użytkowników.
 
 ## SEO i indeksowanie
 
-Frontend wystawia bazowe pliki dla robotów:
+Tytuły i opisy stron są w `src/app/core/seo-pages.ts`. Korzystają z nich aplikacja
+(`SeoService`, strony szczegółów przez `injectPageSeo`) i build.
 
-- `public/robots.txt` - pozwala na crawl i wskazuje `sitemap.xml`,
-- `public/sitemap.xml` - zawiera główne publiczne ścieżki aplikacji.
+`npm run build` po zbudowaniu aplikacji uruchamia `prerender-plugin.ts`, który z tych
+samych danych (`src/prerender/`) zapisuje w `dist`:
+
+- `<ścieżka>/index.html` z gotową treścią, tytułem, canonicalem i JSON-LD dla stron
+  z danymi statycznymi (boty AI zwykle nie uruchamiają JavaScriptu),
+- `app.html` - szablon dla stron z danymi na żywo (`/world/:name`, `/guild/:name`),
+- `sitemap.xml`, `robots.txt` (z listą botów AI), `llms.txt` i `llms-full.txt`,
+- `ads.txt`, gdy `ADSENSE_PUBLISHER_ID` w `shared/runtime-config.ts` nie jest puste.
 
 Aplikacja ustawia też per-route:
 
@@ -160,7 +170,7 @@ Aplikacja ustawia też per-route:
 - Open Graph / Twitter meta,
 - podstawowy `schema.org` JSON-LD.
 
-Ścieżki prywatne po logowaniu (`/login`, `/profile`, `/users`) są oznaczane jako
+Ścieżki prywatne (`/login`, `/profile`, `/users`, `/character`, `/highscores-snapshots`) są oznaczane jako
 `noindex,nofollow`, a publiczne widoki danych Tibii jako `index,follow`.
 
 To jest reguła domyślna dla **wszystkich obecnych i przyszłych stron**: nowe

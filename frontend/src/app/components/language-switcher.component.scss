@@ -1,44 +1,30 @@
 @use 'colors' as c;
+@use 'window' as w;
 
 .language-switcher {
   display: flex;
-  gap: 0.35rem;
-  align-items: center;
+  gap: 4px;
 }
 
 .lang-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 36px;
-  height: 32px;
-  padding: 0 0.55rem;
-  border: 1px solid c.$border-subtle;
-  background: c.$surface-card;
-  color: c.$text-700;
-  cursor: pointer;
-  border-radius: 8px;
-  transition: all 0.2s ease;
-  font-size: 1rem;
-  font-weight: 700;
-  line-height: 1;
-  text-align: center;
-  flex-shrink: 0;
+  @include w.raised;
 
-  &:hover {
-    border-color: c.$brand-primary;
-    color: c.$brand-on-surface;
-  }
+  min-width: 38px;
+  min-height: w.$control-height;
+  padding: 0 8px;
+  font-size: 13px;
+  cursor: pointer;
 
   &.active {
-    border-color: c.$brand-primary;
-    background: c.$brand-primary;
-    color: c.$text-on-primary;
+    background-color: c.$bar-slot;
+    box-shadow:
+      inset 1px 1px 0 c.$bar-dark,
+      inset -1px -1px 0 c.$bar-light;
   }
 }
 
-// Barwa i tło idą z tokenów. Zostaje tylko dekoracja sensowna wyłącznie na
-// ciemnym tle: delikatny rozbłysk krawędzi wewnątrz przycisku.
-html[data-theme='dark'] .lang-btn {
-  box-shadow: 0 0 0 1px c.$overlay-highlight inset;
+@media (max-width: c.$bp-mobile) {
+  .lang-btn {
+    min-height: w.$touch-height;
+  }
 }

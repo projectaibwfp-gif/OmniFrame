@@ -2,6 +2,7 @@ import { ChangeDetectionStrategy, Component, computed, inject, signal } from '@a
 import { rxResource } from '@angular/core/rxjs-interop';
 import { FormsModule } from '@angular/forms';
 import { PaginationComponent } from '../components/pagination/pagination.component';
+import { SortHeaderComponent } from '../components/sort-header/sort-header.component';
 import { AppDatePipe, AppDateTimePipe } from '../core/date-time.pipe';
 import { createPagedList } from '../core/paged-list';
 import { resourceValueOr } from '../core/resource-value';
@@ -32,9 +33,8 @@ function matchesFilters(news: TibiaNewsDto, filters: NewsFilters): boolean {
 
 @Component({
   selector: 'app-news',
-  imports: [FormsModule, AppDatePipe, AppDateTimePipe, PaginationComponent],
+  imports: [FormsModule, AppDatePipe, AppDateTimePipe, PaginationComponent, SortHeaderComponent],
   templateUrl: './news.component.html',
-  styleUrl: './news.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class NewsComponent {
@@ -111,11 +111,6 @@ export class NewsComponent {
 
   protected setType(value: string): void {
     this.selectedType.set(value);
-    this.paged.resetPage();
-  }
-
-  protected toggleSort(field: SortField): void {
-    this.sort.toggle(field);
     this.paged.resetPage();
   }
 

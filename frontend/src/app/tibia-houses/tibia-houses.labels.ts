@@ -1,5 +1,4 @@
 export interface HousesLabels {
-  eyebrow: string;
   title: string;
   intro: string;
   worldLabel: string;
@@ -19,7 +18,6 @@ export interface HousesLabels {
   free: string;
   empty: string;
   loading: string;
-  retry: string;
   error: string;
   worldsError: string;
 }
@@ -27,15 +25,14 @@ export interface HousesLabels {
 // eslint-disable-next-line complexity
 export function buildHousesLabels(isPl: boolean): HousesLabels {
   return {
-    eyebrow: 'Tibia',
     title: isPl ? 'Domy' : 'Houses',
     intro: isPl
-      ? 'Zobacz domy i guildhalle w wybranym mieście świata Tibia.'
-      : 'Browse houses and guildhalls in a Tibia world town.',
+      ? 'Które domy i guildhalle w mieście są wolne, licytowane albo wynajęte.'
+      : 'Which houses and guildhalls in a town are free, auctioned or rented.',
     worldLabel: isPl ? 'Świat' : 'World',
     worldPlaceholder: isPl ? 'Wybierz świat' : 'Select world',
     townLabel: isPl ? 'Miasto' : 'Town',
-    townPlaceholder: isPl ? 'np. Thais' : 'e.g. Thais',
+    townPlaceholder: isPl ? 'Miasto, np. Thais' : 'Town, e.g. Thais',
     searchAction: isPl ? 'Pokaż' : 'Show',
     noSelection: isPl
       ? 'Wybierz świat i miasto, aby zobaczyć domy.'
@@ -51,7 +48,6 @@ export function buildHousesLabels(isPl: boolean): HousesLabels {
     free: isPl ? 'Wolny' : 'Free',
     empty: isPl ? 'Brak domów w tym mieście.' : 'No houses in this town.',
     loading: isPl ? 'Ładowanie domów...' : 'Loading houses...',
-    retry: isPl ? 'Spróbuj ponownie' : 'Retry',
     error: isPl ? 'Nie udało się pobrać listy domów.' : 'Could not load the houses list.',
     worldsError: isPl ? 'Nie udało się pobrać listy światów.' : 'Could not load the worlds list.',
   };

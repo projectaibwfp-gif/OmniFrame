@@ -1,303 +1,260 @@
-<div class="profile-page">
-  <section class="profile-card card border-0">
-    <div class="card-body">
-      <header class="profile-header">
-        @if (currentUser()?.picture) {
-          <img
-            class="profile-photo"
-            [src]="currentUser()?.picture"
-            [alt]="currentUser()?.fullName || 'Zdjęcie profilowe'"
-            referrerpolicy="no-referrer"
-          />
-        } @else {
-          <span class="profile-photo placeholder">{{ initials() }}</span>
-        }
-        <div class="header-content">
-          <p class="eyebrow">Profil użytkownika</p>
-          <h1>{{ currentUser()?.fullName }}</h1>
-          <p class="subtitle mb-0">{{ currentUser()?.email }}</p>
-        </div>
-        <button
-          class="btn-edit"
-          type="button"
-          (click)="toggleEditMode()"
-          [title]="editMode() ? 'Zamknij edycję' : 'Edytuj profil'"
-        >
-          @if (!editMode()) {
-            ✏️
-          } @else {
-            ✕
-          }
-        </button>
-      </header>
-
-      @if (!editMode()) {
-        <div class="profile-stack">
-          <article class="profile-item-card">
-            <span class="label">Imię</span>
-            <strong>{{ currentUser()?.givenName || '-' }}</strong>
-          </article>
-
-          <article class="profile-item-card">
-            <span class="label">Nazwisko</span>
-            <strong>{{ currentUser()?.familyName || '-' }}</strong>
-          </article>
-
-          <article class="profile-item-card">
-            <span class="label">E-mail</span>
-            <strong>{{ currentUser()?.email || '-' }}</strong>
-          </article>
-
-          <article class="profile-item-card">
-            <span class="label">Rola</span>
-            <strong>{{ currentUser()?.role || '-' }}</strong>
-          </article>
-
-          @if (currentUser()?.phone) {
-            <article class="profile-item-card">
-              <span class="label">Telefon</span>
-              <strong>{{ currentUser()?.phone }}</strong>
-            </article>
-          }
-
-          @if (currentUser()?.birthDate) {
-            <article class="profile-item-card">
-              <span class="label">Data urodzenia</span>
-              <strong>{{ currentUser()?.birthDate | appDate }}</strong>
-            </article>
-          }
-
-          @if (currentUser()?.description) {
-            <article class="profile-item-card">
-              <span class="label">Opis</span>
-              <strong class="description-text">{{ currentUser()?.description }}</strong>
-            </article>
-          }
-
-          <article class="profile-item-card main-character-card">
-            <span class="label">Główna postać</span>
-            @if (mainCharacter(); as character) {
-              <a class="main-character-summary" routerLink="/character">
-                <span class="main-character-badge">{{ mainCharacterBadge() }}</span>
-                <div class="main-character-info">
-                  <strong class="main-character-name">{{ character.name }}</strong>
-                  <div class="main-character-chips">
-                    @if (character.vocation) {
-                      <span class="main-character-chip">{{ character.vocation }}</span>
-                    }
-                    <span class="main-character-chip main-character-chip--level"
-                      >lvl {{ character.level ?? '?' }}</span
-                    >
-                    @if (character.world) {
-                      <span class="main-character-chip">{{ character.world }}</span>
-                    }
-                  </div>
-                </div>
-              </a>
-              <div class="main-character-actions">
-                <button
-                  class="btn-unlink"
-                  type="button"
-                  (click)="unlinkMainCharacter()"
-                  [disabled]="isMainCharacterSaving()"
-                >
-                  Odepnij postać
-                </button>
-              </div>
-            } @else {
-              <p class="main-character-empty">
-                Nie masz jeszcze głównej postaci. Podaj nazwę - zweryfikujemy ją w TibiaData i
-                przypniemy do konta.
-              </p>
-              <div class="main-character-form">
-                <input
-                  type="text"
-                  class="form-control"
-                  placeholder="np. Trollefar"
-                  [ngModel]="mainCharacterName()"
-                  (ngModelChange)="mainCharacterName.set($event)"
-                  name="mainCharacterName"
-                  [disabled]="isMainCharacterSaving()"
-                />
-                <button
-                  class="btn btn-primary btn-sm"
-                  type="button"
-                  (click)="linkMainCharacter()"
-                  [disabled]="isMainCharacterSaving() || !mainCharacterName().trim()"
-                >
-                  @if (isMainCharacterSaving()) {
-                    Wiążę...
-                  } @else {
-                    Powiąż postać
-                  }
-                </button>
-              </div>
-            }
-            @if (mainCharacterError()) {
-              <span class="error-message">{{ mainCharacterError() }}</span>
-            }
-          </article>
-
-          @if (huntingRecommendations().length > 0) {
-            <article class="profile-item-card hunting-recommendations-card">
-              <div class="hunting-recommendations-heading">
-                <span class="hunting-recommendations-icon" aria-hidden="true">⚔</span>
-                <div>
-                  <span class="label">Dopasowane do Twojej postaci</span>
-                  <h2>Propozycje miejsc polowań</h2>
-                  <p>
-                    Dwie miejscówki dobrane do poziomu
-                    <strong>{{ mainCharacter()?.level }}</strong
-                    >. Kliknij kartę, aby zobaczyć szczegóły.
-                  </p>
-                </div>
-              </div>
-
-              <div class="hunting-recommendations-grid">
-                @for (recommendation of huntingRecommendations(); track recommendation.place.id) {
-                  <a
-                    class="hunting-recommendation"
-                    [routerLink]="['/hunting-places', recommendation.place.id]"
-                  >
-                    <div class="hunting-recommendation__topline">
-                      <span class="hunting-recommendation__level"
-                        >{{ recommendation.place.minLevel }}+</span
-                      >
-                      @if (recommendation.vocationMatch) {
-                        <span class="hunting-recommendation__match">Twoja profesja</span>
-                      } @else {
-                        <span class="hunting-recommendation__match">Alternatywa</span>
-                      }
-                    </div>
-                    <h3>{{ recommendation.place.name }}</h3>
-                    <div class="hunting-recommendation__stats">
-                      <span>EXP {{ recommendation.place.rawExp }}</span>
-                      <span>Zysk {{ recommendation.place.profit }}</span>
-                    </div>
-                    <span class="hunting-recommendation__action">Zobacz miejscówkę →</span>
-                  </a>
-                }
-              </div>
-            </article>
-          }
-
-          <article class="profile-item-card referral-card">
-            <div class="referral-heading">
-              <span class="referral-icon" aria-hidden="true">↗</span>
-              <div>
-                <span class="label">Poleć znajomym</span>
-                <h2>Udostępnij swój link</h2>
-              </div>
-            </div>
-            <p class="referral-note">
-              Zaproś znajomych do {{ appDisplayName }}. Każda osoba, która dołączy z Twojego linku,
-              zostanie przypisana do Twojego konta.
-            </p>
-            <div class="referral-link-row">
-              <code class="referral-link">{{ referralLink() || '-' }}</code>
-              <button class="referral-copy-button" type="button" (click)="copyReferralLink()">
-                <span aria-hidden="true">⧉</span>
-                Kopiuj
-              </button>
-            </div>
-            <div class="copy-feedback-container" aria-live="polite">
-              @if (copyState() === 'success') {
-                <span class="copy-feedback success">Link skopiowany do schowka</span>
-              } @else if (copyState() === 'error') {
-                <span class="copy-feedback error">Nie udało się skopiować linku</span>
-              }
-            </div>
-          </article>
-        </div>
+<div class="app-page">
+  <section class="app-window">
+    <h1>Profil</h1>
+    <div class="app-window__body app-portrait">
+      @if (currentUser()?.picture) {
+        <img
+          class="photo"
+          [src]="currentUser()?.picture"
+          alt=""
+          width="56"
+          height="56"
+          referrerpolicy="no-referrer"
+        />
       } @else {
-        <form class="profile-edit-form" (ngSubmit)="saveProfile()">
-          <div class="form-section">
-            <h2>Edytuj profil</h2>
-
-            @if (saveError()) {
-              <div class="alert alert-error">{{ saveError() }}</div>
-            }
-
-            <div class="form-group">
-              <label for="email">E-mail (nie do zmiany)</label>
-              <input
-                id="email"
-                type="email"
-                class="form-control"
-                [value]="currentUser()?.email || ''"
-                readonly
-                disabled
-              />
-            </div>
-
-            <div class="form-group">
-              <label for="phone">Telefon</label>
-              <input
-                id="phone"
-                type="tel"
-                class="form-control"
-                [class.is-invalid]="!!validationErrors()['phone']"
-                [(ngModel)]="editForm().phone"
-                name="phone"
-                placeholder="+48 123 456 789"
-              />
-              @if (validationErrors()['phone']) {
-                <span class="error-message">{{ validationErrors()['phone'] }}</span>
-              }
-            </div>
-
-            <div class="form-group">
-              <label for="birthDate">Data urodzenia</label>
-              <input
-                id="birthDate"
-                type="date"
-                class="form-control"
-                [class.is-invalid]="!!validationErrors()['birthDate']"
-                [(ngModel)]="editForm().birthDate"
-                name="birthDate"
-              />
-              @if (validationErrors()['birthDate']) {
-                <span class="error-message">{{ validationErrors()['birthDate'] }}</span>
-              }
-            </div>
-
-            <div class="form-group">
-              <label for="description">Opis</label>
-              <textarea
-                id="description"
-                class="form-control"
-                [class.is-invalid]="!!validationErrors()['description']"
-                [(ngModel)]="editForm().description"
-                name="description"
-                placeholder="Opowiedz nam o sobie..."
-                rows="4"
-              ></textarea>
-              <span class="char-count">{{ editForm().description.length }}/500 znaków</span>
-              @if (validationErrors()['description']) {
-                <span class="error-message">{{ validationErrors()['description'] }}</span>
-              }
-            </div>
-          </div>
-
-          <div class="form-actions">
-            <button class="btn btn-primary" type="submit" [disabled]="isSaving()">
-              @if (isSaving()) {
-                Zapisuję...
-              } @else {
-                Zapisz zmiany
-              }
-            </button>
-            <button
-              class="btn btn-secondary"
-              type="button"
-              (click)="cancelEdit()"
-              [disabled]="isSaving()"
-            >
-              Anuluj
-            </button>
-          </div>
-        </form>
+        <span class="photo" aria-hidden="true">{{ initials() }}</span>
       }
+      <p
+        ><strong>{{ currentUser()?.fullName }}</strong
+        ><br />{{ currentUser()?.email }}</p
+      >
+      <button class="btn btn-primary" type="button" (click)="toggleEditMode()">{{
+        editMode() ? 'Anuluj' : 'Edytuj'
+      }}</button>
+    </div>
+    @if (!editMode()) {
+      <dl class="app-facts">
+        <div>
+          <dt>Imię</dt>
+          <dd>{{ currentUser()?.givenName || '-' }}</dd>
+        </div>
+        <div>
+          <dt>Nazwisko</dt>
+          <dd>{{ currentUser()?.familyName || '-' }}</dd>
+        </div>
+        <div>
+          <dt>Rola</dt>
+          <dd>{{ currentUser()?.role || '-' }}</dd>
+        </div>
+        @if (currentUser()?.phone) {
+          <div>
+            <dt>Telefon</dt>
+            <dd>{{ currentUser()?.phone }}</dd>
+          </div>
+        }
+        @if (currentUser()?.birthDate) {
+          <div>
+            <dt>Data urodzenia</dt>
+            <dd>{{ currentUser()?.birthDate | appDate }}</dd>
+          </div>
+        }
+        @if (currentUser()?.description) {
+          <div>
+            <dt>Opis</dt>
+            <dd>{{ currentUser()?.description }}</dd>
+          </div>
+        }
+      </dl>
+    } @else {
+      <form class="profile-form app-window__body" (ngSubmit)="saveProfile()">
+        @if (saveError()) {
+          <p class="app-message app-message--error" role="alert">{{ saveError() }}</p>
+        }
+
+        <div class="form-group">
+          <label for="email">E-mail (nie do zmiany)</label>
+          <input
+            id="email"
+            type="email"
+            class="form-control"
+            [value]="currentUser()?.email || ''"
+            readonly
+            disabled
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Telefon</label>
+          <input
+            id="phone"
+            type="tel"
+            class="form-control"
+            [class.is-invalid]="!!validationErrors()['phone']"
+            [(ngModel)]="editForm().phone"
+            name="phone"
+            placeholder="+48 123 456 789"
+          />
+          @if (validationErrors()['phone']) {
+            <span class="error-message">{{ validationErrors()['phone'] }}</span>
+          }
+        </div>
+
+        <div class="form-group">
+          <label for="birthDate">Data urodzenia</label>
+          <input
+            id="birthDate"
+            type="date"
+            class="form-control"
+            [class.is-invalid]="!!validationErrors()['birthDate']"
+            [(ngModel)]="editForm().birthDate"
+            name="birthDate"
+          />
+          @if (validationErrors()['birthDate']) {
+            <span class="error-message">{{ validationErrors()['birthDate'] }}</span>
+          }
+        </div>
+
+        <div class="form-group">
+          <label for="description">Opis</label>
+          <textarea
+            id="description"
+            class="form-control"
+            [class.is-invalid]="!!validationErrors()['description']"
+            [(ngModel)]="editForm().description"
+            name="description"
+            placeholder="Opowiedz nam o sobie..."
+            rows="4"
+          ></textarea>
+          <span class="char-count">{{ editForm().description.length }}/500 znaków</span>
+          @if (validationErrors()['description']) {
+            <span class="error-message">{{ validationErrors()['description'] }}</span>
+          }
+        </div>
+
+        <div class="form-actions">
+          <button class="btn btn-primary" type="submit" [disabled]="isSaving()">
+            @if (isSaving()) {
+              Zapisuję...
+            } @else {
+              Zapisz zmiany
+            }
+          </button>
+          <button
+            class="btn btn-secondary"
+            type="button"
+            (click)="cancelEdit()"
+            [disabled]="isSaving()"
+          >
+            Anuluj
+          </button>
+        </div>
+      </form>
+    }
+  </section>
+  <section class="app-window">
+    <h2 class="app-window__title">Główna postać</h2>
+    @if (mainCharacter(); as character) {
+      <dl class="app-facts">
+        <div>
+          <dt>Nazwa</dt>
+          <dd
+            ><a routerLink="/character">{{ character.name }}</a></dd
+          >
+        </div>
+        <div>
+          <dt>Poziom</dt>
+          <dd>{{ character.level ?? '-' }}</dd>
+        </div>
+        <div>
+          <dt>Profesja</dt>
+          <dd>{{ character.vocation ?? '-' }}</dd>
+        </div>
+        <div>
+          <dt>Świat</dt>
+          <dd>{{ character.world ?? '-' }}</dd>
+        </div>
+      </dl>
+      <div class="app-tabs">
+        <button
+          class="app-tab"
+          type="button"
+          [disabled]="isMainCharacterSaving()"
+          (click)="unlinkMainCharacter()"
+          >Odepnij postać</button
+        >
+      </div>
+    } @else {
+      <p class="app-window__intro"
+        >Podaj nazwę swojej postaci. Sprawdzimy ją w TibiaData i przypniemy do konta.</p
+      >
+      <div class="app-toolbar">
+        <input
+          type="search"
+          name="mainCharacterName"
+          aria-label="Nazwa postaci"
+          placeholder="np. Trollefar"
+          [ngModel]="mainCharacterName()"
+          (ngModelChange)="mainCharacterName.set($event)"
+          [disabled]="isMainCharacterSaving()"
+        />
+        <button
+          class="btn btn-primary"
+          type="button"
+          [disabled]="isMainCharacterSaving() || !mainCharacterName().trim()"
+          (click)="linkMainCharacter()"
+          >{{ isMainCharacterSaving() ? 'Zapisuję...' : 'Przypnij postać' }}</button
+        >
+      </div>
+    }
+    @if (mainCharacterError()) {
+      <p class="app-message app-message--error" role="alert">{{ mainCharacterError() }}</p>
+    }
+  </section>
+  @if (huntingRecommendations().length > 0) {
+    <section class="app-window">
+      <h2 class="app-window__title">Gdzie iść na {{ mainCharacter()?.level }} poziomie</h2>
+      <table class="app-table app-table--stack">
+        <thead>
+          <tr>
+            <th>Miejsce</th>
+            <th>Poziom</th>
+            <th>Raw EXP</th>
+            <th>Loot</th>
+            <th>Dla kogo</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (recommendation of huntingRecommendations(); track recommendation.place.id) {
+            <tr>
+              <td class="app-table__main"
+                ><a
+                  class="app-table__link"
+                  [routerLink]="['/hunting-places', recommendation.place.id]"
+                  >{{ recommendation.place.name }}</a
+                ></td
+              >
+              <td class="app-table__number" data-label="Poziom"
+                >{{ recommendation.place.minLevel }}+</td
+              >
+              <td class="app-table__number" data-label="Raw EXP">{{
+                recommendation.place.rawExp
+              }}</td>
+              <td class="app-table__number" data-label="Loot">{{ recommendation.place.profit }}</td>
+              <td data-label="Dla kogo">{{
+                recommendation.vocationMatch ? 'Twoja profesja' : 'Inna profesja'
+              }}</td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </section>
+  }
+  <section class="app-window">
+    <h2 class="app-window__title">Zaproś znajomych</h2>
+    <p class="app-window__intro"
+      >Każda osoba, która dołączy do {{ appDisplayName }} z Twojego linku, zostanie przypisana do
+      Twojego konta.</p
+    >
+    <div class="app-toolbar">
+      <code class="referral-link">{{ referralLink() || '-' }}</code>
+      <button class="btn btn-primary" type="button" (click)="copyReferralLink()">Kopiuj</button>
+      <p class="app-toolbar__count" aria-live="polite">
+        @if (copyState() === 'success') {
+          Link skopiowany
+        } @else if (copyState() === 'error') {
+          Nie udało się skopiować linku
+        }
+      </p>
     </div>
   </section>
 </div>

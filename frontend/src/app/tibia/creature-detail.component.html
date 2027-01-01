@@ -1,163 +1,164 @@
-<div class="creature-detail-page">
-  @if (creature(); as creature) {
-    <div class="detail-header">
-      <a class="back-link" routerLink="/loot">{{ labels().back }}</a>
+@if (creature(); as creature) {
+  <div class="app-page">
+    <section class="app-window">
       <h1>{{ creature.name }}</h1>
-      <span class="detail-badge">{{ creature.boss ? labels().boss : labels().creature }}</span>
-    </div>
-
-    <div class="detail-layout">
+      <p class="app-window__intro">
+        <a routerLink="/boosted">{{ labels().back }}</a>
+      </p>
       @if (creature.imageUrl || creature.shortDescription) {
-        <section class="hero-card">
+        <div class="app-window__body app-portrait">
           @if (creature.imageUrl) {
-            <img
-              class="hero-card__image"
-              [src]="creature.imageUrl"
-              [alt]="creature.name"
-              loading="lazy"
-            />
+            <img [src]="creature.imageUrl" [alt]="creature.name" width="64" height="64" />
           }
           @if (creature.shortDescription) {
-            <div class="hero-card__content">
-              <h2>{{ labels().overview }}</h2>
-              <p>{{ creature.shortDescription }}</p>
-            </div>
+            <p>{{ creature.shortDescription }}</p>
           }
-        </section>
+        </div>
       }
-
-      <section class="stats-grid">
+      <dl class="app-facts">
+        <div>
+          <dt>{{ labels().kind }}</dt>
+          <dd>{{ creature.boss ? labels().boss : labels().creature }}</dd>
+        </div>
         @if (creature.health !== undefined) {
-          <article class="info-tile">
-            <span class="info-label">{{ labels().health }}</span>
-            <strong class="tile-value">{{ creature.health }}</strong>
-          </article>
+          <div>
+            <dt>{{ labels().health }}</dt>
+            <dd>{{ creature.health | appNumber }}</dd>
+          </div>
         }
         @if (creature.experience !== undefined) {
-          <article class="info-tile">
-            <span class="info-label">{{ labels().experience }}</span>
-            <strong class="tile-value">{{ creature.experience }}</strong>
-          </article>
+          <div>
+            <dt>{{ labels().experience }}</dt>
+            <dd>{{ creature.experience | appNumber }}</dd>
+          </div>
         }
         @if (creature.charmPoints !== undefined) {
-          <article class="info-tile">
-            <span class="info-label">{{ labels().charmPoints }}</span>
-            <strong class="tile-value">{{ creature.charmPoints }}</strong>
-          </article>
+          <div>
+            <dt>{{ labels().charmPoints }}</dt>
+            <dd>{{ creature.charmPoints | appNumber }}</dd>
+          </div>
         }
         @if (creature.soloLevel) {
-          <article class="info-tile">
-            <span class="info-label">{{ labels().soloLevel }}</span>
-            <strong class="tile-value">{{ creature.soloLevel }}</strong>
-          </article>
+          <div>
+            <dt>{{ labels().soloLevel }}</dt>
+            <dd>{{ creature.soloLevel }}</dd>
+          </div>
         }
         @if (creature.groupLevel) {
-          <article class="info-tile">
-            <span class="info-label">{{ labels().groupLevel }}</span>
-            <strong class="tile-value">{{ creature.groupLevel }}</strong>
-          </article>
+          <div>
+            <dt>{{ labels().groupLevel }}</dt>
+            <dd>{{ creature.groupLevel }}</dd>
+          </div>
         }
         @if (creature.location) {
-          <article class="info-tile info-tile--wide">
-            <span class="info-label">{{ labels().location }}</span>
-            <strong class="tile-value">{{ creature.location }}</strong>
-          </article>
+          <div>
+            <dt>{{ labels().location }}</dt>
+            <dd>{{ creature.location }}</dd>
+          </div>
         }
         @if (creature.accessQuest) {
-          <article class="info-tile info-tile--wide">
-            <span class="info-label">{{ labels().accessQuest }}</span>
-            <strong class="tile-value">{{ creature.accessQuest }}</strong>
-          </article>
+          <div>
+            <dt>{{ labels().accessQuest }}</dt>
+            <dd>{{ creature.accessQuest }}</dd>
+          </div>
         }
+        @if (creature.attackStyle?.length) {
+          <div>
+            <dt>{{ labels().attackStyle }}</dt>
+            <dd>{{ creature.attackStyle?.join(', ') }}</dd>
+          </div>
+        }
+      </dl>
+    </section>
+    @if (creature.resistances) {
+      <section class="app-window">
+        <h2 class="app-window__title">{{ labels().resistances }}</h2>
+        <ul class="app-chips app-window__body">
+          @for (entry of resistanceEntries(creature); track entry.label) {
+            <li class="app-chip {{ resistanceClass(entry.value) }}"
+              >{{ entry.label }} {{ entry.value > 0 ? '+' : '' }}{{ entry.value }}%</li
+            >
+          }
+        </ul>
       </section>
-
-      @if (creature.resistances) {
-        <section class="detail-card">
-          <h3>{{ labels().resistances }}</h3>
-          <div class="resistance-list">
-            @for (entry of resistanceEntries(creature); track entry.label) {
-              <span class="resistance-chip {{ resistanceClass(entry.value) }}">
-                {{ entry.label }} {{ entry.value > 0 ? '+' : '' }}{{ entry.value }}%
-              </span>
-            }
-          </div>
-        </section>
-      }
-
-      @if (creature.attackStyle?.length) {
-        <section class="detail-card">
-          <h3>{{ labels().attackStyle }}</h3>
-          <ul class="tag-list">
-            @for (attack of creature.attackStyle; track attack) {
-              <li class="tag-chip">{{ attack }}</li>
-            }
-          </ul>
-        </section>
-      }
-
-      @if (creature.loot?.length) {
-        <section class="detail-card detail-card--wide">
-          <h3>{{ labels().loot }}</h3>
-          <div class="loot-grid">
+    }
+    @if (creature.loot?.length) {
+      <section class="app-window">
+        <h2 class="app-window__title">{{ labels().loot }}</h2>
+        <table class="app-table app-table--stack">
+          <thead>
+            <tr>
+              <th>{{ labels().item }}</th>
+              <th>{{ labels().lootChance }}</th>
+              <th>{{ labels().notes }}</th>
+            </tr>
+          </thead>
+          <tbody>
             @for (loot of creature.loot; track loot.name) {
-              <div class="loot-tile">
-                <div class="loot-tile__header">
-                  <span class="loot-chance">{{ loot.chance }}</span>
-                </div>
-                <strong>{{ loot.name }}</strong>
-                @if (loot.notes) {
-                  <small class="loot-notes">{{ loot.notes }}</small>
-                }
-              </div>
+              <tr>
+                <td class="app-table__main">{{ loot.name }}</td>
+                <td [attr.data-label]="labels().lootChance">{{ loot.chance || '-' }}</td>
+                <td>{{ loot.notes ?? '' }}</td>
+              </tr>
             }
-          </div>
-        </section>
-      }
-
-      @if (creature.droppedItems.length > 0) {
-        <section class="detail-card detail-card--wide">
-          <h3>{{ labels().droppedItems }}</h3>
-          <div class="item-chips">
+          </tbody>
+        </table>
+      </section>
+    }
+    @if (creature.droppedItems.length > 0) {
+      <section class="app-window">
+        <h2 class="app-window__title">{{ labels().droppedItems }}</h2>
+        <table class="app-table app-table--stack">
+          <thead>
+            <tr>
+              <th>{{ labels().item }}</th>
+              <th>{{ labels().marketValue }}</th>
+            </tr>
+          </thead>
+          <tbody>
             @for (item of creature.droppedItems; track item.id) {
-              <a class="item-chip item-chip--link" [routerLink]="['/loot']">
-                {{ item.name }}
-                <span class="item-chip__value">{{ item.marketValue | appNumber }} gp</span>
-              </a>
+              <tr>
+                <td class="app-table__main">{{ item.name }}</td>
+                <td class="app-table__number" [attr.data-label]="labels().marketValue"
+                  >{{ item.marketValue | appNumber }} gp</td
+                >
+              </tr>
             }
-          </div>
-        </section>
-      }
-
-      @if (creature.huntingPlaces.length > 0) {
-        <section class="detail-card detail-card--wide">
-          <h3>{{ labels().huntingPlaces }}</h3>
-          <div class="place-links">
+          </tbody>
+        </table>
+      </section>
+    }
+    @if (creature.huntingPlaces.length > 0) {
+      <section class="app-window">
+        <h2 class="app-window__title">{{ labels().huntingPlaces }}</h2>
+        <table class="app-table app-table--stack">
+          <thead>
+            <tr>
+              <th>{{ labels().place }}</th>
+              <th>{{ labels().level }}</th>
+            </tr>
+          </thead>
+          <tbody>
             @for (place of creature.huntingPlaces; track place.id) {
-              <a class="place-link" [routerLink]="['/hunting-places', place.id]">
-                {{ place.name }}
-                <span class="place-link__level">{{ place.minLevel }}+</span>
-              </a>
+              <tr>
+                <td class="app-table__main"
+                  ><a class="app-table__link" [routerLink]="['/hunting-places', place.id]">{{
+                    place.name
+                  }}</a></td
+                >
+                <td class="app-table__number" [attr.data-label]="labels().level"
+                  >{{ place.minLevel }}+</td
+                >
+              </tr>
             }
-          </div>
-        </section>
-      }
-
-      @if (
-        !creature.imageUrl &&
-        !creature.shortDescription &&
-        !creature.resistances &&
-        !creature.attackStyle?.length &&
-        !creature.loot?.length &&
-        creature.droppedItems.length === 0 &&
-        creature.huntingPlaces.length === 0
-      ) {
-        <div class="empty-state">{{ labels().noData }}</div>
-      }
-    </div>
-  } @else {
-    <div class="not-found">
-      <h2>{{ labels().notFound }}</h2>
-      <a routerLink="/loot">{{ labels().notFoundAction }}</a>
-    </div>
-  }
-</div>
+          </tbody>
+        </table>
+      </section>
+    }
+  </div>
+} @else {
+  <div class="app-message app-window"
+    ><p>{{ labels().notFound }}</p
+    ><a routerLink="/boosted">{{ labels().notFoundAction }}</a></div
+  >
+}

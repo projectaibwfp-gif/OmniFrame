@@ -1,58 +1,46 @@
-<main class="login-page">
-  <section class="login-card card border-0">
-    <div class="login-intro">
-      <div class="brand-mark" aria-hidden="true">OF</div>
-      <p class="eyebrow">Portal dla graczy Tibii</p>
-      <h1>Witaj w {{ appDisplayName }}</h1>
-      <p class="subtitle">
-        Odkrywaj świat Tibii, sprawdzaj postacie i planuj kolejne przygody w jednym miejscu.
-      </p>
+<main class="login">
+  <section class="login__intro">
+    <span class="login__mark" aria-hidden="true">OF</span>
+    <p class="login__audience">{{ labels().audience }}</p>
+    <h1>{{ labels().welcome }} {{ appDisplayName }}</h1>
+    <p class="login__lead">{{ labels().intro }}</p>
 
-      <div class="login-features">
-        <div class="feature">
-          <span class="feature-icon" aria-hidden="true">⌕</span>
-          <div>
-            <strong>Sprawdzaj postacie</strong>
-            <span>Poziom, profesja, świat i EXP</span>
-          </div>
-        </div>
-        <div class="feature">
-          <span class="feature-icon" aria-hidden="true">◆</span>
-          <div>
-            <strong>Znajduj swoje miejsce</strong>
-            <span>Hunting places, questy i charm places</span>
-          </div>
-        </div>
-        <div class="feature">
-          <span class="feature-icon" aria-hidden="true">✦</span>
-          <div>
-            <strong>Bądź na bieżąco</strong>
-            <span>Boosty i najnowsze wiadomości z Tibii</span>
-          </div>
-        </div>
-      </div>
-    </div>
+    <ul class="login__features">
+      @for (feature of labels().features; track feature.icon) {
+        <li>
+          <span class="login__slot">
+            <img [src]="'/icons/' + feature.icon + '.webp'" alt="" width="32" height="32" />
+          </span>
+          <span>
+            <strong>{{ feature.title }}</strong>
+            <span>{{ feature.text }}</span>
+          </span>
+        </li>
+      }
+    </ul>
+  </section>
 
-    <div class="login-action">
-      <p class="action-eyebrow">Zacznij swoją przygodę</p>
-      <h2>Zaloguj się, aby wejść do portalu</h2>
-      <p class="action-note">Korzystaj z konta Google. To szybkie i bezpieczne.</p>
-      @if (authService.loginError(); as loginError) {
-        <p class="login-error" role="alert">{{ loginError }}</p>
-      }
-      @if (buttonFailed()) {
-        <button class="btn btn-primary" type="button" (click)="renderGoogleButton()">
-          Spróbuj ponownie
-        </button>
-      }
-      @if (authService.signingIn()) {
-        <p class="action-note" role="status">Trwa logowanie...</p>
-      }
-      <div
-        #googleButton
-        class="google-button-container"
-        [class.google-button-container--busy]="authService.signingIn()"
-      ></div>
-    </div>
+  <section class="login__action">
+    <h2>{{ labels().heading }}</h2>
+    <p>{{ labels().note }}</p>
+
+    @if (authService.loginError(); as loginError) {
+      <p class="login__error" role="alert">{{ loginError }}</p>
+    }
+    @if (buttonFailed()) {
+      <button class="btn btn-primary" type="button" (click)="renderGoogleButton()">
+        {{ labels().retry }}
+      </button>
+    }
+    @if (authService.signingIn()) {
+      <p role="status">{{ labels().signingIn }}</p>
+    }
+    <div
+      #googleButton
+      class="login__google"
+      [class.login__google--busy]="authService.signingIn()"
+    ></div>
+
+    <a class="login__browse" routerLink="/hunting-places">{{ labels().browse }}</a>
   </section>
 </main>

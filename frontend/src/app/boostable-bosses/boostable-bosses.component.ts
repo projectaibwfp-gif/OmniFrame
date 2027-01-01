@@ -1,52 +1,83 @@
 import { ChangeDetectionStrategy, Component, computed, inject, signal } from '@angular/core';
-import { RouterLink } from '@angular/router';
 import { rxResource } from '@angular/core/rxjs-interop';
-import type { BoostableBossDto, TibiaCreatureDto } from '@shared/api-contract';
+import { FormsModule } from '@angular/forms';
+import { RouterLink } from '@angular/router';
+import { PaginationComponent } from '../components/pagination/pagination.component';
+import { createPagedList } from '../core/paged-list';
 import { resourceValueOr } from '../core/resource-value';
+import { LocalizationService } from '../services/localization.service';
+import { buildBoostedLabels } from './boostable-bosses.labels';
 import { BoostableBossesService } from './boostable-bosses.service';
 import { withResolvedBossImage } from './boosted-bosses.data';
 import { withResolvedCreatureImage } from './boosted-creatures.data';
 
+type BoostedKind = 'boss' | 'creature';
+
+const LIST_PAGE_SIZE = 48;
+
 @Component({
   selector: 'app-boostable-bosses',
-  imports: [RouterLink],
+  imports: [FormsModule, RouterLink, PaginationComponent],
   templateUrl: './boostable-bosses.component.html',
   styleUrl: './boostable-bosses.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class BoostableBossesComponent {
+  protected readonly kinds: BoostedKind[] = ['boss', 'creature'];
   protected readonly bossesResource = rxResource({
     stream: () => this.boostableBossesService.getBoostableBosses(),
   });
   protected readonly creaturesResource = rxResource({
     stream: () => this.boostableBossesService.getCreatures(),
   });
-  protected readonly bossesData = resourceValueOr(this.bossesResource, null);
-  protected readonly creaturesData = resourceValueOr(this.creaturesResource, null);
-  protected readonly isBossListCollapsed = signal(true);
-  protected readonly isCreatureListCollapsed = signal(true);
-  protected readonly boostedBoss = computed<BoostableBossDto | null>(() => {
-    const boosted = this.bossesData()?.boosted;
-    return boosted ? withResolvedBossImage(boosted) : null;
-  });
-  protected readonly boostedCreature = computed<TibiaCreatureDto | null>(() => {
-    const boosted = this.creaturesData()?.boosted;
-    return boosted ? withResolvedCreatureImage(boosted) : null;
-  });
-  protected readonly availableBosses = computed(() =>
-    (this.bossesData()?.boostableBossList ?? []).map(withResolvedBossImage),
+
+  protected readonly labels = computed(() =>
+    buildBoostedLabels(this.localization.currentLocale() === 'pl'),
   );
-  protected readonly availableCreatures = computed(() =>
-    (this.creaturesData()?.creatureList ?? []).map(withResolvedCreatureImage),
+  protected readonly kind = signal<BoostedKind>('boss');
+  protected readonly search = signal('');
+
+  protected readonly boostedToday = computed(() => {
+    const boss = this.bossesData()?.boosted;
+    const creature = this.creaturesData()?.boosted;
+    return [
+      {
+        kind: 'boss',
+        label: this.labels().boss,
+        target: boss ? withResolvedBossImage(boss) : null,
+      },
+      {
+        kind: 'creature',
+        label: this.labels().creature,
+        target: creature ? withResolvedCreatureImage(creature) : null,
+      },
+    ];
+  });
+  protected readonly activeResource = computed(() =>
+    this.kind() === 'boss' ? this.bossesResource : this.creaturesResource,
   );
+  protected readonly filteredList = computed(() => {
+    const query = this.search().trim().toLowerCase();
+    const list =
+      this.kind() === 'boss'
+        ? (this.bossesData()?.boostableBossList ?? []).map(withResolvedBossImage)
+        : (this.creaturesData()?.creatureList ?? []).map(withResolvedCreatureImage);
+    return list.filter(({ name }) => name.toLowerCase().includes(query));
+  });
+  protected readonly paged = createPagedList(this.filteredList, LIST_PAGE_SIZE);
 
   private readonly boostableBossesService = inject(BoostableBossesService);
+  private readonly localization = inject(LocalizationService);
+  private readonly bossesData = resourceValueOr(this.bossesResource, null);
+  private readonly creaturesData = resourceValueOr(this.creaturesResource, null);
 
-  protected toggleBossList(): void {
-    this.isBossListCollapsed.update((value) => !value);
+  protected setKind(kind: BoostedKind): void {
+    this.kind.set(kind);
+    this.paged.resetPage();
   }
 
-  protected toggleCreatureList(): void {
-    this.isCreatureListCollapsed.update((value) => !value);
+  protected setSearch(value: string): void {
+    this.search.set(value);
+    this.paged.resetPage();
   }
 }

@@ -1,26 +1,38 @@
 import { ChangeDetectionStrategy, Component, computed, inject, signal } from '@angular/core';
-import { RouterLink } from '@angular/router';
 import { rxResource } from '@angular/core/rxjs-interop';
+import { FormsModule } from '@angular/forms';
+import { RouterLink } from '@angular/router';
 import type { TibiaWorldOverviewDto } from '@shared/api-contract';
+import { SortHeaderComponent } from '../components/sort-header/sort-header.component';
 import { AppDateTimePipe } from '../core/date-time.pipe';
+import { AppNumberPipe } from '../core/number-format.pipe';
 import { resourceValueOr } from '../core/resource-value';
+import { createSort } from '../core/sort';
 import { LocalizationService } from '../services/localization.service';
 import { TibiaWorldsService } from './tibia-worlds.service';
 import { buildWorldsLabels } from './tibia-worlds.labels';
 
-type WorldListKind = 'regular' | 'tournament';
+type SortField = 'name' | 'playersOnline' | 'pvpType' | 'location';
 
 interface WorldListSection {
-  kind: WorldListKind;
   title: string;
   worlds: TibiaWorldOverviewDto[];
 }
 
+const COMPARATORS: Record<
+  SortField,
+  (a: TibiaWorldOverviewDto, b: TibiaWorldOverviewDto) => number
+> = {
+  name: (a, b) => a.name.localeCompare(b.name),
+  playersOnline: (a, b) => (a.playersOnline ?? 0) - (b.playersOnline ?? 0),
+  pvpType: (a, b) => (a.pvpType ?? '').localeCompare(b.pvpType ?? ''),
+  location: (a, b) => (a.location ?? '').localeCompare(b.location ?? ''),
+};
+
 @Component({
   selector: 'app-tibia-worlds',
-  imports: [RouterLink, AppDateTimePipe],
+  imports: [FormsModule, RouterLink, AppDateTimePipe, AppNumberPipe, SortHeaderComponent],
   templateUrl: './tibia-worlds.component.html',
-  styleUrl: './tibia-worlds.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class TibiaWorldsComponent {
@@ -28,34 +40,30 @@ export class TibiaWorldsComponent {
     stream: () => this.tibiaWorldsService.getWorlds(),
   });
   protected readonly data = resourceValueOr(this.worldsResource, null);
+  protected readonly search = signal('');
+  protected readonly sort = createSort<SortField>('name');
 
   protected readonly labels = computed(() =>
     buildWorldsLabels(this.localization.currentLocale() === 'pl'),
   );
-  protected readonly sections = computed<WorldListSection[]>(() => [
-    {
-      kind: 'regular',
-      title: this.labels().regularTitle,
-      worlds: this.data()?.regularWorlds ?? [],
-    },
-    {
-      kind: 'tournament',
-      title: this.labels().tournamentTitle,
-      worlds: this.data()?.tournamentWorlds ?? [],
-    },
-  ]);
+  protected readonly sections = computed<WorldListSection[]>(() =>
+    [
+      { title: this.labels().regularTitle, worlds: this.data()?.regularWorlds ?? [] },
+      { title: this.labels().tournamentTitle, worlds: this.data()?.tournamentWorlds ?? [] },
+    ]
+      .map(({ title, worlds }) => ({ title, worlds: this.filterAndSort(worlds) }))
+      .filter(({ worlds }) => worlds.length > 0),
+  );
 
-  private readonly collapsedKinds = signal<readonly WorldListKind[]>(['regular', 'tournament']);
   private readonly tibiaWorldsService = inject(TibiaWorldsService);
   private readonly localization = inject(LocalizationService);
 
-  protected isCollapsed(kind: WorldListKind): boolean {
-    return this.collapsedKinds().includes(kind);
-  }
-
-  protected toggleSection(kind: WorldListKind): void {
-    this.collapsedKinds.update((kinds) =>
-      kinds.includes(kind) ? kinds.filter((item) => item !== kind) : [...kinds, kind],
-    );
+  private filterAndSort(worlds: TibiaWorldOverviewDto[]): TibiaWorldOverviewDto[] {
+    const query = this.search().trim().toLowerCase();
+    const compare = COMPARATORS[this.sort.field()];
+    const multiplier = this.sort.multiplier();
+    return worlds
+      .filter((world) => world.name.toLowerCase().includes(query))
+      .sort((a, b) => compare(a, b) * multiplier);
   }
 }

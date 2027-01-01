@@ -11,10 +11,12 @@ export interface WorldDetailLabels {
   creationDate: string;
   playersOnline: string;
   onlinePlayersTitle: string;
-  toggleExpand: string;
-  toggleCollapse: string;
-  collapsedNote: string;
   noneOnline: string;
+  player: string;
+  level: string;
+  vocation: string;
+  previous: string;
+  next: string;
   loading: string;
   retry: string;
   error: string;
@@ -38,10 +40,12 @@ export function buildWorldDetailLabels(isPl: boolean): WorldDetailLabels {
     creationDate: isPl ? 'Data utworzenia' : 'Creation date',
     playersOnline: isPl ? 'Graczy online' : 'Players online',
     onlinePlayersTitle: isPl ? 'Gracze online' : 'Players online',
-    toggleExpand: isPl ? 'Rozwiń listę' : 'Expand list',
-    toggleCollapse: isPl ? 'Zwiń listę' : 'Collapse list',
-    collapsedNote: isPl ? 'Lista jest zwinięta.' : 'The list is collapsed.',
     noneOnline: isPl ? 'Nikt nie jest online.' : 'Nobody is online right now.',
+    player: isPl ? 'Gracz' : 'Player',
+    level: isPl ? 'Poziom' : 'Level',
+    vocation: isPl ? 'Profesja' : 'Vocation',
+    previous: isPl ? 'Poprzednia' : 'Previous',
+    next: isPl ? 'Następna' : 'Next',
     loading: isPl ? 'Ładowanie świata...' : 'Loading world...',
     retry: isPl ? 'Spróbuj ponownie' : 'Retry',
     error: isPl ? 'Nie udało się pobrać danych świata.' : 'Could not load the world details.',

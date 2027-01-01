@@ -1,21 +1,16 @@
 import { ChangeDetectionStrategy, Component, computed, inject } from '@angular/core';
 import { rxResource } from '@angular/core/rxjs-interop';
 import { RouterLink } from '@angular/router';
-import { AuthService } from '../auth/auth.service';
 import { AppDateTimePipe } from '../core/date-time.pipe';
 import { POLISH_NUMBER_FORMAT_LOCALE, formatNumber } from '../core/number-format';
 import { resourceErrorMessage, resourceValueOr } from '../core/resource-value';
 import { DashboardService, type DashboardActivityPoint } from './dashboard.service';
-import { buildAreaPath, buildLinePath, buildYAxisTicks, toBarHeights } from './dashboard-chart';
+import { buildAreaPath, buildLinePath, buildYAxisTicks } from './dashboard-chart';
 
-interface DashboardStatCard {
+interface DashboardStat {
   label: string;
   value: string;
   note: string;
-  icon: string;
-  iconClass: string;
-  barClass: string;
-  bars: number[];
 }
 
 @Component({
@@ -31,7 +26,6 @@ export class DashboardComponent {
   });
   protected readonly dashboard = resourceValueOr(this.dashboardResource, null);
   protected readonly errorMessage = resourceErrorMessage(this.dashboardResource);
-  protected readonly currentUser = inject(AuthService).user;
   protected readonly todayLabel = this.formatTodayLabel();
   protected readonly activity = computed(() => this.dashboard()?.activity ?? []);
   protected readonly chartMax = computed(() => {
@@ -58,7 +52,7 @@ export class DashboardComponent {
       this.chartMax(),
     ),
   );
-  protected readonly statCards = computed<DashboardStatCard[]>(() => {
+  protected readonly stats = computed<DashboardStat[]>(() => {
     const dashboard = this.dashboard();
     if (!dashboard) {
       return [];
@@ -72,11 +66,7 @@ export class DashboardComponent {
       {
         label: 'Konta Google',
         value: this.formatNumber(dashboard.overview.totalUsers),
-        note: `${dashboard.overview.verifiedUsers} zweryfikowanych adresow (${dashboard.overview.verifiedShare}%)`,
-        icon: 'G',
-        iconClass: 'purple',
-        barClass: 'purple-bars',
-        bars: toBarHeights(activity.map((point) => point.signups)),
+        note: `${dashboard.overview.verifiedUsers} zweryfikowanych adresów (${dashboard.overview.verifiedShare}%)`,
       },
       {
         label: 'Logowania dzisiaj',
@@ -84,12 +74,8 @@ export class DashboardComponent {
         note: this.formatDailyChange(
           today?.logins ?? 0,
           yesterday?.logins ?? 0,
-          'wzgledem wczoraj',
+          'względem wczoraj',
         ),
-        icon: '◉',
-        iconClass: 'green',
-        barClass: 'green-bars',
-        bars: toBarHeights(activity.map((point) => point.logins)),
       },
       {
         label: 'Nowi dzisiaj',
@@ -99,37 +85,19 @@ export class DashboardComponent {
           yesterday?.signups ?? 0,
           'rejestracji vs wczoraj',
         ),
-        icon: '+',
-        iconClass: 'orange',
-        barClass: 'orange-bars',
-        bars: toBarHeights(activity.map((point) => point.signups)),
       },
       {
         label: 'Konta z polecenia',
         value: this.formatNumber(dashboard.overview.referredUsers),
         note: `${dashboard.overview.referralShare}% wszystkich rejestracji`,
-        icon: '↗',
-        iconClass: 'blue',
-        barClass: 'blue-bars',
-        bars: toBarHeights(activity.map((point) => point.referredSignups)),
       },
     ];
-  });
-  protected readonly topReferrer = computed(() => this.dashboard()?.topReferrers[0] ?? null);
-  protected readonly latestActiveUser = computed(() => this.dashboard()?.recentUsers[0] ?? null);
-  protected readonly usersWithoutReferral = computed(() => {
-    const dashboard = this.dashboard();
-    if (!dashboard) {
-      return 0;
-    }
-
-    return dashboard.overview.totalUsers - dashboard.overview.referredUsers;
   });
 
   private readonly dashboardService = inject(DashboardService);
 
   protected activitySummary(point: DashboardActivityPoint): string {
-    return `${point.logins} logowan / ${point.signups} rejestracji`;
+    return `${point.logins} logowań / ${point.signups} rejestracji`;
   }
 
   private formatTodayLabel(): string {

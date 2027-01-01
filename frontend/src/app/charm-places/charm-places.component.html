@@ -1,148 +1,96 @@
-<div class="charm-places-page">
-  <header class="charm-places-page__header">
-    <p class="charm-places-page__eyebrow">{{ labels().eyebrow }}</p>
+<div class="app-page">
+  <section class="app-window">
     <h1>{{ labels().title }}</h1>
-    <p class="charm-places-page__intro">{{ labels().intro }}</p>
-  </header>
+    <p class="app-window__intro">{{ labels().intro }}</p>
 
-  <section class="filters-card">
-    <div class="filters-grid">
-      <div class="filter-field">
-        <label for="charm-search">{{ labels().title }}</label>
-        <input
-          id="charm-search"
-          type="text"
-          class="filter-input"
-          [ngModel]="searchName()"
-          (ngModelChange)="setSearchName($event)"
-          [placeholder]="labels().searchPlaceholder"
-          autocomplete="off"
-        />
-      </div>
-
-      <div class="filter-field">
-        <label for="charm-city">{{ labels().cityLabel }}</label>
-        <select
-          id="charm-city"
-          class="filter-select"
-          [ngModel]="selectedCity()"
-          (ngModelChange)="setCity($event)"
-        >
-          <option value="">{{ labels().allCities }}</option>
-          @for (city of cities; track city) {
-            <option [value]="city">{{ city }}</option>
-          }
-        </select>
-      </div>
-
-      <div class="filter-field">
-        <label for="charm-vocation">{{ labels().vocationLabel }}</label>
-        <select
-          id="charm-vocation"
-          class="filter-select"
-          [ngModel]="selectedVocation()"
-          (ngModelChange)="setVocation($event)"
-        >
-          <option value="">{{ labels().allVocations }}</option>
-          @for (vocation of vocations; track vocation) {
-            <option [value]="vocation">{{ vocation }}</option>
-          }
-        </select>
-      </div>
-
-      <div class="filter-field filter-field--actions">
-        <span class="filter-label">&nbsp;</span>
-        <button class="btn btn-outline-secondary w-100" type="button" (click)="clearFilters()">
-          {{ labels().clearFilters }}
-        </button>
-      </div>
-    </div>
-
-    <div class="sort-bar">
-      <span class="sort-label">{{ labels().sortBy }}:</span>
-      <button class="sort-button" type="button" (click)="sort.toggle('creatureName')">
-        {{ labels().sortCreature }} {{ sort.indicator('creatureName') }}
-      </button>
-      <button class="sort-button" type="button" (click)="sort.toggle('placeName')">
-        {{ labels().sortPlace }} {{ sort.indicator('placeName') }}
-      </button>
-      <button class="sort-button" type="button" (click)="sort.toggle('city')">
-        {{ labels().sortCity }} {{ sort.indicator('city') }}
-      </button>
-      <button class="sort-button" type="button" (click)="sort.toggle('minLevel')">
-        {{ labels().sortLevel }} {{ sort.indicator('minLevel') }}
-      </button>
-    </div>
-  </section>
-
-  <section class="results-bar">
-    <span class="results-count"
-      >{{ labels().found }}: <strong>{{ filteredPlaces().length }}</strong></span
-    >
-    <div class="page-size">
-      <label class="filter-label" for="page-size">{{ labels().perPage }}:</label>
+    <div class="app-toolbar">
+      <input
+        type="search"
+        autocomplete="off"
+        [attr.aria-label]="labels().searchPlaceholder"
+        [placeholder]="labels().searchPlaceholder"
+        [ngModel]="searchName()"
+        (ngModelChange)="setSearchName($event)"
+      />
       <select
-        id="page-size"
-        class="filter-select"
-        [ngModel]="paged.pageSize()"
-        (ngModelChange)="paged.setPageSize(+$event)"
+        [attr.aria-label]="labels().cityLabel"
+        [ngModel]="selectedCity()"
+        (ngModelChange)="setCity($event)"
       >
-        @for (size of paged.pageSizeOptions; track size) {
-          <option [value]="size">{{ size }}</option>
+        <option value="">{{ labels().cityLabel }}: {{ labels().all }}</option>
+        @for (city of cities; track city) {
+          <option [value]="city">{{ city }}</option>
         }
       </select>
+      <select
+        [attr.aria-label]="labels().vocationLabel"
+        [ngModel]="selectedVocation()"
+        (ngModelChange)="setVocation($event)"
+      >
+        <option value="">{{ labels().vocationLabel }}: {{ labels().all }}</option>
+        @for (vocation of vocations; track vocation) {
+          <option [value]="vocation">{{ vocation }}</option>
+        }
+      </select>
+      <button class="btn btn-primary" type="button" (click)="clearFilters()">
+        {{ labels().clearFilters }}
+      </button>
+      <p class="app-toolbar__count">{{ labels().found }}: {{ filteredPlaces().length }}</p>
     </div>
+
+    <table class="app-table app-table--stack">
+      <thead>
+        <tr>
+          <th appSortHeader field="creatureName" [sort]="sort" (sorted)="paged.resetPage()">
+            {{ labels().creature }}
+          </th>
+          <th appSortHeader field="placeName" [sort]="sort" (sorted)="paged.resetPage()">
+            {{ labels().place }}
+          </th>
+          <th appSortHeader field="city" [sort]="sort" (sorted)="paged.resetPage()">
+            {{ labels().cityLabel }}
+          </th>
+          <th appSortHeader field="minLevel" [sort]="sort" (sorted)="paged.resetPage()">
+            {{ labels().level }}
+          </th>
+          <th>{{ labels().professions }}</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (place of paged.items(); track place.id) {
+          <tr>
+            <td class="app-table__main">
+              <a class="app-table__link" [routerLink]="['/charm-places', place.id]">{{
+                place.creatureName
+              }}</a>
+            </td>
+            <td [attr.data-label]="labels().place">{{ place.placeName }}</td>
+            <td [attr.data-label]="labels().cityLabel">{{ place.city }}</td>
+            <td class="app-table__number" [attr.data-label]="labels().level">
+              {{ place.minLevel }}+
+            </td>
+            <td [attr.data-label]="labels().professions">
+              {{ place.recommendedVocations.join(', ') }}
+            </td>
+          </tr>
+        } @empty {
+          <tr>
+            <td class="app-message" colspan="5">{{ labels().emptyTitle }}</td>
+          </tr>
+        }
+      </tbody>
+    </table>
   </section>
 
-  @if (paged.items().length > 0) {
-    <section class="places-grid">
-      @for (place of paged.items(); track place.id) {
-        <article class="place-card" [routerLink]="['/charm-places', place.id]">
-          <div class="place-card__header">
-            <h3>{{ place.creatureName }}</h3>
-            <span class="place-card__city">{{ place.city }}</span>
-          </div>
-
-          <div class="place-card__level">
-            <span class="level-badge">{{ place.minLevel }}+</span>
-          </div>
-
-          <div class="place-card__row">
-            <span class="place-card__label">{{ labels().place }}:</span>
-            <span class="place-card__value">{{ place.placeName }}</span>
-          </div>
-
-          <p class="place-card__description">{{ place.description }}</p>
-
-          <div class="place-card__vocations">
-            <span class="vocations-label">{{ labels().professions }}:</span>
-            <div class="vocations-list">
-              @for (vocation of place.recommendedVocations; track vocation) {
-                <span class="vocation-chip {{ vocationClass(vocation) }}">{{ vocation }}</span>
-              }
-            </div>
-          </div>
-        </article>
-      }
-    </section>
-
-    <app-pagination
-      [page]="paged.page()"
-      [totalPages]="paged.totalPages()"
-      [startIndex]="paged.startIndex()"
-      [endIndex]="paged.endIndex()"
-      [total]="paged.total()"
-      [previousLabel]="labels().previous"
-      [nextLabel]="labels().next"
-      ariaLabel="Stronicowanie charm places"
-      (pageChange)="paged.setPage($event)"
-    />
-  } @else {
-    <div class="empty-state">
-      <p>{{ labels().emptyTitle }}</p>
-      <button class="btn btn-outline-primary" type="button" (click)="clearFilters()">
-        {{ labels().emptyAction }}
-      </button>
-    </div>
-  }
+  <app-pagination
+    [page]="paged.page()"
+    [totalPages]="paged.totalPages()"
+    [startIndex]="paged.startIndex()"
+    [endIndex]="paged.endIndex()"
+    [total]="paged.total()"
+    [previousLabel]="labels().previous"
+    [nextLabel]="labels().next"
+    [ariaLabel]="labels().pagination"
+    (pageChange)="paged.setPage($event)"
+  />
 </div>

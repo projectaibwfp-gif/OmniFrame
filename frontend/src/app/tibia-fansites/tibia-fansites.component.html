@@ -1,81 +1,64 @@
-@if (fansitesResource.isLoading()) {
-  <div class="fansites-page__message">{{ labels().loading }}</div>
-} @else if (fansitesResource.error()) {
-  <div class="fansites-page__message fansites-page__message--error">
-    {{ labels().error }}
-    <button class="fansite-card__tag" type="button" (click)="fansitesResource.reload()">
-      {{ labels().retry }}
-    </button>
-  </div>
-} @else {
-  <div class="fansites-page">
-    <header class="fansites-page__header">
-      <p class="fansites-page__eyebrow">{{ labels().eyebrow }}</p>
-      <h1>{{ labels().title }}</h1>
-      <p class="fansites-page__intro">{{ labels().intro }}</p>
-    </header>
+<div class="app-page">
+  <section class="app-window">
+    <h1>{{ labels().title }}</h1>
+    <p class="app-window__intro">{{ labels().intro }}</p>
 
-    @for (section of sections(); track section.title) {
-      <section class="section-card">
-        <h2>{{ section.title }}</h2>
+    @if (fansitesResource.isLoading()) {
+      <p class="app-message">{{ labels().loading }}</p>
+    } @else if (fansitesResource.error()) {
+      <div class="app-message app-message--error" role="alert">
+        <p>{{ labels().error }}</p>
+        <button class="btn btn-primary" type="button" (click)="fansitesResource.reload()">
+          {{ labels().retry }}
+        </button>
+      </div>
+    }
+  </section>
 
-        @if (section.fansites.length > 0) {
-          <div class="fansite-grid">
-            @for (fansite of section.fansites; track fansite.name) {
-              <article class="fansite-card">
-                <div class="fansite-card__header">
-                  @if (fansite.logoUrl) {
-                    <img
-                      class="fansite-card__logo"
-                      [src]="fansite.logoUrl"
-                      [alt]="fansite.name"
-                      loading="lazy"
-                    />
-                  }
-                  <h3 class="fansite-card__name">{{ fansite.name }}</h3>
-                </div>
-
-                @if (fansite.languages.length > 0) {
-                  <div class="fansite-card__meta">
-                    <span class="fansite-card__meta-label">{{ labels().languages }}</span>
-                    @for (language of fansite.languages; track language) {
-                      <span class="fansite-card__tag">{{ language }}</span>
-                    }
-                  </div>
+  @for (section of sections(); track section.title) {
+    <section class="app-window">
+      <h2 class="app-window__title">{{ section.title }}</h2>
+      <table class="app-table app-table--stack">
+        <thead>
+          <tr>
+            <th>{{ labels().name }}</th>
+            <th>{{ labels().languages }}</th>
+            <th>{{ labels().specials }}</th>
+            <th>{{ labels().fansiteItem }}</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (fansite of section.fansites; track fansite.name) {
+            <tr>
+              <td class="app-table__main">
+                @if (fansite.logoUrl) {
+                  <img class="app-table__image" [src]="fansite.logoUrl" alt="" loading="lazy" />
                 }
-
-                @if (fansite.specials.length > 0) {
-                  <div class="fansite-card__meta">
-                    <span class="fansite-card__meta-label">{{ labels().specials }}</span>
-                    @for (special of fansite.specials; track special) {
-                      <span class="fansite-card__tag">{{ special }}</span>
-                    }
-                  </div>
-                }
-
-                @if (fansite.fansiteItem) {
-                  <div class="fansite-card__meta">
-                    <span class="fansite-card__tag">{{ labels().fansiteItem }}</span>
-                  </div>
-                }
-
                 @if (fansite.homepage) {
                   <a
-                    class="fansite-card__link"
+                    class="app-table__link"
                     [href]="fansite.homepage"
                     target="_blank"
                     rel="noopener noreferrer"
+                    >{{ fansite.name }}</a
                   >
-                    {{ labels().homepage }}
-                  </a>
+                } @else {
+                  {{ fansite.name }}
                 }
-              </article>
-            }
-          </div>
-        } @else {
-          <div class="fansites-page__message">{{ labels().empty }}</div>
-        }
-      </section>
-    }
-  </div>
-}
+              </td>
+              <td [attr.data-label]="labels().languages">
+                {{ fansite.languages.join(', ') || '-' }}
+              </td>
+              <td [attr.data-label]="labels().specials">
+                {{ fansite.specials.join(' ') || '-' }}
+              </td>
+              <td [attr.data-label]="labels().fansiteItem">
+                {{ fansite.fansiteItem ? labels().yes : labels().no }}
+              </td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </section>
+  }
+</div>

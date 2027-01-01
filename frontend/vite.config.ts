@@ -3,6 +3,7 @@ import angular from '@analogjs/vite-plugin-angular';
 import path from 'node:path';
 import { readFileSync } from 'node:fs';
 import { APP_BASE_URL, APP_DISPLAY_NAME } from '../shared/runtime-config.ts';
+import { prerenderPlugin } from './prerender-plugin.ts';
 
 const packageJson = JSON.parse(
   readFileSync(new URL('./package.json', import.meta.url), 'utf8'),
@@ -12,6 +13,8 @@ const packageJson = JSON.parse(
 
 export default defineConfig(({ mode }) => ({
   root: './src',
+  // `root` moves the default public folder to src/public, which does not exist.
+  publicDir: path.resolve(import.meta.dirname, 'public'),
   resolve: {
     alias: {
       '@shared': path.resolve(import.meta.dirname, '../shared'),
@@ -46,6 +49,10 @@ export default defineConfig(({ mode }) => ({
       // JIT for dev, AOT for prod
       jit: mode !== 'production',
     }),
+    prerenderPlugin(
+      path.resolve(import.meta.dirname, 'dist'),
+      path.resolve(import.meta.dirname, '../shared'),
+    ),
   ],
   build: {
     outDir: '../dist',

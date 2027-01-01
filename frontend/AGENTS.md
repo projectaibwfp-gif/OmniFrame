@@ -77,14 +77,14 @@ projektu).
 
 ## Dark mode
 
-25. Motywem zarządza `ThemeService` - domyślnie `dark`, zapisuje wybór w
+25. Motywem zarządza `ThemeService` - domyślnie `light`, zapisuje wybór w
     `localStorage` i ustawia atrybut `data-theme="dark"` na `<html>`.
 26. **Komponent nie pisze własnych reguł `html[data-theme='dark']`.** Motyw
     przełącza wartości tokenów (`light-tokens` / `dark-tokens` z `_colors.scss`
     wypuszczane raz w `src/styles.scss`), więc styl oparty na tokenach flipuje
     sam. Własna reguła dark to sygnał, że gdzieś ominięto token.
 27. Wyjątek to komponenty MDBootstrapa - czytają wyłącznie swoje zmienne
-    `--mdb-*`. Ich mapowanie na nasze tokeny siedzi w bloku dark w
+    `--mdb-*`. Ich mapowanie na nasze tokeny siedzi w bloku `:root` w
     `src/styles.scss`; nowe klasy MDB dopisuj tam, nie w komponencie.
 28. Nie używaj tokenów `text-on-dark`, `text-dark-muted`, `surface-dark*` ani
     `border-dark-subtle` do zwykłego tekstu i tła - są statyczne (te same w obu
@@ -125,17 +125,19 @@ projektu).
 35. Każda strona frontendu dostaje domyślnie techniczne SEO: unikalny `title`,
     `meta description`, `canonical`, właściwe `meta robots` oraz podstawowe
     dane strukturalne `schema.org` (JSON-LD).
-36. Strony będące źródłem danych Tibii (`/news`, `/boosted`, `/character`,
+36. Strony będące źródłem danych Tibii (`/news`, `/boosted`,
     `/hunting-places`, `/charm-places`, `/quests`, `/loot`,
-    `/highscores-snapshots`, `/killstatistics` i ich widoki szczegółowe)
+    `/killstatistics` i ich widoki szczegółowe)
     projektuj jak czytelne źródło dla Google, crawlerów i modeli AI:
     opisowe URL-e, jednoznaczne nagłówki, semantyczne sekcje, stabilne etykiety
     filtrów i treść opisującą dataset.
-37. Strony prywatne lub zależne od sesji (`/login`, `/profile`, `/users` i inne
+37. Strony prywatne lub zależne od sesji (`/login`, `/profile`, `/users`, `/character`,
+    `/highscores-snapshots` i inne
     widoki niewnoszące publicznej wartości w SEO) oznaczaj `noindex,nofollow`.
 38. Po dodaniu, zmianie nazwy albo usunięciu publicznej ścieżki zaktualizuj
-    routing, SEO mapę tras, `public/sitemap.xml`, `public/robots.txt` jeśli to
-    potrzebne, oraz sekcję SEO/Routing w `frontend/README.md`.
+    routing, mapę tras w `core/seo-pages.ts`, treść dla botów w
+    `src/prerender/pages.ts` oraz sekcję SEO/Routing w `frontend/README.md`.
+    `sitemap.xml`, `robots.txt` i `llms.txt` generuje build, nie edytuj ich ręcznie.
 
 ## Data i godzina
 

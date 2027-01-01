@@ -10,6 +10,8 @@ import { LocalizationService, type Locale } from '../services/localization.servi
 export class LanguageSwitcherComponent {
   readonly localeChanged = output<Locale>();
 
+  protected readonly locales: readonly Locale[] = ['pl', 'en'];
+
   protected readonly localizationService = inject(LocalizationService);
 
   protected setLocale(locale: Locale): void {
