@@ -1,6 +1,6 @@
 import type { NextResponse, NextRequest } from 'next/server';
 import { WorldParamSchema } from '@shared/api-schemas';
-import { authorizeTibiaRequest, respondWithTibiaData } from '@/lib/tibiadata-api';
+import { respondWithTibiaData } from '@/lib/tibiadata-api';
 import { parseRouteParams } from '@/lib/request-validation';
 import { fetchGuilds } from '@/lib/tibiadata-extra';
 
@@ -11,14 +11,9 @@ interface RouteParams extends Record<string, string | undefined> {
 }
 
 export async function GET(
-  request: NextRequest,
+  _request: NextRequest,
   props: { params: Promise<RouteParams> },
 ): Promise<NextResponse> {
-  const denied = await authorizeTibiaRequest(request);
-  if (denied) {
-    return denied;
-  }
-
   const validation = parseRouteParams(await props.params, WorldParamSchema, {
     scope: 'guilds.get',
   });

@@ -1,10 +1,5 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-import { createDeniedResponse, createRequest } from '@/test/http';
-
-const authMocks = vi.hoisted(() => ({
-  isAuthDenied: vi.fn(),
-  requireAuth: vi.fn(),
-}));
+import { createRequest } from '@/test/http';
 
 const tibiadataMocks = vi.hoisted(() => ({
   fetchSpell: vi.fn(),
@@ -14,7 +9,6 @@ const tibiadataCoreMocks = vi.hoisted(() => ({
   TibiaDataNotFoundError: class TibiaDataNotFoundError extends Error {},
 }));
 
-vi.mock('@/lib/auth', () => authMocks);
 vi.mock('@/lib/tibiadata', () => tibiadataCoreMocks);
 vi.mock('@/lib/tibiadata-extra', () => tibiadataMocks);
 
@@ -25,20 +19,6 @@ const params = (spellId: string) => ({ params: Promise.resolve({ spellId }) });
 describe('GET /api/spell/:spellId', () => {
   beforeEach(() => {
     vi.clearAllMocks();
-    authMocks.requireAuth.mockResolvedValue({ session: { sub: 'google-1' } });
-    authMocks.isAuthDenied.mockImplementation((auth) => 'response' in auth);
-  });
-
-  it('denies unauthenticated access', async () => {
-    authMocks.requireAuth.mockResolvedValue({ response: createDeniedResponse() });
-
-    const response = await GET(
-      createRequest('http://localhost/api/spell/utevo lux'),
-      params('utevo lux'),
-    );
-
-    expect(response.status).toBe(401);
-    expect(tibiadataMocks.fetchSpell).not.toHaveBeenCalled();
   });
 
   it('returns spell details', async () => {

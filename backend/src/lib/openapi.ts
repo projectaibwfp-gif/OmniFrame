@@ -232,7 +232,6 @@ export const openApiDocument = {
         security: [{ sessionCookie: [] }],
         responses: {
           200: { description: 'News payload' },
-          401: { $ref: '#/components/responses/ApiError' },
           502: { $ref: '#/components/responses/ApiError' },
         },
       },
@@ -498,7 +497,6 @@ export const openApiDocument = {
         summary: 'Returns promoted and supported fansites from TibiaData.',
         responses: {
           200: { description: 'Fansites payload' },
-          401: { $ref: '#/components/responses/ApiError' },
           404: { $ref: '#/components/responses/ApiError' },
           502: { $ref: '#/components/responses/ApiError' },
         },
@@ -519,7 +517,6 @@ export const openApiDocument = {
         responses: {
           200: { description: 'Guild payload' },
           400: { $ref: '#/components/responses/ApiError' },
-          401: { $ref: '#/components/responses/ApiError' },
           404: { $ref: '#/components/responses/ApiError' },
           502: { $ref: '#/components/responses/ApiError' },
         },
@@ -540,7 +537,6 @@ export const openApiDocument = {
         responses: {
           200: { description: 'Guilds overview payload' },
           400: { $ref: '#/components/responses/ApiError' },
-          401: { $ref: '#/components/responses/ApiError' },
           404: { $ref: '#/components/responses/ApiError' },
           502: { $ref: '#/components/responses/ApiError' },
         },
@@ -567,7 +563,6 @@ export const openApiDocument = {
         responses: {
           200: { description: 'House payload' },
           400: { $ref: '#/components/responses/ApiError' },
-          401: { $ref: '#/components/responses/ApiError' },
           404: { $ref: '#/components/responses/ApiError' },
           502: { $ref: '#/components/responses/ApiError' },
         },
@@ -594,7 +589,6 @@ export const openApiDocument = {
         responses: {
           200: { description: 'Houses overview payload' },
           400: { $ref: '#/components/responses/ApiError' },
-          401: { $ref: '#/components/responses/ApiError' },
           404: { $ref: '#/components/responses/ApiError' },
           502: { $ref: '#/components/responses/ApiError' },
         },
@@ -615,7 +609,6 @@ export const openApiDocument = {
         responses: {
           200: { description: 'Spell payload' },
           400: { $ref: '#/components/responses/ApiError' },
-          401: { $ref: '#/components/responses/ApiError' },
           404: { $ref: '#/components/responses/ApiError' },
           502: { $ref: '#/components/responses/ApiError' },
         },
@@ -627,7 +620,6 @@ export const openApiDocument = {
         summary: 'Returns the full spell list from TibiaData.',
         responses: {
           200: { description: 'Spells overview payload' },
-          401: { $ref: '#/components/responses/ApiError' },
           404: { $ref: '#/components/responses/ApiError' },
           502: { $ref: '#/components/responses/ApiError' },
         },
@@ -648,7 +640,6 @@ export const openApiDocument = {
         responses: {
           200: { description: 'World payload' },
           400: { $ref: '#/components/responses/ApiError' },
-          401: { $ref: '#/components/responses/ApiError' },
           404: { $ref: '#/components/responses/ApiError' },
           502: { $ref: '#/components/responses/ApiError' },
         },
@@ -660,7 +651,6 @@ export const openApiDocument = {
         summary: 'Returns all regular and tournament worlds from TibiaData.',
         responses: {
           200: { description: 'Worlds overview payload' },
-          401: { $ref: '#/components/responses/ApiError' },
           404: { $ref: '#/components/responses/ApiError' },
           502: { $ref: '#/components/responses/ApiError' },
         },

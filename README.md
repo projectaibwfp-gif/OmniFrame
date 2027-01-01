@@ -230,17 +230,16 @@ kategoriami i orientacyjnym market value dla itemów. Dane są obecnie statyczne
 przygotowane pod przyszłe podpięcie API.
 
 W trybie dev Vite proxy przekazuje `/api/*` do
-`https://apiomniframe.vercel.app`. W produkcji robi to rewrite w
-`frontend/vercel.json`, więc cookie sesji są first-party (szczegóły w
-`frontend/README.md`). Mutacje z obcego `Origin` backend odrzuca (`403`,
+`https://apiomniframe.vercel.app`. W produkcji frontend woła na razie ten adres
+bezpośrednio (szczegóły i planowane przejście na rewrite w `frontend/README.md`). Mutacje z obcego `Origin` backend odrzuca (`403`,
 ochrona CSRF w `backend/src/proxy.ts`).
 
 ## Routing frontendu
 
-Routing używa lazy-loaded standalone components, chronionych `authGuard`
-(wymaga sesji, poza `/login`). Dashboard (`/`) i `/users` chroni dodatkowo
-`adminGuard`: użytkownik bez roli `admin` trafia na `/news`, a linki do tych
-stron są ukryte w menu. Pełna lista ścieżek jest w `frontend/README.md`
+Routing używa lazy-loaded standalone components. Strony z danymi o grze są
+publiczne, a `authGuard` chroni profil, wyszukiwarkę postaci i highscores.
+`/users` chroni `adminGuard`, a pod `/` admin widzi dashboard, pozostali
+aktualności. Linki do stron admina są ukryte w menu. Pełna lista ścieżek jest w `frontend/README.md`
 (sekcja „Routing"). Dashboard pobiera dane z `GET /api/dashboard`, lista
 użytkowników z `GET /api/users`, a komponent profilu pracuje na danych sesji
 zwracanych przez `GET /api/auth/me`.
@@ -348,7 +347,7 @@ Zasady dodatkowe:
 Repo jest wdrażane jako dwa projekty Vercel:
 
 - **frontend**: Root Directory `frontend`, framework Vite; `frontend/vercel.json`
-  ustawia build, output `dist`, rewrite SPA na `index.html` oraz nagłówki
+  ustawia build, output `dist`, rewrite SPA na `app.html` oraz nagłówki
   bezpieczeństwa (CSP, `X-Frame-Options` itd.),
 - **backend**: Root Directory `backend`, framework Next.js; zmienne
   środowiskowe `DATABASE_URL`, `SESSION_JWT_SECRET`, `SESSION_REFRESH_SECRET`

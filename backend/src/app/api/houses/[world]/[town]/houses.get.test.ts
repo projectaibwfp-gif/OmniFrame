@@ -1,10 +1,5 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-import { createDeniedResponse, createRequest } from '@/test/http';
-
-const authMocks = vi.hoisted(() => ({
-  isAuthDenied: vi.fn(),
-  requireAuth: vi.fn(),
-}));
+import { createRequest } from '@/test/http';
 
 const tibiadataMocks = vi.hoisted(() => ({
   fetchHouses: vi.fn(),
@@ -14,7 +9,6 @@ const tibiadataCoreMocks = vi.hoisted(() => ({
   TibiaDataNotFoundError: class TibiaDataNotFoundError extends Error {},
 }));
 
-vi.mock('@/lib/auth', () => authMocks);
 vi.mock('@/lib/tibiadata', () => tibiadataCoreMocks);
 vi.mock('@/lib/tibiadata-extra', () => tibiadataMocks);
 
@@ -27,20 +21,6 @@ const params = (world: string, town: string) => ({
 describe('GET /api/houses/:world/:town', () => {
   beforeEach(() => {
     vi.clearAllMocks();
-    authMocks.requireAuth.mockResolvedValue({ session: { sub: 'google-1' } });
-    authMocks.isAuthDenied.mockImplementation((auth) => 'response' in auth);
-  });
-
-  it('denies unauthenticated access', async () => {
-    authMocks.requireAuth.mockResolvedValue({ response: createDeniedResponse() });
-
-    const response = await GET(
-      createRequest('http://localhost/api/houses/Dia/Thais'),
-      params('Dia', 'Thais'),
-    );
-
-    expect(response.status).toBe(401);
-    expect(tibiadataMocks.fetchHouses).not.toHaveBeenCalled();
   });
 
   it('returns houses overview for a town', async () => {
