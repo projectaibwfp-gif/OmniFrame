@@ -47,34 +47,34 @@ function flushPromises(): Promise<void> {
   return new Promise((resolve) => setTimeout(resolve));
 }
 
+let authService: AuthService;
+let httpTesting: HttpTestingController;
+let mainCharacterService: MainCharacterService;
+
+beforeAll(() => {
+  TestBed.initTestEnvironment(BrowserTestingModule, platformBrowserTesting());
+});
+
+beforeEach(() => {
+  TestBed.configureTestingModule({
+    providers: [provideHttpClient(), provideHttpClientTesting()],
+  });
+  authService = TestBed.inject(AuthService);
+  httpTesting = TestBed.inject(HttpTestingController);
+  mainCharacterService = TestBed.inject(MainCharacterService);
+});
+
+afterEach(() => {
+  httpTesting.verify();
+  TestBed.resetTestingModule();
+});
+
+const expectRefresh = (): TestRequest =>
+  httpTesting.expectOne((request) => request.url.endsWith(REFRESH_PATH));
+const expectNoRefresh = (): void =>
+  httpTesting.expectNone((request) => request.url.endsWith(REFRESH_PATH));
+
 describe('MainCharacterService', () => {
-  let authService: AuthService;
-  let httpTesting: HttpTestingController;
-  let mainCharacterService: MainCharacterService;
-
-  beforeAll(() => {
-    TestBed.initTestEnvironment(BrowserTestingModule, platformBrowserTesting());
-  });
-
-  beforeEach(() => {
-    TestBed.configureTestingModule({
-      providers: [provideHttpClient(), provideHttpClientTesting()],
-    });
-    authService = TestBed.inject(AuthService);
-    httpTesting = TestBed.inject(HttpTestingController);
-    mainCharacterService = TestBed.inject(MainCharacterService);
-  });
-
-  afterEach(() => {
-    httpTesting.verify();
-    TestBed.resetTestingModule();
-  });
-
-  const expectRefresh = (): TestRequest =>
-    httpTesting.expectOne((request) => request.url.endsWith(REFRESH_PATH));
-  const expectNoRefresh = (): void =>
-    httpTesting.expectNone((request) => request.url.endsWith(REFRESH_PATH));
-
   it('refreshes the linked character only once although the refresh rewrites the user', async () => {
     authService.setUserFromApi(buildUser(CHARACTER_NAME));
     TestBed.tick();
@@ -136,5 +136,20 @@ describe('MainCharacterService', () => {
       code: 'CHARACTER_NOT_FOUND',
       status: HttpStatusCode.NotFound,
     });
+  });
+});
+
+describe('MainCharacterService after logout', () => {
+  it('does not sign the user back in when the refresh ends after logout', async () => {
+    authService.setUserFromApi(buildUser(CHARACTER_NAME));
+    TestBed.tick();
+    const refresh = expectRefresh();
+
+    authService.user.set(null);
+    TestBed.tick();
+    refresh.flush({ data: { user: buildUser(CHARACTER_NAME) } });
+    await flushPromises();
+
+    expect(authService.isAuthenticated()).toBe(false);
   });
 });

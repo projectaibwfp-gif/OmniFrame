@@ -39,22 +39,25 @@ Domyślnie frontend działa na `http://localhost:4200`.
 
 ## Integracja z API i CORS
 
-Frontend wywołuje backend cross-origin pod adresem z `VITE_API_BASE_URL`.
+Przeglądarka zawsze woła API pod adresem strony (`/api`):
 
-- w **dev**: domyślnie `/api` — Vite proxy przekazuje `/api/*` do
-  `https://apiomniframe.vercel.app` (same-origin dla przeglądarki),
-- w **produkcji** (build): domyślnie `https://apiomniframe.vercel.app/api` —
-  aplikacja wywołuje backend bezpośrednio z `withCredentials`, a backend zwraca
-  nagłówki CORS (`Access-Control-Allow-Origin`, `Access-Control-Allow-Credentials`)
-  z `proxy.ts`. Zmienną `VITE_API_BASE_URL` ustawiaj tylko, gdy backend jest
-  gdzie indziej.
+- w **dev** Vite proxy przekazuje `/api/*` do `https://apiomniframe.vercel.app`,
+- w **produkcji** robi to rewrite w `frontend/vercel.json`.
 
-Cookie sesji są `HttpOnly`, `SameSite=None; Secure` w produkcji, więc przeglądarka
-przesyła je przy wywołaniach cross-origin z credentialed request.
+Dzięki temu cookie sesji są własne (first-party). Przy osobnej domenie API
+Safari, tryb prywatny i blokady cookie innych firm psuły logowanie. Zmienną
+`VITE_API_BASE_URL` ustawiaj tylko, gdy backend jest gdzie indziej.
 
-> Uwaga: nie używaj `vercel.json` rewrite `/api -> apiomniframe` — Vercel nie
-> przekazuje wiarygodnie `Set-Cookie` z external rewrite, co łamie logowanie
-> (błąd `Invalid login state`).
+Odpowiedzi `/api/auth/*` mają `Cache-Control: private, no-store`, więc CDN ich
+nie zapisuje.
+
+### Logowanie i wylogowanie
+
+- `state` logowania jest pobierany tuż przed wysłaniem tokena Google, bo wygasa
+  po 10 minutach i unieważnia go druga karta.
+- Wylogowanie czeka na odpowiedź serwera: tylko on może usunąć cookie `HttpOnly`.
+- Sesję kończy wyłącznie `401` z `/auth/refresh`. Błąd `503` lub brak sieci
+  zostawia użytkownika zalogowanego.
 
 ### ApiClient i błędy API
 

@@ -14,6 +14,7 @@ export {
   refreshSessionCookie,
   requireAuth,
   revokeSessionsFromRequest,
+  SessionRejectedError,
   signSessionToken,
   storeLoginState,
   toSessionPayload,

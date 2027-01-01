@@ -14,7 +14,15 @@ const profileMocks = vi.hoisted(() => ({
 vi.mock('@/lib/auth', () => authMocks);
 vi.mock('@/lib/profile', () => profileMocks);
 
+import { MIN_USER_AGE_YEARS } from '@/lib/validation';
 import { PATCH } from './route';
+
+function birthDateBelowMinimumAge(): string {
+  const date = new Date();
+  date.setFullYear(date.getFullYear() - MIN_USER_AGE_YEARS);
+  date.setDate(date.getDate() + 2);
+  return date.toISOString().slice(0, 10);
+}
 
 describe('PATCH /api/auth/me', () => {
   beforeEach(() => {
@@ -62,7 +70,11 @@ describe('PATCH /api/auth/me', () => {
     const response = await PATCH(
       createRequest('http://localhost/api/auth/me', {
         method: 'PATCH',
-        body: JSON.stringify({ phone: null, birthDate: '2013-12-31', description: null }),
+        body: JSON.stringify({
+          phone: null,
+          birthDate: birthDateBelowMinimumAge(),
+          description: null,
+        }),
       }),
     );
 

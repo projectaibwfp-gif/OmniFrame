@@ -1,6 +1,6 @@
 import { NextResponse, type NextRequest } from 'next/server';
 import { errorResponse } from '@/lib/api-response';
-import { clearSessionCookie, refreshSessionCookie } from '@/lib/auth';
+import { clearSessionCookie, refreshSessionCookie, SessionRejectedError } from '@/lib/auth';
 import { ErrorCode } from '@/lib/errors';
 import { HttpStatus } from '@/lib/http-status';
 import { logError } from '@/lib/logger';
@@ -14,8 +14,16 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
     await refreshSessionCookie(request, response);
     return response;
   } catch (error) {
-    const message = error instanceof Error ? error.message : 'Could not refresh session';
-    logError('auth.refresh', ErrorCode.AUTH_REFRESH_FAILED, { reason: message }, error);
+    if (!(error instanceof SessionRejectedError)) {
+      logError('auth.refresh', ErrorCode.AUTH_REFRESH_UNAVAILABLE, {}, error);
+      return errorResponse(
+        'Could not refresh session',
+        HttpStatus.SERVICE_UNAVAILABLE,
+        ErrorCode.AUTH_REFRESH_UNAVAILABLE,
+      );
+    }
+
+    logError('auth.refresh', ErrorCode.AUTH_REFRESH_FAILED, { reason: error.message }, error);
     const denied = errorResponse(
       'Authentication required',
       HttpStatus.UNAUTHORIZED,

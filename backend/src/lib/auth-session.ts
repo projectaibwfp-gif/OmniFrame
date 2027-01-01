@@ -34,6 +34,14 @@ export function isAuthDenied(auth: AuthCheckResult): auth is { response: NextRes
   return 'response' in auth;
 }
 
+/**
+ * The refresh token itself is missing, invalid or revoked. Any other failure
+ * (for example an unreachable database) must not end the user's session.
+ */
+export class SessionRejectedError extends Error {
+  override readonly name = 'SessionRejectedError';
+}
+
 const ACCESS_COOKIE_NAME = 'omniframe.session';
 const REFRESH_COOKIE_NAME = 'omniframe.refresh';
 const OAUTH_STATE_COOKIE_NAME = 'omniframe.oauth_state';
@@ -211,19 +219,27 @@ export async function verifyGoogleToken(credential: string): Promise<GoogleToken
   };
 }
 
+async function verifyRefreshToken(token: string): Promise<SessionTokenPayload> {
+  try {
+    return await verifySessionToken(token, 'refresh');
+  } catch (error) {
+    throw new SessionRejectedError('Invalid refresh token', { cause: error });
+  }
+}
+
 export async function refreshSessionCookie(
   request: NextRequest,
   response: NextResponse,
 ): Promise<SessionTokenPayload> {
   const refreshToken = request.cookies.get(REFRESH_COOKIE_NAME)?.value;
   if (!refreshToken) {
-    throw new Error('Missing refresh token');
+    throw new SessionRejectedError('Missing refresh token');
   }
 
-  const session = await verifySessionToken(refreshToken, 'refresh');
+  const session = await verifyRefreshToken(refreshToken);
   const currentVersion = await readSessionVersion(session.sub);
   if (currentVersion === null || currentVersion !== session.session_version) {
-    throw new Error('Refresh token has been revoked');
+    throw new SessionRejectedError('Refresh token has been revoked');
   }
 
   await setSessionCookies(response, session, currentVersion);
@@ -261,10 +277,13 @@ export async function revokeSessionsFromRequest(request: NextRequest): Promise<v
   }
 }
 
+/**
+ * Leaves the login state cookie alone: a late logout or refresh response would
+ * otherwise break a Google login that has already started.
+ */
 export function clearSessionCookie(response: NextResponse): void {
   clearAccessCookie(response);
   clearRefreshCookie(response);
-  clearOAuthStateCookie(response);
 }
 
 export function storeLoginState(response: NextResponse, state: string): void {

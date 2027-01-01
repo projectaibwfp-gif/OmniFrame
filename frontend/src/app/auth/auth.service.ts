@@ -1,6 +1,6 @@
 import { HttpStatusCode } from '@angular/common/http';
 import { Injectable, inject, signal } from '@angular/core';
-import { firstValueFrom } from 'rxjs';
+import { firstValueFrom, timeout } from 'rxjs';
 import type {
   AuthCurrentUserResponseDto,
   AuthGoogleResponseDto,
@@ -10,7 +10,7 @@ import type {
 } from '@shared/api-contract';
 import { DEFAULT_GOOGLE_CLIENT_ID } from '@shared/runtime-config';
 import { ApiClient } from '../core/api/api-client';
-import { ApiError } from '../core/api/api-error';
+import { isHttpErrorStatus } from '../core/http-error';
 import { withSkippedAuthInterceptor } from './auth-http-context';
 import { type AuthRole, type AuthUser } from './auth-session';
 import { mapAuthUser } from './auth-user.mapper';
@@ -22,6 +22,21 @@ const GOOGLE_LOGIN_PATH = '/auth/google';
 const REFRESH_SESSION_PATH = '/auth/refresh';
 const LOGOUT_PATH = '/auth/logout';
 const REFERRAL_CAPTURE_PATH = '/referrals/capture';
+
+const GOOGLE_SCRIPT_URL = 'https://accounts.google.com/gsi/client';
+const GOOGLE_SCRIPT_TIMEOUT_MS = 10_000;
+const SESSION_REQUEST_TIMEOUT_MS = 10_000;
+const SESSION_HINT_KEY = 'omniframe.signedIn';
+
+const LOGIN_UNAVAILABLE_MESSAGE =
+  'Logowanie Google jest obecnie niedostępne. Sprawdź, czy nie blokuje go wtyczka, i spróbuj ponownie.';
+const LOGIN_CANCELLED_MESSAGE = 'Logowanie Google zostało anulowane.';
+const LOGIN_FAILED_MESSAGE = 'Nie udało się zalogować przez Google. Spróbuj ponownie.';
+const COOKIES_BLOCKED_MESSAGE =
+  'Google potwierdził logowanie, ale przeglądarka nie zapisała sesji. Zezwól tej stronie na pliki cookie i spróbuj ponownie.';
+
+/** `unavailable` means the server could not answer, so the session may still be valid. */
+export type SessionRefreshResult = 'restored' | 'expired' | 'unavailable';
 
 type GoogleCredentialResponse = {
   credential?: string;
@@ -36,7 +51,7 @@ declare global {
             client_id: string;
             callback: (response: GoogleCredentialResponse) => void;
           }) => void;
-          prompt: (callback?: (notification: GooglePromptMomentNotification) => void) => void;
+          prompt: () => void;
           renderButton: (
             parent: HTMLElement,
             options: {
@@ -54,13 +69,6 @@ declare global {
   }
 }
 
-interface GooglePromptMomentNotification {
-  isNotDisplayed: () => boolean;
-  isSkippedMoment: () => boolean;
-  getNotDisplayedReason: () => string;
-  getSkippedReason: () => string;
-}
-
 const GOOGLE_CLIENT_ID = (
   import.meta.env['VITE_GOOGLE_CLIENT_ID'] || DEFAULT_GOOGLE_CLIENT_ID
 ).trim();
@@ -69,27 +77,31 @@ const GOOGLE_CLIENT_ID = (
 export class AuthService {
   readonly user = signal<AuthUser | null>(null);
   readonly loginError = signal<string | null>(null);
+  readonly signingIn = signal(false);
+  readonly signingOut = signal(false);
+  readonly logoutFailed = signal(false);
 
   private readonly apiClient = inject(ApiClient);
   private initializePromise: Promise<void> | null = null;
-  private refreshPromise: Promise<boolean> | null = null;
-  private initialized = false;
-  private loginState = '';
-  private loginSubmissionInFlight = false;
+  private refreshPromise: Promise<SessionRefreshResult> | null = null;
 
+  /**
+   * Runs before the first render. The session cookies are HttpOnly, so a local
+   * hint tells guests and crawlers apart without waiting for two 401 responses.
+   */
   async restoreSession(): Promise<void> {
-    try {
-      const response = await firstValueFrom(
-        this.apiClient.get<AuthCurrentUserResponseDto>(CURRENT_USER_PATH),
-      );
-      this.setUserFromApi(response.user);
-      this.loginError.set(null);
-    } catch (error) {
-      if (error instanceof ApiError && error.status !== HttpStatusCode.Unauthorized) {
-        console.warn('Could not restore auth session', error);
-      }
+    if (!localStorage.getItem(SESSION_HINT_KEY)) {
+      return;
+    }
 
-      this.user.set(null);
+    try {
+      this.setUserFromApi(await this.fetchCurrentUser());
+    } catch (error) {
+      if (isHttpErrorStatus(error, HttpStatusCode.Unauthorized)) {
+        await this.refreshSession();
+        return;
+      }
+      console.warn('Could not restore auth session', error);
     }
   }
 
@@ -103,12 +115,11 @@ export class AuthService {
 
   setUserFromApi(user: AuthGoogleUserDto): void {
     this.user.set(mapAuthUser(user));
+    localStorage.setItem(SESSION_HINT_KEY, 'true');
   }
 
   async renderGoogleButton(container: HTMLElement): Promise<void> {
     this.loginError.set(null);
-    this.loginSubmissionInFlight = false;
-    this.loginState = await this.fetchLoginState();
     await this.initializeGoogleAuth();
     if (!window.google) {
       throw new Error('Google Identity Services are unavailable.');
@@ -119,18 +130,12 @@ export class AuthService {
       theme: 'outline',
       size: 'large',
       text: 'signin_with',
-      shape: 'pill',
+      shape: 'rectangular',
       width: 300,
     });
-    window.google.accounts.id.prompt((notification: GooglePromptMomentNotification) => {
-      if (notification.isNotDisplayed()) {
-        this.setLoginIssue(notification.getNotDisplayedReason());
-        return;
-      }
-      if (notification.isSkippedMoment()) {
-        this.setLoginIssue(notification.getSkippedReason());
-      }
-    });
+    // One Tap is only a shortcut: the browser may refuse to show it while the
+    // button above works, so its outcome is not reported as a login error.
+    window.google.accounts.id.prompt();
   }
 
   async captureReferral(referralCode: string): Promise<void> {
@@ -147,40 +152,52 @@ export class AuthService {
     );
   }
 
-  logout(): void {
-    this.user.set(null);
-    void firstValueFrom(this.apiClient.post(LOGOUT_PATH, {})).catch(() => undefined);
-  }
+  /**
+   * Waits for the server, because only it can clear the HttpOnly session
+   * cookies. Leaving earlier lets the login page restore the old session.
+   */
+  async logout(): Promise<boolean> {
+    if (this.signingOut()) {
+      return false;
+    }
 
-  handleSessionExpired(): void {
-    this.user.set(null);
-    window.google?.accounts.id.disableAutoSelect();
+    this.signingOut.set(true);
+    this.logoutFailed.set(false);
+    try {
+      await this.refreshPromise;
+      await firstValueFrom(
+        this.apiClient
+          .post(LOGOUT_PATH, {}, { context: withSkippedAuthInterceptor() })
+          .pipe(timeout(SESSION_REQUEST_TIMEOUT_MS)),
+      );
+      this.clearSession();
+      return true;
+    } catch (error) {
+      console.error('Could not log out', error);
+      this.logoutFailed.set(true);
+      return false;
+    } finally {
+      this.signingOut.set(false);
+    }
   }
 
   markLoginUnavailable(): void {
-    this.loginError.set('Logowanie Google jest obecnie niedostępne. Spróbuj ponownie.');
+    this.loginError.set(LOGIN_UNAVAILABLE_MESSAGE);
   }
 
-  async refreshSession(): Promise<boolean> {
-    if (this.refreshPromise) {
-      return this.refreshPromise;
-    }
-
-    this.refreshPromise = this.refreshSessionInternal();
+  async refreshSession(): Promise<SessionRefreshResult> {
+    this.refreshPromise ??= this.refreshSessionInternal();
     return this.refreshPromise;
   }
 
   private async initializeGoogleAuth(): Promise<void> {
-    if (this.initialized && window.google) {
-      return;
+    this.initializePromise ??= this.initializeGoogleClient();
+    try {
+      await this.initializePromise;
+    } catch (error) {
+      this.initializePromise = null;
+      throw error;
     }
-    if (this.initializePromise) {
-      return this.initializePromise;
-    }
-
-    this.initializePromise = this.initializeGoogleClient();
-
-    return this.initializePromise;
   }
 
   private async initializeGoogleClient(): Promise<void> {
@@ -199,7 +216,6 @@ export class AuthService {
         void this.loginWithGoogleCredential(response);
       },
     });
-    this.initialized = true;
   }
 
   private async fetchLoginState(): Promise<string> {
@@ -212,93 +228,110 @@ export class AuthService {
   }
 
   private loadGoogleScript(): Promise<void> {
+    if (window.google) {
+      return Promise.resolve();
+    }
+
     return new Promise<void>((resolve, reject) => {
-      if (window.google) {
-        resolve();
-        return;
-      }
-
-      const existingScript = document.querySelector<HTMLScriptElement>(
-        'script[src="https://accounts.google.com/gsi/client"]',
-      );
-      if (existingScript) {
-        existingScript.addEventListener('load', (): void => resolve(), { once: true });
-        existingScript.addEventListener(
-          'error',
-          (): void => reject(new Error('Cannot load Google script.')),
-          {
-            once: true,
-          },
-        );
-        return;
-      }
-
       const script = document.createElement('script');
-      script.src = 'https://accounts.google.com/gsi/client';
+      const fail = (): void => {
+        window.clearTimeout(timeoutId);
+        script.remove();
+        reject(new Error('Cannot load Google script.'));
+      };
+      const timeoutId = window.setTimeout(fail, GOOGLE_SCRIPT_TIMEOUT_MS);
+
+      script.src = GOOGLE_SCRIPT_URL;
       script.async = true;
-      script.defer = true;
-      script.onload = (): void => resolve();
-      script.onerror = (): void => reject(new Error('Cannot load Google script.'));
+      script.onload = (): void => {
+        window.clearTimeout(timeoutId);
+        resolve();
+      };
+      script.onerror = fail;
       document.head.appendChild(script);
     });
   }
 
   private async loginWithGoogleCredential(response: GoogleCredentialResponse): Promise<void> {
     if (!response.credential) {
-      this.loginError.set('Logowanie Google zostało anulowane.');
+      this.loginError.set(LOGIN_CANCELLED_MESSAGE);
       return;
     }
-    if (this.loginSubmissionInFlight || !this.loginState) {
+    if (this.signingIn()) {
       return;
     }
 
-    this.loginSubmissionInFlight = true;
-
+    this.signingIn.set(true);
+    this.loginError.set(null);
     try {
-      const result = await firstValueFrom(
-        this.apiClient.post<AuthGoogleResponseDto>(GOOGLE_LOGIN_PATH, {
-          credential: response.credential,
-          state: this.loginState,
-        }),
-      );
-      this.setUserFromApi(result.user);
-      this.loginError.set(null);
-      this.loginState = '';
+      await this.exchangeGoogleCredential(response.credential);
+      await this.openSession();
     } catch (error) {
-      this.loginError.set('Nie udało się zalogować przez Google. Spróbuj ponownie.');
+      this.loginError.set(LOGIN_FAILED_MESSAGE);
       console.error('Could not authenticate with Google', error);
     } finally {
-      this.loginSubmissionInFlight = false;
+      this.signingIn.set(false);
     }
   }
 
-  private async refreshSessionInternal(): Promise<boolean> {
+  /**
+   * The login state is fetched right before use: it expires after 10 minutes and
+   * another tab or a failed attempt invalidates it.
+   */
+  private async exchangeGoogleCredential(credential: string): Promise<void> {
+    const state = await this.fetchLoginState();
+    await firstValueFrom(
+      this.apiClient.post<AuthGoogleResponseDto>(GOOGLE_LOGIN_PATH, { credential, state }),
+    );
+  }
+
+  /** Reads the user back with the new cookies, which also proves they were stored. */
+  private async openSession(): Promise<void> {
+    try {
+      this.setUserFromApi(await this.fetchCurrentUser());
+    } catch (error) {
+      if (!isHttpErrorStatus(error, HttpStatusCode.Unauthorized)) {
+        throw error;
+      }
+      this.loginError.set(COOKIES_BLOCKED_MESSAGE);
+    }
+  }
+
+  private async fetchCurrentUser(): Promise<AuthGoogleUserDto> {
+    const response = await firstValueFrom(
+      this.apiClient
+        .get<AuthCurrentUserResponseDto>(CURRENT_USER_PATH, {
+          context: withSkippedAuthInterceptor(),
+        })
+        .pipe(timeout(SESSION_REQUEST_TIMEOUT_MS)),
+    );
+    return response.user;
+  }
+
+  private async refreshSessionInternal(): Promise<SessionRefreshResult> {
     try {
       await firstValueFrom(
-        this.apiClient.post(REFRESH_SESSION_PATH, {}, { context: withSkippedAuthInterceptor() }),
+        this.apiClient
+          .post(REFRESH_SESSION_PATH, {}, { context: withSkippedAuthInterceptor() })
+          .pipe(timeout(SESSION_REQUEST_TIMEOUT_MS)),
       );
-      const response = await firstValueFrom(
-        this.apiClient.get<AuthCurrentUserResponseDto>(CURRENT_USER_PATH, {
-          context: withSkippedAuthInterceptor(),
-        }),
-      );
-      this.setUserFromApi(response.user);
-      return true;
-    } catch {
-      this.user.set(null);
-      return false;
+      this.setUserFromApi(await this.fetchCurrentUser());
+      return 'restored';
+    } catch (error) {
+      if (!isHttpErrorStatus(error, HttpStatusCode.Unauthorized)) {
+        console.warn('Could not refresh auth session', error);
+        return 'unavailable';
+      }
+      this.clearSession();
+      return 'expired';
     } finally {
       this.refreshPromise = null;
     }
   }
 
-  private setLoginIssue(reason: string): void {
-    if (reason.includes('cancel') || reason.includes('dismiss') || reason.includes('user')) {
-      this.loginError.set('Logowanie Google zostało anulowane.');
-      return;
-    }
-    if (!this.user()) {
-      this.loginError.set('Logowanie Google jest obecnie niedostępne. Spróbuj ponownie.');
-    }
+  private clearSession(): void {
+    this.user.set(null);
+    localStorage.removeItem(SESSION_HINT_KEY);
+    window.google?.accounts.id.disableAutoSelect();
   }
 }

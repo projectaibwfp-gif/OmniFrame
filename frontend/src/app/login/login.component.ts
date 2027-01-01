@@ -5,6 +5,7 @@ import {
   afterNextRender,
   effect,
   inject,
+  signal,
   viewChild,
 } from '@angular/core';
 import { ActivatedRoute, Router } from '@angular/router';
@@ -20,6 +21,7 @@ import { APP_DISPLAY_NAME } from '@shared/runtime-config';
 export class LoginComponent {
   protected readonly appDisplayName = APP_DISPLAY_NAME;
   protected readonly authService = inject(AuthService);
+  protected readonly buttonFailed = signal(false);
 
   private readonly route = inject(ActivatedRoute);
   private readonly router = inject(Router);
@@ -33,13 +35,19 @@ export class LoginComponent {
     });
 
     afterNextRender(() => {
-      void this.syncSessionAndInitializeGoogleLogin();
+      void this.initializeGoogleLogin();
     });
   }
 
-  private async syncSessionAndInitializeGoogleLogin(): Promise<void> {
-    await this.authService.restoreSession();
-    await this.initializeGoogleLogin();
+  protected async renderGoogleButton(): Promise<void> {
+    this.buttonFailed.set(false);
+    try {
+      await this.authService.renderGoogleButton(this.googleButton().nativeElement);
+    } catch (error) {
+      console.error('Could not render Google login button', error);
+      this.authService.markLoginUnavailable();
+      this.buttonFailed.set(true);
+    }
   }
 
   private async initializeGoogleLogin(): Promise<void> {
@@ -57,15 +65,6 @@ export class LoginComponent {
       await this.authService.captureReferral(referralCode);
     } catch (error) {
       console.warn('Could not capture referral code', error);
-    }
-  }
-
-  private async renderGoogleButton(): Promise<void> {
-    try {
-      await this.authService.renderGoogleButton(this.googleButton().nativeElement);
-    } catch (error) {
-      console.error('Could not render Google login button', error);
-      this.authService.markLoginUnavailable();
     }
   }
 }

@@ -12,6 +12,8 @@ const PREFLIGHT_METHOD = 'OPTIONS';
 const CORS_ALLOWED_METHODS = ['GET', 'POST', 'PUT', 'DELETE', 'PATCH', PREFLIGHT_METHOD];
 const CORS_ALLOWED_HEADERS = ['Content-Type', 'Authorization'];
 const CORS_LIST_SEPARATOR = ',';
+const AUTH_PATH_PREFIX = '/api/auth/';
+const NO_STORE = 'private, no-store';
 
 const allowedOrigin = isProd ? PROD_ALLOWED_ORIGIN : DEV_ALLOWED_ORIGIN;
 const SAFE_METHODS: ReadonlySet<string> = new Set(['GET', 'HEAD', PREFLIGHT_METHOD]);
@@ -82,7 +84,11 @@ export function proxy(request: NextRequest): NextResponse {
     );
   }
 
-  return applyCorsHeaders(NextResponse.next(), requestOrigin);
+  const response = applyCorsHeaders(NextResponse.next(), requestOrigin);
+  if (request.nextUrl.pathname.startsWith(AUTH_PATH_PREFIX)) {
+    response.headers.set('Cache-Control', NO_STORE);
+  }
+  return response;
 }
 
 export const config = {

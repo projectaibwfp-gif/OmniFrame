@@ -185,6 +185,7 @@ export const openApiDocument = {
         responses: {
           200: { description: 'Session refreshed' },
           401: { description: 'Refresh failed or refresh token revoked' },
+          503: { description: 'Session could not be checked, cookies are kept' },
         },
       },
     },

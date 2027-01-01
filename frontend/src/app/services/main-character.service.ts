@@ -104,7 +104,11 @@ export class MainCharacterService {
   }
 
   private async refreshOncePerCharacter(name: string | null): Promise<void> {
-    if (!name || name === this.freshCharacterName) {
+    if (!name) {
+      this.freshCharacterName = null;
+      return;
+    }
+    if (name === this.freshCharacterName) {
       return;
     }
 
@@ -113,6 +117,10 @@ export class MainCharacterService {
       const response = await firstValueFrom(
         this.apiClient.put<AuthCurrentUserResponseDto>(MAIN_CHARACTER_REFRESH_ENDPOINT, {}),
       );
+      // The user may have logged out or switched character in the meantime.
+      if (this.name() !== name) {
+        return;
+      }
       this.freshCharacterName = response.user.mainCharacter?.name ?? null;
       this.authService.setUserFromApi(response.user);
     } catch (error) {

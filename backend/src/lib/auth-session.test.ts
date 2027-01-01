@@ -10,8 +10,10 @@ const sessionVersionMocks = vi.hoisted(() => ({
 vi.mock('./session-version', () => sessionVersionMocks);
 
 import {
+  clearSessionCookie,
   refreshSessionCookie,
   revokeSessionsFromRequest,
+  SessionRejectedError,
   signSessionToken,
   toSessionPayload,
 } from './auth-session';
@@ -63,6 +65,44 @@ describe('refreshSessionCookie', () => {
     await expect(
       refreshSessionCookie(await requestWithRefreshToken(), NextResponse.json({})),
     ).rejects.toThrow('revoked');
+  });
+});
+
+describe('refreshSessionCookie failure kinds', () => {
+  beforeEach(() => {
+    vi.clearAllMocks();
+  });
+
+  it.each([
+    ['missing', {}],
+    ['malformed', { cookie: `${REFRESH_COOKIE_NAME}=not-a-token` }],
+  ])('rejects the session when the refresh token is %s', async (_kind, headers) => {
+    const request = createRequest('http://localhost/api/auth/refresh', { method: 'POST', headers });
+
+    await expect(refreshSessionCookie(request, NextResponse.json({}))).rejects.toBeInstanceOf(
+      SessionRejectedError,
+    );
+  });
+
+  it('does not treat a database failure as a rejected session', async () => {
+    sessionVersionMocks.readSessionVersion.mockRejectedValue(new Error('database unreachable'));
+
+    await expect(
+      refreshSessionCookie(await requestWithRefreshToken(), NextResponse.json({})),
+    ).rejects.not.toBeInstanceOf(SessionRejectedError);
+  });
+});
+
+describe('clearSessionCookie', () => {
+  it('leaves the login state cookie of a started Google login', () => {
+    const response = NextResponse.json({});
+
+    clearSessionCookie(response);
+
+    expect(response.cookies.getAll().map((cookie) => cookie.name)).toEqual([
+      'omniframe.session',
+      REFRESH_COOKIE_NAME,
+    ]);
   });
 });
 

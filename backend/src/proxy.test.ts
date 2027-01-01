@@ -11,6 +11,20 @@ function requestFrom(origin: string | null, method = 'POST') {
   });
 }
 
+describe('proxy caching', () => {
+  it('never lets a shared cache store auth responses', () => {
+    const response = proxy(createRequest('http://localhost/api/auth/me'));
+
+    expect(response.headers.get('Cache-Control')).toBe('private, no-store');
+  });
+
+  it('leaves caching of public data to the route', () => {
+    const response = proxy(createRequest('http://localhost/api/news'));
+
+    expect(response.headers.get('Cache-Control')).toBeNull();
+  });
+});
+
 describe('proxy CSRF origin check', () => {
   it('rejects a mutation from a foreign origin', async () => {
     const response = proxy(requestFrom('https://evil.example'));

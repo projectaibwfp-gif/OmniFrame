@@ -230,9 +230,8 @@ kategoriami i orientacyjnym market value dla itemów. Dane są obecnie statyczne
 przygotowane pod przyszłe podpięcie API.
 
 W trybie dev Vite proxy przekazuje `/api/*` do
-`https://apiomniframe.vercel.app`. W produkcji frontend woła backend
-cross-origin (`https://apiomniframe.vercel.app/api`) z `withCredentials`, a cookie
-sesji mają `SameSite=None; Secure` (szczegóły i powód braku rewrite'u w
+`https://apiomniframe.vercel.app`. W produkcji robi to rewrite w
+`frontend/vercel.json`, więc cookie sesji są first-party (szczegóły w
 `frontend/README.md`). Mutacje z obcego `Origin` backend odrzuca (`403`,
 ochrona CSRF w `backend/src/proxy.ts`).
 

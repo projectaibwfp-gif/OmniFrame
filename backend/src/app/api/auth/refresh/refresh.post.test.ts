@@ -4,11 +4,13 @@ import { createRequest } from '@/test/http';
 const authMocks = vi.hoisted(() => ({
   clearSessionCookie: vi.fn(),
   refreshSessionCookie: vi.fn(),
+  SessionRejectedError: class SessionRejectedError extends Error {},
 }));
 
 vi.mock('@/lib/auth', () => ({
   clearSessionCookie: authMocks.clearSessionCookie,
   refreshSessionCookie: authMocks.refreshSessionCookie,
+  SessionRejectedError: authMocks.SessionRejectedError,
 }));
 
 import { POST } from './route';
@@ -33,8 +35,8 @@ describe('POST /api/auth/refresh', () => {
     });
   });
 
-  it('returns 401 and clears cookies when refresh fails', async () => {
-    authMocks.refreshSessionCookie.mockRejectedValue(new Error('expired'));
+  it('returns 401 and clears cookies when the refresh token is rejected', async () => {
+    authMocks.refreshSessionCookie.mockRejectedValue(new authMocks.SessionRejectedError('expired'));
 
     const response = await POST(
       createRequest('http://localhost/api/auth/refresh', { method: 'POST' }),
@@ -48,5 +50,16 @@ describe('POST /api/auth/refresh', () => {
         message: 'Authentication required',
       },
     });
+  });
+
+  it('keeps the session when the refresh could not be checked', async () => {
+    authMocks.refreshSessionCookie.mockRejectedValue(new Error('database unreachable'));
+
+    const response = await POST(
+      createRequest('http://localhost/api/auth/refresh', { method: 'POST' }),
+    );
+
+    expect(response.status).toBe(503);
+    expect(authMocks.clearSessionCookie).not.toHaveBeenCalled();
   });
 });

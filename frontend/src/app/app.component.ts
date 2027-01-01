@@ -147,8 +147,9 @@ export class AppComponent {
     this.navOpen.set(false);
   }
 
-  protected logout(): void {
-    this.authService.logout();
-    void this.router.navigateByUrl('/login');
+  protected async logout(): Promise<void> {
+    if (await this.authService.logout()) {
+      await this.router.navigateByUrl('/login');
+    }
   }
 }

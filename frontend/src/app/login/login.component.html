@@ -40,7 +40,19 @@
       @if (authService.loginError(); as loginError) {
         <p class="login-error" role="alert">{{ loginError }}</p>
       }
-      <div #googleButton class="google-button-container"></div>
+      @if (buttonFailed()) {
+        <button class="btn btn-primary" type="button" (click)="renderGoogleButton()">
+          Spróbuj ponownie
+        </button>
+      }
+      @if (authService.signingIn()) {
+        <p class="action-note" role="status">Trwa logowanie...</p>
+      }
+      <div
+        #googleButton
+        class="google-button-container"
+        [class.google-button-container--busy]="authService.signingIn()"
+      ></div>
     </div>
   </section>
 </main>
